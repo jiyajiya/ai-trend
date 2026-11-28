@@ -36,14 +36,13 @@
     "url": "https://github.com/ccch1mneyyy/dsh-Go",
     "publishedAt": "2026-10-25T08:09:52Z",
     "rawText": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-    "score": 33278,
+    "score": 33906,
     "lang": "Dart",
     "rank": 1,
-    "summaryKo": "DeepSeek Harness를 휴대폰에서 로컬로 실행하고 PC도 원격 제어할 수 있게 하는 dsh-Go 프로젝트다.",
+    "summaryKo": "dsh-go는 DeepSeek Harness를 휴대폰에서 로컬로 실행하고 PC를 원격 제어하는 프로젝트다.",
     "tags": [
-      "에이전트",
       "모바일",
-      "DeepSeek"
+      "에이전트 하네스"
     ],
     "entities": [
       "DeepSeek"
@@ -52,7 +51,7 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "1e52228e1c5c3f80",
@@ -62,16 +61,15 @@
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "publishedAt": "2026-11-17T00:26:57.000Z",
     "rawText": "image-text-to-text | transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe, license:apache-2.0, eval-results",
-    "score": 1407.5,
+    "score": 897,
     "rank": 1,
-    "summaryKo": "thinkingmachines의 Inkling-2-Mini는 Apache-2.0 라이선스의 이미지·텍스트 입력 MoE 모델로 transformers에서 쓸 수 있다.",
+    "summaryKo": "thinkingmachines의 Inkling-2-Mini는 Apache-2.0 라이선스의 이미지·텍스트 입력 MoE 모델로, transformers를 지원하고 평가 결과가 공개됐다.",
     "tags": [
       "MoE",
-      "멀티모달",
-      "오픈모델"
+      "멀티모달 LLM"
     ],
     "entities": [
-      "thinkingmachines",
+      "Thinking Machines",
       "Inkling-2-Mini"
     ],
     "cats": [
@@ -79,7 +77,7 @@
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "4683cd570ef39deb",
@@ -117,14 +115,13 @@
     "url": "https://github.com/BaaRai/ARTEX",
     "publishedAt": "2026-10-08T21:14:39Z",
     "rawText": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "score": 23416,
+    "score": 24530,
     "lang": "Go",
     "rank": 2,
-    "summaryKo": "ARTEX는 셀프호스팅·모델 비종속의 AI 자율 침투 테스트 시스템으로, 근거 기반 결과를 낸다. Autumn-27/ARTEX를 커뮤니티가 이어가는 AGPL-3.0 프로젝트다.",
+    "summaryKo": "ARTEX는 자체 호스팅, 모델 비종속, 증거 기반 결과를 갖춘 AI 자율 침투 테스트 시스템의 커뮤니티 후속 프로젝트다. AGPL-3.0이다.",
     "tags": [
-      "에이전트",
       "침투 테스트",
-      "보안"
+      "보안 에이전트"
     ],
     "entities": [
       "ARTEX"
@@ -133,7 +130,7 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "c5324f23ea2e54f8",
@@ -170,23 +167,22 @@
     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
     "publishedAt": "2026-11-20T13:09:48.000Z",
     "rawText": "image-text-to-text | gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini, base_model:quantized:thinkingmachines/Inkling-2-Mini, license:apache-2.0",
-    "score": 1248,
+    "score": 822,
     "rank": 2,
-    "summaryKo": "unsloth가 Inkling-2-Mini를 GGUF로 양자화해 로컬 실행용으로 공개했다(Apache-2.0).",
+    "summaryKo": "unsloth가 Inkling-2-Mini를 GGUF로 양자화해 llama.cpp 등 로컬 환경에서 쓸 수 있게 공개했다.",
     "tags": [
       "GGUF",
-      "양자화",
-      "MoE"
+      "양자화"
     ],
     "entities": [
-      "unsloth",
+      "Unsloth",
       "Inkling-2-Mini"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "7cd1fb3eb9d9482c",
@@ -222,14 +218,13 @@
     "url": "https://github.com/wangzan101/Mika",
     "publishedAt": "2026-10-29T14:34:07Z",
     "rawText": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-    "score": 10132,
+    "score": 10192,
     "lang": "Kotlin",
     "rank": 3,
-    "summaryKo": "Mika는 앱과 웹을 직접 조작해 일을 처리해 주는 안드로이드용 온디바이스 AI 에이전트다.",
+    "summaryKo": "Mika는 앱과 웹을 직접 조작해 일을 처리하는 안드로이드 온디바이스 AI 에이전트다.",
     "tags": [
-      "에이전트",
       "온디바이스",
-      "Android"
+      "모바일 에이전트"
     ],
     "entities": [
       "Mika"
@@ -238,7 +233,57 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
+  },
+  {
+    "id": "fb828fc93bb9d0c8",
+    "sourceType": "model",
+    "source": "HuggingFace",
+    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "publishedAt": "2026-11-24T16:32:20.000Z",
+    "rawText": "text-generation | llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda, metal, on-device",
+    "score": 598,
+    "rank": 3,
+    "summaryKo": "prism-ml이 27B 모델을 삼진(ternary) 2비트 방식으로 압축한 GGUF를 공개했다. CUDA와 Metal을 지원해 온디바이스 실행을 노린다.",
+    "tags": [
+      "삼진 양자화",
+      "온디바이스"
+    ],
+    "entities": [
+      "Ternary-Bonsai-2.5-27B",
+      "llama.cpp"
+    ],
+    "cats": [
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
+  },
+  {
+    "id": "66c6c22e7581c7e2",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "mdiri-ai/SoduWork",
+    "url": "https://github.com/mdiri-ai/SoduWork",
+    "publishedAt": "2026-10-29T02:43:14Z",
+    "rawText": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+    "score": 8929,
+    "lang": "JavaScript",
+    "rank": 4,
+    "summaryKo": "SoduWork는 팀과 에이전트를 위한 AI 네이티브 엔진으로, 멀티 하네스·멀티 에이전트를 지원하는 자체 호스팅 도구다.",
+    "tags": [
+      "멀티에이전트",
+      "자체 호스팅"
+    ],
+    "entities": [
+      "SoduWork"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "8215948b632d1ee9",
@@ -248,11 +293,10 @@
     "url": "https://huggingface.co/SulphurAI/Sulphur-3",
     "publishedAt": "2026-10-31T20:31:01.000Z",
     "rawText": "minimax-h3, base_model:MiniMaxAI/MiniMax-H3, base_model:finetune:MiniMaxAI/MiniMax-H3, license:other, region:us",
-    "score": 566,
-    "rank": 3,
-    "summaryKo": "SulphurAI의 Sulphur-3는 MiniMax-H3를 파인튜닝한 모델이다(라이선스 other).",
+    "score": 573,
+    "rank": 4,
+    "summaryKo": "SulphurAI의 Sulphur-3은 MiniMax-H3를 파인튜닝한 모델로, 라이선스는 other로 표기됐다.",
     "tags": [
-      "LLM",
       "파인튜닝"
     ],
     "entities": [
@@ -263,58 +307,7 @@
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
-  },
-  {
-    "id": "66c6c22e7581c7e2",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "mdiri-ai/SoduWork",
-    "url": "https://github.com/mdiri-ai/SoduWork",
-    "publishedAt": "2026-10-29T02:43:14Z",
-    "rawText": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-    "score": 8740,
-    "lang": "JavaScript",
-    "rank": 4,
-    "summaryKo": "SoduWork는 팀과 에이전트를 위한 AI 네이티브 엔진으로 멀티 하네스·멀티 에이전트를 지원하며 셀프호스팅이 가능하다.",
-    "tags": [
-      "멀티에이전트",
-      "셀프호스팅"
-    ],
-    "entities": [
-      "SoduWork"
-    ],
-    "cats": [
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
-  },
-  {
-    "id": "d4687905ee9aa345",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "publishedAt": "2026-11-20T20:42:23.000Z",
-    "rawText": "image-text-to-text | gguf, llama.cpp, inkling2, uncensored, lora, image-text-to-text, base_model:thinkingmachines/Inkling-2-Mini, base_model:adapter:thinkingmachines/Inkling-2-Mini",
-    "score": 547.4,
-    "rank": 4,
-    "summaryKo": "AtomicChat이 Inkling-2-Mini에 LoRA를 적용한 비검열(uncensored) GGUF 버전을 공개했다.",
-    "tags": [
-      "GGUF",
-      "LoRA",
-      "llama.cpp"
-    ],
-    "entities": [
-      "AtomicChat",
-      "Inkling-2-Mini"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "886299adc4b73faf",
@@ -324,13 +317,13 @@
     "url": "https://github.com/microsoft/TokenEconomizer",
     "publishedAt": "2026-10-13T04:16:50Z",
     "rawText": "Experience-Driven Black-Box Cost Control for Coding Agents",
-    "score": 8167,
+    "score": 8203,
     "lang": "Python",
     "rank": 5,
-    "summaryKo": "TokenEconomizer는 코딩 에이전트의 비용을 경험 기반으로 블랙박스 방식으로 제어하는 Microsoft의 프로젝트다.",
+    "summaryKo": "Microsoft의 TokenEconomizer는 코딩 에이전트의 비용을 경험 기반 블랙박스 방식으로 통제하는 연구형 프로젝트다.",
     "tags": [
-      "코딩 에이전트",
-      "비용 제어"
+      "비용 최적화",
+      "코딩 에이전트"
     ],
     "entities": [
       "Microsoft",
@@ -341,33 +334,33 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
-    "id": "fb828fc93bb9d0c8",
+    "id": "d4687905ee9aa345",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "publishedAt": "2026-11-24T16:32:20.000Z",
-    "rawText": "text-generation | llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda, metal, on-device",
-    "score": 527,
+    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "publishedAt": "2026-11-20T20:42:23.000Z",
+    "rawText": "image-text-to-text | gguf, llama.cpp, inkling2, uncensored, lora, image-text-to-text, base_model:thinkingmachines/Inkling-2-Mini, base_model:adapter:thinkingmachines/Inkling-2-Mini",
+    "score": 455.7,
     "rank": 5,
-    "summaryKo": "prism-ml의 Ternary-Bonsai-2.5-27B-GGUF는 2비트 터너리 양자화 27B 텍스트 생성 모델로 llama.cpp(CUDA·Metal) 온디바이스 실행을 지원한다.",
+    "summaryKo": "AtomicChat이 Inkling-2-Mini에 LoRA를 적용해 제약을 푼 비검열 GGUF 버전을 공개했다. 악용 가능성에 주의가 필요하다.",
     "tags": [
-      "양자화",
-      "온디바이스",
+      "비검열",
+      "LoRA",
       "GGUF"
     ],
     "entities": [
-      "prism-ml",
-      "Ternary-Bonsai"
+      "AtomicChat",
+      "Inkling-2-Mini"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "d51d4d67577c8a7a",
@@ -377,13 +370,12 @@
     "url": "https://github.com/KKKKhazix/agent-autoloop",
     "publishedAt": "2026-11-03T08:02:11Z",
     "rawText": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-    "score": 6715,
+    "score": 6775,
     "lang": "TypeScript",
     "rank": 6,
-    "summaryKo": "agent-autoloop은 CLI 에이전트가 백그라운드에서 스스로 일을 받아 끝까지 처리하고, 판단이 어려울 때만 카드로 사용자 결정을 요청하게 하는 도구다.",
+    "summaryKo": "agent-autoloop는 명령줄 에이전트가 백그라운드에서 일을 받아 끝까지 진행하고, 판단이 어려울 때만 카드로 사용자에게 승인을 요청하게 한다.",
     "tags": [
-      "에이전트",
-      "자율 워크플로",
+      "자율 에이전트",
       "CLI"
     ],
     "entities": [
@@ -394,7 +386,7 @@
       "코딩·개발"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "552aaf9e335058e0",
@@ -404,12 +396,12 @@
     "url": "https://huggingface.co/inworld/voice-isolator",
     "publishedAt": "2026-11-14T02:14:35.000Z",
     "rawText": "audio-to-audio | inworld-voice-isolation, audio, speech, speech-enhancement, speech-denoising, noise-suppression, voice-isolation, 48khz",
-    "score": 421,
+    "score": 402,
     "rank": 6,
-    "summaryKo": "inworld/voice-isolator는 48kHz 오디오에서 음성을 분리하고 노이즈를 억제하는 audio-to-audio 모델이다.",
+    "summaryKo": "Inworld의 voice-isolator는 48kHz 음성에서 배경 소음을 지우고 목소리만 분리하는 모델이다.",
     "tags": [
       "음성 분리",
-      "노이즈 제거"
+      "노이즈 억제"
     ],
     "entities": [
       "Inworld"
@@ -418,7 +410,7 @@
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "e345e1e0e83d199b",
@@ -457,22 +449,23 @@
     "url": "https://github.com/Leonxlnx/earshot",
     "publishedAt": "2026-10-15T06:52:46Z",
     "rawText": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
-    "score": 5944,
+    "score": 5989,
     "lang": "Python",
     "rank": 7,
-    "summaryKo": "earshot은 코딩 에이전트에 말로 요청하면 효과음을 코드로 렌더링해 주는 오픈소스 도구로, CPU만 쓰고 오디오 모델이 필요 없다.",
+    "summaryKo": "earshot은 말로 요청하면 코드로 효과음을 렌더링해 코딩 에이전트에 소리 알림을 주는 오픈소스다. 오디오 모델 없이 CPU만 쓴다.",
     "tags": [
-      "코딩 에이전트",
-      "오디오"
+      "효과음",
+      "코딩 에이전트"
     ],
     "entities": [
       "earshot"
     ],
     "cats": [
-      "코딩·개발"
+      "코딩·개발",
+      "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "92c1824269f45469",
@@ -482,12 +475,12 @@
     "url": "https://huggingface.co/Lightricks/LTX-2.5",
     "publishedAt": "2026-07-23T07:55:24.000Z",
     "rawText": "image-to-video | diffusion-single-file, image-to-video, text-to-video, video-to-video, image-text-to-video, audio-to-video, text-to-audio, video-to-audio",
-    "score": 337,
+    "score": 334,
     "rank": 7,
-    "summaryKo": "Lightricks의 LTX-2.5는 이미지·텍스트·비디오·오디오 입력으로 영상(및 오디오)을 생성하는 디퓨전 모델이다.",
+    "summaryKo": "Lightricks의 LTX-2.5는 텍스트·이미지·영상에서 영상과 오디오를 생성하는 디퓨전 모델이다.",
     "tags": [
-      "영상 생성",
-      "Diffusion"
+      "Diffusion",
+      "영상 생성"
     ],
     "entities": [
       "Lightricks",
@@ -497,7 +490,7 @@
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "364859f834c86602",
@@ -534,17 +527,15 @@
     "url": "https://github.com/vAPI-Network/vapi-network",
     "publishedAt": "2026-10-02T13:05:19Z",
     "rawText": "Buyer-controlled client for x402 API payments in USDC on Base.",
-    "score": 5931,
+    "score": 5975,
     "lang": "TypeScript",
     "rank": 8,
-    "summaryKo": "vapi-network는 Base 체인에서 USDC로 x402 API 결제를 할 때 구매자가 통제하는 클라이언트다.",
+    "summaryKo": "vapi-network는 Base 체인의 USDC로 x402 API 결제를 하는 구매자 제어형 클라이언트다.",
     "tags": [
       "x402",
-      "결제",
-      "API"
+      "결제"
     ],
     "entities": [
-      "x402",
       "USDC",
       "Base"
     ],
@@ -552,7 +543,7 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "c4766e997cf55369",
@@ -562,9 +553,9 @@
     "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
     "publishedAt": "2026-11-03T21:44:40.000Z",
     "rawText": "image-to-text | liteparse, onnx, ocr, pdf, markdown, document-parsing, tables, layout",
-    "score": 251,
+    "score": 281,
     "rank": 8,
-    "summaryKo": "llamaindex의 OCRia-nano-1은 PDF의 표·레이아웃을 마크다운으로 변환하는 경량 ONNX OCR 모델(liteparse)이다.",
+    "summaryKo": "llamaindex의 OCRia-nano-1은 PDF의 표와 레이아웃을 마크다운으로 변환하는 경량 문서 파싱 OCR 모델이다. ONNX와 liteparse를 지원한다.",
     "tags": [
       "OCR",
       "문서 파싱"
@@ -577,7 +568,7 @@
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "dbede62d4d711d8c",
@@ -636,29 +627,29 @@
     "fetchedAt": "2026-11-27T21:12:04.609Z"
   },
   {
-    "id": "5df172f386475ca1",
+    "id": "b3f18e4fdfd29c33",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
-    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "publishedAt": "2026-09-24T21:13:25.000Z",
-    "rawText": "text-to-image | transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron, image-generation, nvidia-license",
-    "score": 244,
+    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "publishedAt": "2026-11-26T13:01:01.000Z",
+    "rawText": "text-generation | gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, inkling",
+    "score": 271,
     "rank": 9,
-    "summaryKo": "nvidia의 Nemotron-Labs-Image-30B-A3B는 nemotron_h 기반의 텍스트-이미지 생성 모델이다.",
+    "summaryKo": "ISTA-DASLab이 Inkling-2-Mini를 GSQ·RCO 혼합 정밀도 방식으로 양자화한 GGUF를 공개했다.",
     "tags": [
-      "이미지 생성",
-      "Nemotron"
+      "양자화",
+      "MoE"
     ],
     "entities": [
-      "NVIDIA",
-      "Nemotron"
+      "ISTA-DASLab",
+      "Inkling-2-Mini"
     ],
     "cats": [
-      "멀티모달"
+      "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "31d0562891dc2c67",
@@ -808,6 +799,32 @@
     "cats": [],
     "summaryStatus": "fallback",
     "fetchedAt": "2026-11-26T21:03:03.470Z"
+  },
+  {
+    "id": "5df172f386475ca1",
+    "sourceType": "model",
+    "source": "HuggingFace",
+    "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "publishedAt": "2026-09-24T21:13:25.000Z",
+    "rawText": "text-to-image | transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron, image-generation, nvidia-license",
+    "score": 264,
+    "rank": 10,
+    "summaryKo": "NVIDIA의 Nemotron-Labs-Image-30B-A3B는 nemotron_h 구조의 30B(활성 3B) 텍스트-이미지 생성 모델이다.",
+    "tags": [
+      "이미지 생성",
+      "MoE"
+    ],
+    "entities": [
+      "NVIDIA",
+      "Nemotron"
+    ],
+    "cats": [
+      "멀티모달",
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
     "id": "85f6a5f9c6ffac94",
