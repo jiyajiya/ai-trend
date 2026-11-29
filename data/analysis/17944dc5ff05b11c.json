@@ -1,0 +1,31 @@
+{
+  "points": [
+    "Google이 7주 동안 Argon·Carbon·Hydrogen·Neon 4개 Gemini 4 모델을 공개했다.",
+    "중간 모델 Neon이 종합 점수 61로 3위, Carbon 60, Opus 5.5 59를 앞섰다.",
+    "Neon은 입력 $3·출력 $15로 Opus 5.5보다 약 25% 저렴하고 실제 작업에서는 더 빠르고 저렴하다.",
+    "Claude·GPT와 다른 관점의 답을 내 기획이나 아이디어에 유용하나, 글쓰기 평가는 갈린다.",
+    "화자는 균형 잡힌 Opus를 주력으로 유지하고 Gemini는 다른 관점이 필요한 작업에 쓰겠다고 한다."
+  ],
+  "sections": [
+    {
+      "heading": "Gemini 4 네이밍과 포지션",
+      "body": "Carbon이 최대 모델(Fable·Astra급), Neon이 중간(Opus·Sol급), Hydrogen이 가장 빠르고 저렴한 모델(Sonnet급)이다. 가장 주목받는 것은 Carbon이 아닌 Neon이다."
+    },
+    {
+      "heading": "속도와 가격",
+      "body": "제트 엔진 3D 앱 비교에서 Neon은 12분·$2, Opus 5.5는 1시간 14분·$15가 들었다. 결과가 비슷하면서 훨씬 빠르고 싸다는 점이 최대 강점이다."
+    },
+    {
+      "heading": "요금제",
+      "body": "Plus $5, Pro $20, Ultra $100·$200 플랜이 있고 Neon은 Pro부터, Carbon은 Ultra에서 쓸 수 있다. 입문자는 $20 플랜으로 시작하길 권한다."
+    },
+    {
+      "heading": "Google의 반등 요인",
+      "body": "핵심은 모델 하나가 아니라 개발 속도이며, 내부 직원 사용 피드백을 즉시 다음 모델에 반영한다. Argon 이후 Google 내부 코드 작성량이 30% 늘었다고 전한다."
+    }
+  ],
+  "quotes": [
+    "Neon 종합 점수 61 vs Carbon 60 vs Opus 5.5 59",
+    "Neon 12분·$2 vs Opus 5.5 1시간 14분·$15"
+  ]
+}

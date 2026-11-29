@@ -1,34 +1,5 @@
 [
   {
-    "id": "81a7dc557ad3e7bb",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "Ebony-Vinyl/dsh-our-free-model",
-    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-    "publishedAt": "2026-09-24T16:17:19Z",
-    "rawText": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "score": 83919,
-    "lang": "JavaScript",
-    "rank": 1,
-    "summaryKo": "dsh 플러그인을 설치하면 로그인·API 키 없이 DeepSeek V4.1 Flash, Kimi K3 등 모델을 무제한 무료로 쓸 수 있다고 홍보하는 저장소다. 출처와 지속 가능성은 불분명하다.",
-    "tags": [
-      "DeepSeek",
-      "무료 모델",
-      "플러그인"
-    ],
-    "entities": [
-      "dsh",
-      "DeepSeek",
-      "Kimi K3"
-    ],
-    "cats": [
-      "LLM·모델",
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-22T21:03:20.416Z"
-  },
-  {
     "id": "52ed5fcd54e4c7b1",
     "sourceType": "repo",
     "source": "GitHub",
@@ -61,12 +32,12 @@
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "publishedAt": "2026-11-17T00:26:57.000Z",
     "rawText": "image-text-to-text | transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe, license:apache-2.0, eval-results",
-    "score": 897,
+    "score": 1408,
     "rank": 1,
-    "summaryKo": "thinkingmachines의 Inkling-2-Mini는 Apache-2.0 라이선스의 이미지·텍스트 입력 MoE 모델로, transformers를 지원하고 평가 결과가 공개됐다.",
+    "summaryKo": "Thinking Machines가 공개한 Apache-2.0 라이선스의 MoE 기반 이미지-텍스트 모델 Inkling-2-Mini다. transformers로 쓸 수 있고 평가 결과가 함께 올라왔다.",
     "tags": [
       "MoE",
-      "멀티모달 LLM"
+      "VLM"
     ],
     "entities": [
       "Thinking Machines",
@@ -77,35 +48,33 @@
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
-    "id": "4683cd570ef39deb",
+    "id": "86c71dfd3666e265",
     "sourceType": "repo",
     "source": "GitHub",
-    "title": "yetone/magpie",
-    "url": "https://github.com/yetone/magpie",
-    "publishedAt": "2026-09-23T16:22:35Z",
-    "rawText": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
-    "score": 39770,
-    "lang": "Go",
-    "rank": 2,
-    "summaryKo": "magpie는 메뉴바에서 에이전트별 모델을 한곳에서 고르게 해 주는 도구로, Codex를 DeepSeek에, Claude Code를 Kimi에 붙이는 식으로 쓸 수 있다.",
+    "title": "patch-gg/anymove",
+    "url": "https://github.com/patch-gg/anymove",
+    "publishedAt": "2026-10-27T08:00:42Z",
+    "rawText": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
+    "score": 676,
+    "lang": "Python",
+    "rank": 1,
+    "summaryKo": "AI 영상 한 편에서 어떤 생물이든 모션 캡처하는 도구로, 한 프레임에 두 카메라 시점을 담고 DINOv2 관절 리더로 리그를 양쪽 뷰에 맞춘 뒤 GLB로 내보낸다.",
     "tags": [
-      "모델 라우팅",
-      "코딩 에이전트"
+      "모션 캡처",
+      "3D",
+      "DINOv2"
     ],
     "entities": [
-      "magpie",
-      "Codex",
-      "Claude Code"
+      "DINOv2"
     ],
     "cats": [
-      "코딩·개발",
-      "에이전트"
+      "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-21T21:09:15.133Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "d613713582a82efc",
@@ -160,29 +129,56 @@
     "fetchedAt": "2026-11-24T21:03:37.624Z"
   },
   {
-    "id": "7bbde4382a9fd7e8",
+    "id": "fb828fc93bb9d0c8",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "unsloth/Inkling-2-Mini-GGUF",
-    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "publishedAt": "2026-11-20T13:09:48.000Z",
-    "rawText": "image-text-to-text | gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini, base_model:quantized:thinkingmachines/Inkling-2-Mini, license:apache-2.0",
-    "score": 822,
+    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "publishedAt": "2026-11-24T16:32:20.000Z",
+    "rawText": "text-generation | llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda, metal, on-device",
+    "score": 684,
     "rank": 2,
-    "summaryKo": "unsloth가 Inkling-2-Mini를 GGUF로 양자화해 llama.cpp 등 로컬 환경에서 쓸 수 있게 공개했다.",
+    "summaryKo": "prism-ml의 27B 텍스트 생성 모델 Ternary-Bonsai-2.5를 2비트 ternary GGUF로 낸 버전이다. llama.cpp(CUDA·Metal)에서 온디바이스 실행을 노린다.",
     "tags": [
-      "GGUF",
-      "양자화"
+      "양자화",
+      "온디바이스"
     ],
     "entities": [
-      "Unsloth",
-      "Inkling-2-Mini"
+      "Ternary-Bonsai",
+      "llama.cpp"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
+  },
+  {
+    "id": "a5d3ba294fcac26f",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "beckettharriman/openfill",
+    "url": "https://github.com/beckettharriman/openfill",
+    "publishedAt": "2026-10-14T20:51:20Z",
+    "rawText": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI.",
+    "score": 369,
+    "lang": "Python",
+    "rank": 2,
+    "summaryKo": "PhotoCraft와 GIMP 3용 Generative Fill, 객체 제거, Generative Expand, Text to Image 플러그인이다. ComfyUI를 통해 로컬 GPU에서 무료로 동작한다.",
+    "tags": [
+      "이미지 편집",
+      "ComfyUI"
+    ],
+    "entities": [
+      "GIMP",
+      "ComfyUI",
+      "PhotoCraft"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "7cd1fb3eb9d9482c",
@@ -236,29 +232,55 @@
     "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
-    "id": "fb828fc93bb9d0c8",
+    "id": "7bbde4382a9fd7e8",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "publishedAt": "2026-11-24T16:32:20.000Z",
-    "rawText": "text-generation | llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda, metal, on-device",
-    "score": 598,
+    "title": "unsloth/Inkling-2-Mini-GGUF",
+    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+    "publishedAt": "2026-11-20T13:09:48.000Z",
+    "rawText": "image-text-to-text | gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini, base_model:quantized:thinkingmachines/Inkling-2-Mini, license:apache-2.0",
+    "score": 627,
     "rank": 3,
-    "summaryKo": "prism-ml이 27B 모델을 삼진(ternary) 2비트 방식으로 압축한 GGUF를 공개했다. CUDA와 Metal을 지원해 온디바이스 실행을 노린다.",
+    "summaryKo": "Unsloth가 Inkling-2-Mini를 GGUF로 양자화해 올린 버전이다. 로컬에서 이미지-텍스트 모델을 돌릴 수 있고 Apache-2.0이다.",
     "tags": [
-      "삼진 양자화",
-      "온디바이스"
+      "GGUF",
+      "양자화",
+      "MoE"
     ],
     "entities": [
-      "Ternary-Bonsai-2.5-27B",
-      "llama.cpp"
+      "Unsloth",
+      "Inkling-2-Mini"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
+  },
+  {
+    "id": "ec57f0dfb5b140dc",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "Fazmin/AILearningGuide",
+    "url": "https://github.com/Fazmin/AILearningGuide",
+    "publishedAt": "2026-10-05T02:29:23Z",
+    "rawText": "Interactive desktop app with 58 labs covering ML fundamentals, transformers, RAG, agents, fine-tuning and quantization and more.",
+    "score": 273,
+    "lang": "TypeScript",
+    "rank": 3,
+    "summaryKo": "ML 기초, 트랜스포머, RAG, 에이전트, 파인튜닝, 양자화 등을 다루는 58개 실습 랩을 갖춘 인터랙티브 데스크톱 학습 앱이다.",
+    "tags": [
+      "AI 교육",
+      "RAG",
+      "트랜스포머"
+    ],
+    "entities": [],
+    "cats": [
+      "LLM·모델",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "66c6c22e7581c7e2",
@@ -293,9 +315,9 @@
     "url": "https://huggingface.co/SulphurAI/Sulphur-3",
     "publishedAt": "2026-10-31T20:31:01.000Z",
     "rawText": "minimax-h3, base_model:MiniMaxAI/MiniMax-H3, base_model:finetune:MiniMaxAI/MiniMax-H3, license:other, region:us",
-    "score": 573,
+    "score": 522,
     "rank": 4,
-    "summaryKo": "SulphurAI의 Sulphur-3은 MiniMax-H3를 파인튜닝한 모델로, 라이선스는 other로 표기됐다.",
+    "summaryKo": "SulphurAI가 MiniMax-H3를 파인튜닝해 공개한 Sulphur-3 모델이다. 허브 메타데이터가 최소라 세부 성능은 확인되지 않았다.",
     "tags": [
       "파인튜닝"
     ],
@@ -307,7 +329,34 @@
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
+  },
+  {
+    "id": "0dc94bd21a32475f",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "workingprototype/Fuobe",
+    "url": "https://github.com/workingprototype/Fuobe",
+    "publishedAt": "2026-10-16T20:01:33Z",
+    "rawText": "The open creative studio on ComfyUI: images, video, 3D and audio on open weights, on your own GPU or the cloud. Camera motions, effects, apps, Cinema, Layers, Image to 3D and an AI agent.",
+    "score": 263,
+    "lang": "TypeScript",
+    "rank": 4,
+    "summaryKo": "ComfyUI 기반의 오픈 크리에이티브 스튜디오로, 오픈 가중치 모델로 이미지·영상·3D·오디오를 로컬 GPU나 클라우드에서 만든다. 카메라 모션, 이펙트, 레이어, Image to 3D와 AI 에이전트를 포함한다.",
+    "tags": [
+      "ComfyUI",
+      "생성 AI",
+      "3D"
+    ],
+    "entities": [
+      "ComfyUI"
+    ],
+    "cats": [
+      "멀티모달",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "886299adc4b73faf",
@@ -337,30 +386,53 @@
     "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
-    "id": "d4687905ee9aa345",
+    "id": "92c1824269f45469",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "publishedAt": "2026-11-20T20:42:23.000Z",
-    "rawText": "image-text-to-text | gguf, llama.cpp, inkling2, uncensored, lora, image-text-to-text, base_model:thinkingmachines/Inkling-2-Mini, base_model:adapter:thinkingmachines/Inkling-2-Mini",
-    "score": 455.7,
+    "title": "Lightricks/LTX-2.5",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5",
+    "publishedAt": "2026-07-23T07:55:24.000Z",
+    "rawText": "image-to-video | diffusion-single-file, image-to-video, text-to-video, video-to-video, image-text-to-video, audio-to-video, text-to-audio, video-to-audio",
+    "score": 344,
     "rank": 5,
-    "summaryKo": "AtomicChat이 Inkling-2-Mini에 LoRA를 적용해 제약을 푼 비검열 GGUF 버전을 공개했다. 악용 가능성에 주의가 필요하다.",
+    "summaryKo": "Lightricks의 LTX-2.5는 텍스트·이미지·영상·오디오 입력으로 영상을 만들고 영상에서 오디오도 생성하는 멀티모달 비디오 확산 모델이다.",
     "tags": [
-      "비검열",
-      "LoRA",
-      "GGUF"
+      "비디오 생성",
+      "Diffusion"
     ],
     "entities": [
-      "AtomicChat",
-      "Inkling-2-Mini"
+      "Lightricks",
+      "LTX-2.5"
     ],
     "cats": [
-      "LLM·모델"
+      "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
+  },
+  {
+    "id": "6407ee6b0c4ea0b7",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "YellowLaborerMarket/Gemini-Config-Checker-",
+    "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
+    "publishedAt": "2026-11-15T16:48:18Z",
+    "rawText": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+    "score": 256,
+    "lang": "Makefile",
+    "rank": 5,
+    "summaryKo": "Google AI Studio와 Gemini 접속이 가능한 프록시 설정을 찾는 체인 지역 스캐너로, 로그인 브라우저 확인과 anti-DPI를 지원한다. 우회 목적 도구라 활용 시 약관과 지역 규정을 확인해야 한다.",
+    "tags": [
+      "프록시",
+      "접속 우회"
+    ],
+    "entities": [
+      "Gemini",
+      "Google AI Studio"
+    ],
+    "cats": [],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "d51d4d67577c8a7a",
@@ -389,28 +461,29 @@
     "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
-    "id": "552aaf9e335058e0",
+    "id": "d4687905ee9aa345",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "inworld/voice-isolator",
-    "url": "https://huggingface.co/inworld/voice-isolator",
-    "publishedAt": "2026-11-14T02:14:35.000Z",
-    "rawText": "audio-to-audio | inworld-voice-isolation, audio, speech, speech-enhancement, speech-denoising, noise-suppression, voice-isolation, 48khz",
-    "score": 402,
+    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "publishedAt": "2026-11-20T20:42:23.000Z",
+    "rawText": "image-text-to-text | gguf, llama.cpp, inkling2, uncensored, lora, image-text-to-text, base_model:thinkingmachines/Inkling-2-Mini, base_model:adapter:thinkingmachines/Inkling-2-Mini",
+    "score": 323.4,
     "rank": 6,
-    "summaryKo": "Inworld의 voice-isolator는 48kHz 음성에서 배경 소음을 지우고 목소리만 분리하는 모델이다.",
+    "summaryKo": "AtomicChat이 Inkling-2-Mini에 LoRA를 적용해 제한을 푼 비검열 GGUF 버전이다. llama.cpp로 실행하며 안전장치가 제거돼 사용에 주의가 필요하다.",
     "tags": [
-      "음성 분리",
-      "노이즈 억제"
+      "LoRA",
+      "비검열 모델"
     ],
     "entities": [
-      "Inworld"
+      "AtomicChat",
+      "Inkling-2-Mini"
     ],
     "cats": [
-      "멀티모달"
+      "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "e345e1e0e83d199b",
@@ -468,29 +541,29 @@
     "fetchedAt": "2026-11-28T21:03:33.349Z"
   },
   {
-    "id": "92c1824269f45469",
+    "id": "b3f18e4fdfd29c33",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "Lightricks/LTX-2.5",
-    "url": "https://huggingface.co/Lightricks/LTX-2.5",
-    "publishedAt": "2026-07-23T07:55:24.000Z",
-    "rawText": "image-to-video | diffusion-single-file, image-to-video, text-to-video, video-to-video, image-text-to-video, audio-to-video, text-to-audio, video-to-audio",
-    "score": 334,
+    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "publishedAt": "2026-11-26T13:01:01.000Z",
+    "rawText": "text-generation | gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, inkling",
+    "score": 312,
     "rank": 7,
-    "summaryKo": "Lightricks의 LTX-2.5는 텍스트·이미지·영상에서 영상과 오디오를 생성하는 디퓨전 모델이다.",
+    "summaryKo": "ISTA-DASLab이 Inkling-2-Mini를 GSQ·RCO 혼합 정밀도 방식으로 양자화한 GGUF 모델이다. MoE 모델의 압축 연구 결과물이다.",
     "tags": [
-      "Diffusion",
-      "영상 생성"
+      "양자화",
+      "MoE"
     ],
     "entities": [
-      "Lightricks",
-      "LTX-2.5"
+      "ISTA-DASLab",
+      "Inkling-2-Mini"
     ],
     "cats": [
-      "멀티모달"
+      "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "364859f834c86602",
@@ -553,9 +626,9 @@
     "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
     "publishedAt": "2026-11-03T21:44:40.000Z",
     "rawText": "image-to-text | liteparse, onnx, ocr, pdf, markdown, document-parsing, tables, layout",
-    "score": 281,
+    "score": 303,
     "rank": 8,
-    "summaryKo": "llamaindex의 OCRia-nano-1은 PDF의 표와 레이아웃을 마크다운으로 변환하는 경량 문서 파싱 OCR 모델이다. ONNX와 liteparse를 지원한다.",
+    "summaryKo": "LlamaIndex가 공개한 OCRia-nano-1은 PDF의 표와 레이아웃을 마크다운으로 변환하는 경량 ONNX OCR 모델이다. liteparse와 함께 문서 파싱에 쓴다.",
     "tags": [
       "OCR",
       "문서 파싱"
@@ -568,7 +641,7 @@
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "dbede62d4d711d8c",
@@ -627,53 +700,28 @@
     "fetchedAt": "2026-11-27T21:12:04.609Z"
   },
   {
-    "id": "b3f18e4fdfd29c33",
+    "id": "681a2d77f0b8e136",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "publishedAt": "2026-11-26T13:01:01.000Z",
-    "rawText": "text-generation | gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, inkling",
-    "score": 271,
+    "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "publishedAt": "2026-11-24T08:51:19.000Z",
+    "rawText": "image-to-image | diffusers, safetensors, super-resolution, image-super-resolution, kandinsky, image-to-image, license:mit, diffusers:KandinskyImageSRPipeline",
+    "score": 294,
     "rank": 9,
-    "summaryKo": "ISTA-DASLab이 Inkling-2-Mini를 GSQ·RCO 혼합 정밀도 방식으로 양자화한 GGUF를 공개했다.",
+    "summaryKo": "Kandinsky Lab의 Kandinsky-ImageSR-2.0은 diffusers로 돌리는 이미지 초해상도 모델이다. MIT 라이선스다.",
     "tags": [
-      "양자화",
-      "MoE"
+      "초해상도",
+      "Diffusion"
     ],
     "entities": [
-      "ISTA-DASLab",
-      "Inkling-2-Mini"
+      "Kandinsky"
     ],
     "cats": [
-      "LLM·모델"
+      "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
-  },
-  {
-    "id": "31d0562891dc2c67",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "maxwell-model/Maxwell-V1-Flash",
-    "url": "https://huggingface.co/maxwell-model/Maxwell-V1-Flash",
-    "publishedAt": "2026-10-13T07:53:39.000Z",
-    "rawText": "text-generation | safetensors, maxwell_moe, moe, text-generation, conversational, custom_code, license:apache-2.0, region:us",
-    "score": 219,
-    "rank": 9,
-    "summaryKo": "Maxwell-V1-Flash는 Apache-2.0 라이선스의 MoE 텍스트 생성 모델이다.",
-    "tags": [
-      "MoE",
-      "LLM"
-    ],
-    "entities": [
-      "Maxwell-V1-Flash"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-21T21:09:15.133Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "1376e40b20c31bdd",
@@ -749,32 +797,6 @@
     ],
     "summaryStatus": "ok",
     "fetchedAt": "2026-11-24T21:03:37.624Z"
-  },
-  {
-    "id": "86c71dfd3666e265",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "patch-gg/anymove",
-    "url": "https://github.com/patch-gg/anymove",
-    "publishedAt": "2026-10-27T08:00:42Z",
-    "rawText": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
-    "score": 671,
-    "lang": "Python",
-    "rank": 10,
-    "summaryKo": "anymove는 하나의 AI 영상에서 두 카메라 뷰와 DINOv2 관절 추정으로 리깅을 맞춰 어떤 생물이든 모션을 캡처해 GLB로 출력한다.",
-    "tags": [
-      "모션캡처",
-      "비전",
-      "3D"
-    ],
-    "entities": [
-      "DINOv2"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
   },
   {
     "id": "2b6655c907ad4b96",
@@ -904,28 +926,28 @@
     "fetchedAt": "2026-11-25T21:11:15.561Z"
   },
   {
-    "id": "6407ee6b0c4ea0b7",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "YellowLaborerMarket/Gemini-Config-Checker-",
-    "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
-    "publishedAt": "2026-11-15T16:48:18Z",
-    "rawText": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-    "score": 454,
-    "lang": "Makefile",
-    "rank": 11,
-    "summaryKo": "Google AI Studio·Gemini 접속이 가능한 프록시 설정을 찾아주는 체인 리전 스캐너(로그인 브라우저 확인, anti-DPI, 다중 OS 지원)다.",
+    "id": "552aaf9e335058e0",
+    "sourceType": "model",
+    "source": "HuggingFace",
+    "title": "inworld/voice-isolator",
+    "url": "https://huggingface.co/inworld/voice-isolator",
+    "publishedAt": "2026-11-14T02:14:35.000Z",
+    "rawText": "audio-to-audio | inworld-voice-isolation, audio, speech, speech-enhancement, speech-denoising, noise-suppression, voice-isolation, 48khz",
+    "score": 155.5,
+    "rank": 10,
+    "summaryKo": "Inworld의 voice-isolator는 48kHz 음성에서 노이즈를 억제하고 목소리만 분리하는 오디오 모델이다.",
     "tags": [
-      "프록시",
-      "지역 우회"
+      "음성 분리",
+      "노이즈 억제"
     ],
     "entities": [
-      "Google AI Studio",
-      "Gemini"
+      "Inworld"
     ],
-    "cats": [],
+    "cats": [
+      "멀티모달"
+    ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
+    "fetchedAt": "2026-11-29T21:04:31.010Z"
   },
   {
     "id": "118578aba2345ae4",
