@@ -1,0 +1,19 @@
+{
+  "points": [
+    "Claude Code 예약 작업을 클라우드에서 돌리면 컴퓨터를 꺼도 24시간 실행된다.",
+    "핵심 설정은 \"이 컴퓨터에서만 실행\" 체크 해제다.",
+    "Trigger 섹션에서 반복 주기와 시각을 설정한다.",
+    "Advanced Settings의 Connectors에서 Slack, Notion, Google Drive 등을 연결한다."
+  ],
+  "sections": [
+    {
+      "heading": "클라우드 실행 설정",
+      "body": "Scheduled 메뉴에서 새 작업을 추가하고 로컬 전용 옵션을 해제하면 Anthropic 클라우드에서 실행된다. 노트북을 닫아도 계속 돈다."
+    },
+    {
+      "heading": "트리거와 커넥터",
+      "body": "매일 반복 등 일정을 Trigger에서 지정한다. 커넥터를 연결하면 Slack·Notion에 기록을 저장하거나 메시지를 보낼 수 있다."
+    }
+  ],
+  "quotes": []
+}
