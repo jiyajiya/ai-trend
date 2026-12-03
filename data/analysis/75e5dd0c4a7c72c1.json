@@ -1,0 +1,26 @@
+{
+  "points": [
+    "Gemini API의 Interactions API에서 대화 중간에 시스템 지침과 도구를 바꿔도 프롬프트 캐시가 유지되는 기능이 프리뷰로 제공된다.",
+    "기존에는 사용자 메시지에 지침을 넣거나 시스템 지침을 다시 써서 캐시가 무효화되는 두 가지 우회가 있었다.",
+    "system_input 스텝은 최상위 시스템 지침과 같은 권한을 가지며 사용자 메시지보다 우선한다.",
+    "여러 system_input은 서로 다른 주제면 함께 유지되고, 충돌하면 가장 최근 지침을 따른다.",
+    "각 system_input이 대화 기록에 별도 스텝으로 남아 에이전트 트레이스를 감사하고 디버깅하기 쉽다."
+  ],
+  "sections": [
+    {
+      "heading": "해결하려는 문제",
+      "body": "수십~수백 턴을 도는 장기 에이전트는 규칙·권한·도구가 중간에 바뀐다. 지침을 사용자 메시지로 넣으면 권위가 약하고 사용자가 흉내 낼 수 있으며, 시스템 지침을 고치면 캐시가 깨져 비용과 지연이 늘었다."
+    },
+    {
+      "heading": "사용 방법",
+      "body": "previous_interaction_id에 직전 턴 ID를 넘기고 user_input 앞에 system_input 스텝을 둔다. 최상위 system_instruction은 바꾸지 않아야 프롬프트 접두부가 캐시에서 유효하다. 예시에서는 배포 동결 지침을 추가하자 배포 명령 요청을 거절한다."
+    },
+    {
+      "heading": "우선순위와 감사성",
+      "body": "system_input은 최상위 지침과 함께 세션 끝까지 유지된다. 서로 충돌하면 최신 지침이 우선이며, interactions.get으로 조회하면 system_input·user_input·model_output이 순서대로 보여 멀티턴 에이전트 추적이 쉬워진다."
+    }
+  ],
+  "quotes": [
+    "It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached."
+  ]
+}
