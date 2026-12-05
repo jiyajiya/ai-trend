@@ -7,13 +7,14 @@
     "url": "https://github.com/ccch1mneyyy/dsh-Go",
     "publishedAt": "2026-10-25T08:09:52Z",
     "rawText": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-    "score": 38163,
+    "score": 38858,
     "lang": "Dart",
     "rank": 1,
-    "summaryKo": "dsh-go는 DeepSeek 하네스를 휴대폰 로컬에서 실행하고 원격으로 PC까지 제어하게 해 주는 프로젝트다.",
+    "summaryKo": "dsh-go는 DeepSeek 하네스를 휴대폰에서 로컬로 돌리고 원격으로 PC를 제어할 수 있게 한 프로젝트다.",
     "tags": [
-      "모바일 에이전트",
-      "원격 제어"
+      "DeepSeek",
+      "모바일",
+      "에이전트 하네스"
     ],
     "entities": [
       "DeepSeek"
@@ -22,7 +23,7 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "479aad624a0c9377",
@@ -32,12 +33,13 @@
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "publishedAt": "2026-12-03T02:45:46.000Z",
     "rawText": "image-text-to-text | transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results, endpoints_compatible, region:us",
-    "score": 3686,
+    "score": 4561,
     "rank": 1,
-    "summaryKo": "Qwen4-35B-A3B는 Apache-2.0으로 공개된 Qwen4 MoE 계열의 이미지-텍스트 모델이다. 이름상 총 35B 파라미터 중 약 3B만 활성화되는 구조로 보인다.",
+    "summaryKo": "Qwen4-35B-A3B는 이미지-텍스트 입력을 받는 Qwen4 MoE 모델(Apache-2.0)로 평가 결과가 함께 올라왔다. 이름상 총 35B 파라미터에 활성 3B 구성의 MoE다.",
     "tags": [
       "MoE",
-      "멀티모달"
+      "멀티모달",
+      "오픈 웨이트"
     ],
     "entities": [
       "Qwen",
@@ -48,7 +50,7 @@
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "d613713582a82efc",
@@ -58,13 +60,14 @@
     "url": "https://github.com/BaaRai/ARTEX",
     "publishedAt": "2026-10-08T21:14:39Z",
     "rawText": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "score": 32158,
+    "score": 32788,
     "lang": "Go",
     "rank": 2,
-    "summaryKo": "ARTEX는 자체 호스팅·모델 비종속 방식의 AI 자율 침투 테스트 시스템으로, 증거 기반 결과를 낸다. Autumn-27/ARTEX의 커뮤니티 후속 프로젝트이며 AGPL-3.0이다.",
+    "summaryKo": "ARTEX는 자체 호스팅·모델 비종속의 AI 자율 침투 테스트 시스템으로, 증거 기반 결과를 낸다. Autumn-27/ARTEX를 커뮤니티가 이어가는 AGPL-3.0 프로젝트다.",
     "tags": [
       "침투 테스트",
-      "보안"
+      "보안",
+      "에이전트"
     ],
     "entities": [
       "ARTEX"
@@ -73,7 +76,7 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "c3885bfd56234a6b",
@@ -83,12 +86,12 @@
     "url": "https://huggingface.co/Amazon-FMR/Ergo",
     "publishedAt": "2026-11-23T19:59:25.000Z",
     "rawText": "text-generation | transformers, safetensors, ergo, text-generation, conversational, moe, coding, en",
-    "score": 1836,
+    "score": 1918,
     "rank": 2,
-    "summaryKo": "Amazon-FMR의 Ergo는 코딩에 초점을 둔 영어 MoE 텍스트 생성 모델이다. 모델 카드 메타데이터 외 상세 정보는 제공되지 않았다.",
+    "summaryKo": "Amazon-FMR의 Ergo는 코딩 용도로 태그된 영어 대화형 MoE 텍스트 생성 모델이다.",
     "tags": [
       "MoE",
-      "코딩"
+      "코딩 모델"
     ],
     "entities": [
       "Amazon",
@@ -99,7 +102,7 @@
       "코딩·개발"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "1e03415a592fab86",
@@ -109,10 +112,10 @@
     "url": "https://github.com/wangzan101/Mika",
     "publishedAt": "2026-10-29T14:34:07Z",
     "rawText": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-    "score": 10775,
+    "score": 10833,
     "lang": "Kotlin",
     "rank": 3,
-    "summaryKo": "Mika는 안드로이드 기기 안에서 앱과 웹을 직접 조작해 일을 대신 처리하는 온디바이스 AI 에이전트다.",
+    "summaryKo": "Mika는 앱과 웹을 직접 조작해 일을 처리하는 안드로이드 온디바이스 AI 에이전트다.",
     "tags": [
       "온디바이스",
       "모바일 에이전트"
@@ -125,57 +128,7 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
-  },
-  {
-    "id": "59a89b432895de11",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "baidu/Unlimited-SVG",
-    "url": "https://huggingface.co/baidu/Unlimited-SVG",
-    "publishedAt": "2026-11-25T03:40:42.000Z",
-    "rawText": "image-text-to-text | transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language, image-text-to-text, custom_code",
-    "score": 1480,
-    "rank": 3,
-    "summaryKo": "바이두의 Unlimited-SVG는 deepseek_vl_v2 기반 비전-언어 모델로, 이름상 이미지에서 SVG를 생성하는 용도로 보인다.",
-    "tags": [
-      "비전-언어",
-      "SVG"
-    ],
-    "entities": [
-      "Baidu",
-      "Unlimited-SVG"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
-  },
-  {
-    "id": "66c6c22e7581c7e2",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "mdiri-ai/SoduWork",
-    "url": "https://github.com/mdiri-ai/SoduWork",
-    "publishedAt": "2026-10-29T02:43:14Z",
-    "rawText": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-    "score": 9952,
-    "lang": "JavaScript",
-    "rank": 4,
-    "summaryKo": "SoduWork는 팀과 에이전트를 위한 AI 네이티브 엔진으로, 멀티 하네스·멀티 에이전트를 지원하고 자체 호스팅할 수 있다.",
-    "tags": [
-      "멀티에이전트",
-      "협업"
-    ],
-    "entities": [
-      "SoduWork"
-    ],
-    "cats": [
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "1ceec18528e49475",
@@ -185,22 +138,73 @@
     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
     "publishedAt": "2026-12-03T04:11:31.000Z",
     "rawText": "image-text-to-text | gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0",
-    "score": 1219,
-    "rank": 4,
-    "summaryKo": "Unsloth가 Qwen4-35B-A3B를 GGUF로 양자화해 올린 버전으로, llama.cpp 계열 로컬 환경에서 쓸 수 있다. 라이선스는 Apache-2.0이다.",
+    "score": 1606,
+    "rank": 3,
+    "summaryKo": "unsloth가 Qwen4-35B-A3B를 GGUF로 양자화해 올렸다. 로컬 환경에서 이미지-텍스트 모델을 돌리기 쉬워진다.",
     "tags": [
+      "GGUF",
       "양자화",
-      "GGUF"
+      "MoE"
     ],
     "entities": [
-      "Unsloth",
+      "unsloth",
       "Qwen4"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
+  },
+  {
+    "id": "66c6c22e7581c7e2",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "mdiri-ai/SoduWork",
+    "url": "https://github.com/mdiri-ai/SoduWork",
+    "publishedAt": "2026-10-29T02:43:14Z",
+    "rawText": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+    "score": 10097,
+    "lang": "JavaScript",
+    "rank": 4,
+    "summaryKo": "SoduWork는 팀과 에이전트를 위한 AI 네이티브 엔진으로, 멀티 하네스·멀티 에이전트를 자체 호스팅으로 쓴다.",
+    "tags": [
+      "멀티에이전트",
+      "자체 호스팅"
+    ],
+    "entities": [
+      "SoduWork"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
+  },
+  {
+    "id": "59a89b432895de11",
+    "sourceType": "model",
+    "source": "HuggingFace",
+    "title": "baidu/Unlimited-SVG",
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "publishedAt": "2026-11-25T03:40:42.000Z",
+    "rawText": "image-text-to-text | transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language, image-text-to-text, custom_code",
+    "score": 1585,
+    "rank": 4,
+    "summaryKo": "baidu의 Unlimited-SVG는 deepseek_vl_v2 계열 비전-언어 모델로, 이미지-텍스트 입력을 다루도록 올라왔다. 이름으로 보아 SVG 생성 용도로 보인다.",
+    "tags": [
+      "비전-언어",
+      "SVG"
+    ],
+    "entities": [
+      "Baidu",
+      "DeepSeek-VL2"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "0dc94bd21a32475f",
@@ -237,12 +241,12 @@
     "url": "https://github.com/microsoft/TokenEconomizer",
     "publishedAt": "2026-10-13T04:16:50Z",
     "rawText": "Experience-Driven Black-Box Cost Control for Coding Agents",
-    "score": 8369,
+    "score": 8395,
     "lang": "Python",
     "rank": 5,
-    "summaryKo": "마이크로소프트의 TokenEconomizer는 경험 기반 블랙박스 방식으로 코딩 에이전트의 비용을 제어하는 프로젝트다.",
+    "summaryKo": "Microsoft의 TokenEconomizer는 코딩 에이전트의 비용을 경험 기반 블랙박스 방식으로 통제하는 프로젝트다.",
     "tags": [
-      "비용 최적화",
+      "비용 절감",
       "코딩 에이전트"
     ],
     "entities": [
@@ -254,7 +258,7 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "1e52228e1c5c3f80",
@@ -264,23 +268,24 @@
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "publishedAt": "2026-11-17T00:26:57.000Z",
     "rawText": "image-text-to-text | transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe, license:apache-2.0, eval-results",
-    "score": 795,
+    "score": 734,
     "rank": 5,
-    "summaryKo": "Thinking Machines의 Inkling-2-Mini는 Apache-2.0으로 공개된 MoE 이미지-텍스트 대화 모델이다. 평가 결과가 모델 카드에 포함돼 있다.",
+    "summaryKo": "Thinking Machines의 Inkling-2-Mini는 이미지-텍스트 대화형 MoE 모델(Apache-2.0)로 평가 결과가 함께 공개됐다.",
     "tags": [
       "MoE",
-      "멀티모달"
+      "멀티모달",
+      "오픈 웨이트"
     ],
     "entities": [
       "Thinking Machines",
-      "Inkling-2"
+      "Inkling-2-Mini"
     ],
     "cats": [
       "LLM·모델",
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "6407ee6b0c4ea0b7",
@@ -335,6 +340,31 @@
     "fetchedAt": "2026-12-04T21:03:03.407Z"
   },
   {
+    "id": "9a921a11b5132110",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "fengyiqicoder/awesome-fable-5.2",
+    "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+    "publishedAt": "2026-11-10T13:56:30Z",
+    "rawText": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "score": 1954,
+    "lang": "",
+    "rank": 6,
+    "summaryKo": "Claude Fable 5.2로 만든 게임·3D 월드·웹페이지를 모은 목록으로, 링크를 확인한 라이브 작품 286개와 영상 데모 165개를 GIF 미리보기·제작자 표기와 함께 매일 갱신한다.",
+    "tags": [
+      "쇼케이스",
+      "바이브코딩"
+    ],
+    "entities": [
+      "Claude Fable 5.2"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
+  },
+  {
     "id": "fb828fc93bb9d0c8",
     "sourceType": "model",
     "source": "HuggingFace",
@@ -342,23 +372,23 @@
     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "publishedAt": "2026-11-24T16:32:20.000Z",
     "rawText": "text-generation | llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda, metal, on-device",
-    "score": 503,
+    "score": 456,
     "rank": 6,
-    "summaryKo": "prism-ml의 Ternary-Bonsai-2.5-27B는 2비트 터너리 양자화한 27B 모델의 GGUF 버전으로, llama.cpp의 CUDA·Metal 환경에서 온디바이스 실행을 노린다.",
+    "summaryKo": "prism-ml의 Ternary-Bonsai-2.5-27B-GGUF는 삼진(2비트급) 양자화 27B 텍스트 모델로, llama.cpp·CUDA·Metal에서 온디바이스 실행을 겨냥한다.",
     "tags": [
-      "터너리",
-      "양자화",
-      "온디바이스"
+      "삼진 양자화",
+      "온디바이스",
+      "GGUF"
     ],
     "entities": [
       "prism-ml",
-      "Bonsai"
+      "llama.cpp"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "92c1824269f45469",
@@ -436,6 +466,32 @@
     "fetchedAt": "2026-12-04T21:03:03.407Z"
   },
   {
+    "id": "86c71dfd3666e265",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "patch-gg/anymove",
+    "url": "https://github.com/patch-gg/anymove",
+    "publishedAt": "2026-10-27T08:00:42Z",
+    "rawText": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
+    "score": 711,
+    "lang": "Python",
+    "rank": 7,
+    "summaryKo": "anymove는 AI 영상 하나로 모든 생물의 모션 캡처를 만드는 프로젝트다. 한 프레임의 두 카메라 시점에 DINOv2 관절 리더로 리그를 맞춰 GLB로 내보낸다.",
+    "tags": [
+      "모션캡처",
+      "컴퓨터 비전",
+      "3D"
+    ],
+    "entities": [
+      "DINOv2"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
+  },
+  {
     "id": "681a2d77f0b8e136",
     "sourceType": "model",
     "source": "HuggingFace",
@@ -443,21 +499,21 @@
     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
     "publishedAt": "2026-11-24T08:51:19.000Z",
     "rawText": "image-to-image | diffusers, safetensors, super-resolution, image-super-resolution, kandinsky, image-to-image, license:mit, diffusers:KandinskyImageSRPipeline",
-    "score": 447,
+    "score": 428,
     "rank": 7,
-    "summaryKo": "Kandinsky-ImageSR-2.0은 MIT 라이선스의 이미지 초해상도 diffusers 파이프라인 모델이다.",
+    "summaryKo": "Kandinsky-ImageSR-2.0은 Kandinsky Lab이 공개한 이미지 초해상도 diffusers 파이프라인 모델(MIT)이다.",
     "tags": [
       "초해상도",
       "Diffusion"
     ],
     "entities": [
-      "Kandinsky"
+      "Kandinsky Lab"
     ],
     "cats": [
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "b3f18e4fdfd29c33",
@@ -511,32 +567,6 @@
     "fetchedAt": "2026-12-04T21:03:03.407Z"
   },
   {
-    "id": "73ed0421c08d5b2e",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "vAPI-Network/vapi-network",
-    "url": "https://github.com/vAPI-Network/vapi-network",
-    "publishedAt": "2026-10-02T13:05:19Z",
-    "rawText": "Buyer-controlled client for x402 API payments in USDC on Base.",
-    "score": 5975,
-    "lang": "TypeScript",
-    "rank": 8,
-    "summaryKo": "vapi-network는 Base 체인의 USDC로 x402 API 결제를 하는 구매자 제어형 클라이언트다.",
-    "tags": [
-      "x402",
-      "결제"
-    ],
-    "entities": [
-      "USDC",
-      "Base"
-    ],
-    "cats": [
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-28T21:03:33.349Z"
-  },
-  {
     "id": "6a1b51b3e148c43c",
     "sourceType": "repo",
     "source": "GitHub",
@@ -569,12 +599,13 @@
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
     "publishedAt": "2026-11-23T14:03:57.000Z",
     "rawText": "image-text-to-text | transformers, safetensors, granite_docling, image-text-to-text, granite, docling, doclang, ocr",
-    "score": 381,
+    "score": 416,
     "rank": 8,
-    "summaryKo": "IBM의 granite-docling-v2-2b는 문서 OCR·변환을 위한 2B급 Granite Docling 이미지-텍스트 모델이다.",
+    "summaryKo": "IBM의 granite-docling-v2-2b는 OCR·문서 변환용 이미지-텍스트 모델로, docling·doclang 형식을 다룬다.",
     "tags": [
+      "문서 변환",
       "OCR",
-      "문서 이해"
+      "비전-언어"
     ],
     "entities": [
       "IBM",
@@ -582,10 +613,36 @@
       "Docling"
     ],
     "cats": [
+      "멀티모달",
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
+  },
+  {
+    "id": "ad78367ddb6cb15e",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "IgorAherne/Spellcast3d",
+    "url": "https://github.com/IgorAherne/Spellcast3d",
+    "publishedAt": "2026-11-25T00:49:15Z",
+    "rawText": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
+    "score": 414,
+    "lang": "Python",
+    "rank": 8,
+    "summaryKo": "Spellcast3d는 이미지→3D→리토폴로지→텍스처의 빠른 파이프라인으로 고품질 3D 에셋을 만든다. VRAM 8GB 이상의 게임 개발자를 겨냥한다.",
+    "tags": [
+      "3D 생성",
+      "게임 개발"
+    ],
+    "entities": [
+      "Spellcast3d"
+    ],
+    "cats": [
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "c4766e997cf55369",
@@ -613,62 +670,6 @@
     "fetchedAt": "2026-12-01T21:00:30.835Z"
   },
   {
-    "id": "9a921a11b5132110",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "fengyiqicoder/awesome-fable-5.2",
-    "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-    "publishedAt": "2026-11-10T13:56:30Z",
-    "rawText": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily.",
-    "score": 1928,
-    "lang": "",
-    "rank": 9,
-    "summaryKo": "Claude Fable 5.2로 만든 게임·3D 월드·웹페이지 중 실제로 열 수 있는 286개 작품과 165개 영상 데모를 GIF 미리보기·제작자 표기와 함께 모은 큐레이션 저장소로, 매일 갱신된다.",
-    "tags": [
-      "바이브코딩",
-      "쇼케이스"
-    ],
-    "entities": [
-      "Claude Fable 5.2",
-      "Anthropic"
-    ],
-    "cats": [
-      "코딩·개발",
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
-  },
-  {
-    "id": "0c49f71f40e435a3",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "blendi-remade/dioramas",
-    "url": "https://github.com/blendi-remade/dioramas",
-    "publishedAt": "2026-09-30T00:07:56Z",
-    "rawText": "A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal). 20 example sites.",
-    "score": 969,
-    "lang": "JavaScript",
-    "rank": 9,
-    "summaryKo": "dioramas는 Nano Banana 2와 Meshy 7.1(fal)로 생성한 AI 에셋을 쓰는 인터랙티브 3D 웹사이트용 오픈소스 프레임워크로 예제 20종을 제공한다.",
-    "tags": [
-      "3D",
-      "생성형 에셋",
-      "웹"
-    ],
-    "entities": [
-      "Nano Banana 2",
-      "Meshy",
-      "fal"
-    ],
-    "cats": [
-      "멀티모달",
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
-  },
-  {
     "id": "ce12d6ce94ea0b1f",
     "sourceType": "model",
     "source": "HuggingFace",
@@ -676,23 +677,51 @@
     "url": "https://huggingface.co/google/cellgemma-e4b",
     "publishedAt": "2026-09-27T03:08:55.000Z",
     "rawText": "text-generation | transformers, safetensors, gemma4_text, text-generation, biology, single-cell, transcriptomics, perturbation-prediction",
-    "score": 357,
+    "score": 391,
     "rank": 9,
-    "summaryKo": "구글의 cellgemma-e4b는 Gemma 4 기반으로 단일세포 전사체 분석과 교란 예측을 겨냥한 생물학 특화 텍스트 모델이다.",
+    "summaryKo": "Google의 cellgemma-e4b는 Gemma4 기반으로 단일세포 전사체와 섭동 예측 등 생물학 용도로 태그된 텍스트 생성 모델이다.",
     "tags": [
       "생물학",
-      "전사체"
+      "단일세포",
+      "Gemma"
     ],
     "entities": [
       "Google",
-      "Gemma",
-      "CellGemma"
+      "Gemma4"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
+  },
+  {
+    "id": "a5d3ba294fcac26f",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "beckettharriman/openfill",
+    "url": "https://github.com/beckettharriman/openfill",
+    "publishedAt": "2026-10-14T20:51:20Z",
+    "rawText": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI.",
+    "score": 377,
+    "lang": "Python",
+    "rank": 9,
+    "summaryKo": "openfill은 PhotoCraft와 GIMP 3에서 생성 채우기·객체 제거·생성 확장·텍스트 투 이미지를 ComfyUI로 로컬 GPU에서 무료로 쓰게 하는 플러그인이다.",
+    "tags": [
+      "이미지 편집",
+      "ComfyUI",
+      "로컬 GPU"
+    ],
+    "entities": [
+      "GIMP",
+      "ComfyUI",
+      "PhotoCraft"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "7bbde4382a9fd7e8",
@@ -720,30 +749,56 @@
     "fetchedAt": "2026-12-02T21:05:58.473Z"
   },
   {
-    "id": "86c71dfd3666e265",
+    "id": "2cdbde5f3f6dec21",
     "sourceType": "repo",
     "source": "GitHub",
-    "title": "patch-gg/anymove",
-    "url": "https://github.com/patch-gg/anymove",
-    "publishedAt": "2026-10-27T08:00:42Z",
-    "rawText": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
-    "score": 709,
-    "lang": "Python",
+    "title": "wzc520pyfm/open-intelligent-ui",
+    "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+    "publishedAt": "2026-11-22T06:22:10Z",
+    "rawText": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+    "score": 355,
+    "lang": "TypeScript",
     "rank": 10,
-    "summaryKo": "anymove는 AI 영상 하나로 어떤 생물이든 모션캡처한다. 한 프레임에 담은 두 카메라 뷰에서 DINOv2 관절 리더로 리그를 맞춰 GLB로 출력한다.",
+    "summaryKo": "open-intelligent-ui는 컴포넌트 카탈로그 없이 모델이 UI SDK와 DESIGN.md로 페이지를 만들어 내는 지능형 생성 UI 프로젝트다.",
     "tags": [
-      "모션캡처",
-      "3D"
+      "Generative UI",
+      "DESIGN.md"
     ],
     "entities": [
-      "anymove",
-      "DINOv2"
+      "open-intelligent-ui"
     ],
     "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
+  },
+  {
+    "id": "7b7c31d0b328c7d5",
+    "sourceType": "model",
+    "source": "HuggingFace",
+    "title": "Qwen/Qwen4-35B-A3B-FP8",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "publishedAt": "2026-12-03T02:46:44.000Z",
+    "rawText": "image-text-to-text | transformers, safetensors, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible",
+    "score": 341,
+    "rank": 10,
+    "summaryKo": "Qwen4-35B-A3B의 FP8 양자화 버전으로, 이미지-텍스트 입력을 지원하며 추론 메모리를 줄이는 용도다.",
+    "tags": [
+      "FP8",
+      "양자화",
+      "MoE"
+    ],
+    "entities": [
+      "Qwen",
+      "Qwen4"
+    ],
+    "cats": [
+      "LLM·모델",
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
+    "fetchedAt": "2026-12-05T21:05:30.313Z"
   },
   {
     "id": "8215948b632d1ee9",
@@ -794,32 +849,6 @@
     "fetchedAt": "2026-12-02T21:05:58.473Z"
   },
   {
-    "id": "7b7c31d0b328c7d5",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "Qwen/Qwen4-35B-A3B-FP8",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-    "publishedAt": "2026-12-03T02:46:44.000Z",
-    "rawText": "image-text-to-text | transformers, safetensors, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible",
-    "score": 276,
-    "rank": 10,
-    "summaryKo": "Qwen4-35B-A3B의 FP8 양자화 버전으로, 메모리와 추론 비용을 줄여 서빙하기 위한 이미지-텍스트 MoE 모델이다.",
-    "tags": [
-      "FP8",
-      "MoE"
-    ],
-    "entities": [
-      "Qwen",
-      "Qwen4"
-    ],
-    "cats": [
-      "LLM·모델",
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
-  },
-  {
     "id": "5df172f386475ca1",
     "sourceType": "model",
     "source": "HuggingFace",
@@ -845,32 +874,6 @@
     "fetchedAt": "2026-12-02T21:05:58.473Z"
   },
   {
-    "id": "85f6a5f9c6ffac94",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "strata-engine/Inkling-2-Mini-Strata",
-    "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
-    "publishedAt": "2026-11-21T18:46:06.000Z",
-    "rawText": "image-text-to-text | inkling2_loop, strata, inkling-2-mini, moe, quantization, looped-transformer, dspark, image-text-to-text",
-    "score": 211,
-    "rank": 10,
-    "summaryKo": "strata-engine의 Inkling-2-Mini-Strata는 Inkling-2-Mini를 루프형 트랜스포머 구조로 양자화한 변형이다.",
-    "tags": [
-      "양자화",
-      "MoE",
-      "looped transformer"
-    ],
-    "entities": [
-      "strata-engine",
-      "Inkling-2-Mini"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
-  },
-  {
     "id": "552aaf9e335058e0",
     "sourceType": "model",
     "source": "HuggingFace",
@@ -893,106 +896,6 @@
     ],
     "summaryStatus": "ok",
     "fetchedAt": "2026-12-01T21:00:30.835Z"
-  },
-  {
-    "id": "ad78367ddb6cb15e",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "IgorAherne/Spellcast3d",
-    "url": "https://github.com/IgorAherne/Spellcast3d",
-    "publishedAt": "2026-11-25T00:49:15Z",
-    "rawText": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
-    "score": 381,
-    "lang": "Python",
-    "rank": 11,
-    "summaryKo": "Spellcast3d는 이미지→3D→리토폴로지→텍스처 파이프라인으로 고품질 3D 에셋을 빠르게 만드는 도구로, 8GB 이상 VRAM의 게임 개발자를 겨냥한다.",
-    "tags": [
-      "3D 생성",
-      "게임 개발"
-    ],
-    "entities": [
-      "Spellcast3d"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
-  },
-  {
-    "id": "118578aba2345ae4",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "weightcashiercupola/Gemini-Config-Checker-",
-    "url": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
-    "publishedAt": "2026-11-15T16:47:11Z",
-    "rawText": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-    "score": 453,
-    "lang": "Makefile",
-    "rank": 12,
-    "summaryKo": "Google AI Studio·Gemini 접속이 가능한 프록시 설정을 찾아주는 체인 리전 스캐너(로그인 브라우저 확인, anti-DPI, 다중 OS 지원)다.",
-    "tags": [
-      "프록시",
-      "지역 우회"
-    ],
-    "entities": [
-      "Google AI Studio",
-      "Gemini"
-    ],
-    "cats": [],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
-  },
-  {
-    "id": "a5d3ba294fcac26f",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "beckettharriman/openfill",
-    "url": "https://github.com/beckettharriman/openfill",
-    "publishedAt": "2026-10-14T20:51:20Z",
-    "rawText": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI.",
-    "score": 377,
-    "lang": "Python",
-    "rank": 12,
-    "summaryKo": "openfill은 PhotoCraft와 GIMP 3에서 생성형 채우기·객체 제거·확장·텍스트→이미지를 ComfyUI로 로컬 GPU에서 무료로 쓰게 해 주는 플러그인이다.",
-    "tags": [
-      "이미지 편집",
-      "ComfyUI"
-    ],
-    "entities": [
-      "openfill",
-      "GIMP",
-      "ComfyUI"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-04T21:03:03.407Z"
-  },
-  {
-    "id": "440f48ed4c2355be",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "TypeTyrantScheme/Gemini-Config-Checker-",
-    "url": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
-    "publishedAt": "2026-11-15T16:46:04Z",
-    "rawText": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-    "score": 451,
-    "lang": "Makefile",
-    "rank": 13,
-    "summaryKo": "Google AI Studio·Gemini 접속이 가능한 프록시 설정을 찾아주는 체인 리전 스캐너(로그인 브라우저 확인, anti-DPI, 다중 OS 지원)다.",
-    "tags": [
-      "프록시",
-      "지역 우회"
-    ],
-    "entities": [
-      "Google AI Studio",
-      "Gemini"
-    ],
-    "cats": [],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-11-27T21:12:04.609Z"
   },
   {
     "id": "6ce5ad6bdce55aef",

@@ -1,0 +1,22 @@
+{
+  "points": [
+    "ssh-keygen 기본 생성 키가 Ed25519에서 ECDSA NISTP384로 바뀌었다.",
+    "DEFAULT_KEY_TYPE_NAME이 ed25519에서 ecdsa로 변경됐다.",
+    "DEFAULT_BITS_ECDSA는 256에서 384로 늘었다.",
+    "RSA 기본 비트 수는 3072로 유지된다.",
+    "변경은 ssh-keygen.c 한 파일에 한정되며 커밋 본문에 이유가 없다."
+  ],
+  "sections": [
+    {
+      "heading": "변경 내용",
+      "body": "커밋 5b63da2가 기본 키 유형을 ECDSA NISTP384로 바꾸고 기본 비트 수를 384로 올렸다."
+    },
+    {
+      "heading": "범위와 불확실성",
+      "body": "변경은 ssh-keygen.c에 국한되고 RSA 기본값은 그대로다. 전환 이유나 성능 비교는 커밋 본문에 없다."
+    }
+  ],
+  "quotes": [
+    "DEFAULT_KEY_TYPE_NAME: \"ed25519\" → \"ecdsa\""
+  ]
+}
