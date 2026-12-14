@@ -1,0 +1,20 @@
+{
+  "points": [
+    "Supabase의 Postgres를 사용자 S3 호환 버킷(S3, R2, B2, MinIO 등)에 백업한다.",
+    "백업을 일회용 Postgres에 실제로 복원해 검증한다.",
+    "MIT 라이선스이며 가입 없이 npm으로 설치한다.",
+    "DB 복원은 storage.objects 메타데이터만 되돌리고 실제 파일은 복구하지 않는다.",
+    "Pro 플랜 백업은 7일만 보관되고, 물리 백업 프로젝트는 대시보드 덤프 다운로드가 불가하다."
+  ],
+  "sections": [
+    {
+      "heading": "만든 이유",
+      "body": "Supabase 기본 백업은 Storage 파일 복원, 보관 기간, 덤프 다운로드에 한계가 있다. cron pg_dump만으로는 복원 가능 여부를 알 수 없다."
+    },
+    {
+      "heading": "동작 방식",
+      "body": "백업을 내 버킷에 저장하고 일회용 Postgres에 복원해 확인까지 한다."
+    }
+  ],
+  "quotes": []
+}

@@ -1,5 +1,751 @@
 [
   {
+    "id": "e5bdc733a0a52fe4",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: AI로 생성한 3D 모델을 실제 제작에 활용할 수 있도록 개선한 AtlasField가 공개되었습니다. 기존 이미지 기반 3D 생성 기술은 물체의 각 부위가 ...",
+    "url": "https://www.threads.com/t/Dg8XnqoE61_",
+    "publishedAt": "Mon, 14 Dec 2026 21:00:08 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>AI로 생성한 3D 모델을 실제 제작에 활용할 수 있도록 개선한 AtlasField가 공개되었습니다. 기존 이미지 기반 3D 생성 기술은 물체의 각 부위가 하나로 합쳐지거나 텍스처가 왜곡되는 문제가 있었는데요. AtlasField는 물체의 각 부위를 분리하고 UV 맵을 깔끔하게 구성해 자동차의 바퀴를 돌리거나 캐릭터를 움직이는 등의 작업이 가능합니다. 테스트 결과 UV 분할 영역의 중앙값은 37개로, 전문 3D 아티스트의 작업 결과인 38개와 비슷한 수준이라고 합니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958298459_1138307869203158_8463884034352588845_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1MjIxNzY0NTYyNTQ4NjcxOQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=TQrnhWtkRZEQ7kNvwG79QGC&amp;_nc_oc=Ado5Mxzw65RkTm9UtlEI9OpiCtLB1Id9ZGsnX9ETj0fefumDSrxEE8GI7YHnQDWmWy8&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=zEGXO8mjOI_6FpiE0pkOng&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQX4xBAuQjCmf0GMmIUVgNbGvgJpcG_n133eMPWRxn5gKQ&amp;oe=6B2641E7\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOOqYIWLZoDmuXiXiHp0oqqRMRqacccHLGoyHogIfaRQpxZ5yR7brJYOkS3By3Ih-u-4Xo-VgRD_ElfyAIV2dtAHXUayRUQ1akqIbo.mp4?_nc_cat=105&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=NcHeFeeJT8QQ7kNvwHQ9erT&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxODAwMTA0NjIzNTExMjgzMiwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo1NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=2316fe4e099daedf&amp;_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wRDMyQ0MxMUU3Q0U0RTNEOTU3NzI2MjcwNDA0NzJDQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgJbv5uX2-T8VAigCQzMsF0BMAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&amp;_nc_gid=zEGXO8mjOI_6FpiE0pkOng&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U7ouqOhq4kQXiAJj0IUl3kOYsxzyUrfRSEL0O2iID43zVeEI-TKTORsBW8XB-ym98CFyvjHBC3TgL054-1ESh834DChqYFSJDPwG_Yjh7Ires-xS6PjtkeSvAMA&amp;oh=00_AQX_XMCq4NvVI3JNmKOE0V-EXz8rzLhI2kgvvRRrsI7MIQ&amp;oe=6B22278B\"></video></p>",
+    "summaryKo": "AI로 생성한 3D 모델을 실제 제작에 쓸 수 있게 개선한 AtlasField가 공개됐다. 물체 부위를 분리하고 UV 맵을 깔끔히 구성해 바퀴를 돌리거나 캐릭터를 움직일 수 있으며, UV 분할 영역 중앙값 37개로 전문가 결과(38개)와 비슷하다.",
+    "tags": [
+      "3D 생성",
+      "UV 맵"
+    ],
+    "entities": [
+      "AtlasField"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "bda31d790d20c575",
+    "sourceType": "pharma",
+    "source": "약사공론",
+    "title": "[기획] AI 시대, 약국은 어떻게 달라져야 하는가",
+    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551271",
+    "publishedAt": "2026-12-15 05:55:00",
+    "rawText": "이번 기획은 최근 개최된 대한민국 약사학술제와 한국약학교육학회의 교수역량개발 프로그램에서 논의된 AI와 약사의 역할, 약학교육의 변화에 관한 주요 내용을 종합·분석했다. AI 기술의 발전이 약업 환경에 가져올 변화를 출발점으로 약사의 직능과 약국경영, 약학교육, 관련 제도에 이르기까지 다섯 가지 관점에서 변화의 흐름과 미래 과제를 짚었다. 단순한 AI 활용법을 넘어, 기술을 통해 확보한 역량과 시간을 환자 중심의 전문 서비스로 연결하는 것이 미래 약사의 핵심 경쟁력이라는 데 주목했다. 궁극적으로 'AI를 잘 쓰는 약사'를 넘어 'A",
+    "summaryKo": "약사공론 기획 시리즈로, 약사학술제 등에서 논의된 AI와 약사의 역할 변화를 직능·약국경영·약학교육·제도 등 다섯 관점에서 짚는다. 핵심은 AI로 확보한 시간을 환자 중심 전문 서비스로 연결하는 것이다.",
+    "tags": [
+      "약국",
+      "약사 직능"
+    ],
+    "entities": [
+      "약사공론"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "974ad9b2839a5e5f",
+    "sourceType": "news",
+    "source": "OpenAI",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "publishedAt": "Mon, 14 Dec 2026 20:00:00 GMT",
+    "rawText": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "summaryKo": "OpenAI가 NORAD와 함께 연말 'NORAD 산타 추적' 콘텐츠에 홀리데이 워크숍을 선보였다. 엘프 꾸미기, 장난감 디자인, 고전 이야기 각색 등 세 가지 체험을 제공한다.",
+    "tags": [
+      "ChatGPT",
+      "이벤트"
+    ],
+    "entities": [
+      "OpenAI",
+      "NORAD"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "451b33a22dee25c6",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Gemini Agent - 하나의 대화에서 여러 작업을 맡기고 필요한 알림을 받는 AI 비서",
+    "url": "https://news.hada.io/topic?id=38998&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-15T04:41:33+09:00",
+    "rawText": "Google의 새 Gemini Agent는 사용자가 하나의 대화에서 질문과 계획을 이어가는 동안 여러 작업을 백그라운드에서 동시에 처리함모바일에서 음성으로 대화하거나 카메라와 화면을 공유하며 작업을 맡길 수 있고, 통화를 종료한 뒤에도 작업을 계속함Gmail과 Google Calendar를 바탕으로 맞춤형 아침 브리핑을 제공하고, 일정 충돌이나 미납 요금, 긴급 이메일을 선제적으로 알려줌사용자는 작업 진행 상황을 실시간으로 확인하고 개입할 수 있으며, Gemini는 메시지 전송이나 일정 변경, 예약, 결제 전에 반드시 사용자 확인을 받음한…",
+    "summaryKo": "Google의 새 Gemini Agent는 한 대화 안에서 여러 작업을 백그라운드로 동시에 처리하고, 통화를 끝낸 뒤에도 이어서 수행한다. Gmail·Calendar 기반 아침 브리핑과 선제 알림을 제공하며, 메시지 전송·결제 등은 반드시 사용자 확인을 받는다.",
+    "tags": [
+      "AI 비서",
+      "백그라운드 작업"
+    ],
+    "entities": [
+      "Google",
+      "Gemini Agent"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "153fda28e1514ac2",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "미 의회에 전하세요: 개방형 AI 모델 이용자 신원 확인에 반대합니다",
+    "url": "https://news.hada.io/topic?id=38997&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-15T04:38:33+09:00",
+    "rawText": "미국 하원에 발의된 TRACE Act(H.R. 11301)는 특정 개방형 AI 모델을 다운로드하기 전에 개인정보 등록을 의무화하는 법안으로, 아직 법률로 제정되지 않음모델 호스팅 사이트는 다운로드 이용자의 이름, 국가, 소속, 인증된 이메일 주소와 전화번호를 수집해야 하며, 개인 업로더는 정부 발급 신분증을 제출해야 함규제 대상 외국 기관의 모델을 파인튜닝, 병합, 양자화한 파생 모델까지 규제하므로 미국 개발자가 만든 모델도 포함될 수 있음호스팅 사이트는 다운로드 내역과 IP 주소를 기록해야 하며, 소규모 호스팅 서비스에도 대…",
+    "summaryKo": "미 하원에 발의된 TRACE Act(H.R. 11301)는 특정 개방형 AI 모델 다운로드 전 이름·이메일·전화번호 등 신원 등록을 의무화한다. 규제 대상 외국 기관 모델의 파인튜닝·양자화 파생물까지 포함해 개방형 모델 생태계를 위축시킬 수 있다는 반대 의견이다.",
+    "tags": [
+      "오픈 모델 규제",
+      "개인정보"
+    ],
+    "entities": [
+      "TRACE Act"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "4d3490feef5db93a",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Arm, Jon의 명령어 집합 아키텍처 참조 사이트 계속 운영 허가",
+    "url": "https://news.hada.io/topic?id=38996&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-15T04:35:33+09:00",
+    "rawText": "사이트 삭제 통지를 받았던 Jon이 Arm의 허가를 받아 명령어 집합 아키텍처 참조 사이트를 계속 운영할 수 있게 됨삭제 통지 소식에 커뮤니티가 큰 관심을 보인 덕분에 Jon이 Arm 담당자와 직접 연락할 수 있었음Armv8-A와 Armv9-A 아키텍처 문서를 제공하는 커뮤니티 사이트임명령어와 시스템 레지스터를 검색하거나 분류별 전체 목록에서 찾아볼 수 있음운영 허가를 받았지만 Arm과 제휴 관계가 없으며 Arm의 공식 지지를 받는 사이트도 아님삭제 통지 이후 운영 허가 획득사이트 삭제 통지 소식에 커뮤니티가 큰 관심을 보인 덕…",
+    "summaryKo": "Arm이 삭제 통지를 보냈던 ISA 참조 사이트가 커뮤니티 관심 덕에 운영 허가를 받았다. Armv8-A/Armv9-A 명령어·시스템 레지스터 문서를 제공하는 비공식 사이트다.",
+    "tags": [
+      "Arm",
+      "ISA"
+    ],
+    "entities": [
+      "Arm"
+    ],
+    "cats": [],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "1643ace69b231a13",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 실시간 음성·영상 AI 모델 MOSS-Live 1.1이 공개되었습니다. 카메라와 화면을 실시간으로 인식하고, 대화 도중에도 사용자의 음성을 들으며 자연...",
+    "url": "https://www.threads.com/t/Dg8NTr6k6-d",
+    "publishedAt": "Mon, 14 Dec 2026 19:30:01 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>실시간 음성·영상 AI 모델 MOSS-Live 1.1이 공개되었습니다. 카메라와 화면을 실시간으로 인식하고, 대화 도중에도 사용자의 음성을 들으며 자연스럽게 말을 주고받을 수 있는데요. 여러 사람이 대화할 때 AI에게 하는 말인지 구분할 수 있으며, 카메라로 물건을 비추면 유사한 제품을 검색하는 것도 가능합니다. 개발사에 따르면 실시간 양방향 음성 상호작용 벤치마크인 FDB와 τ-Voice의 여러 평가 항목에서 GPT-Live를 앞섰다고 합니다. 무료로 체험할 수 있습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/956298329_1167150449357852_1905333685601704311_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1MjE3MjI5MjE1NDk2MTgyMQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=sevM4pza2iIQ7kNvwGcC4Cm&amp;_nc_oc=AdpdaQulwQli3gjWxmWceBdb4At5CXkKadY2-cR2wiMADQB36f0KuGTCHYYxXjzViTo&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=zEGXO8mjOI_6FpiE0pkOng&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQWEMBVy6QAW0fPwB4b1hAJBkTHKP5bnFm6G3V3U8vK-yQ&amp;oe=6B262273\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQM_WDK--Y9hB8qMBSCaNQl_VBmGI6uchCrZvtATLcelsM3pcofGE1L9rvDupD1T_U2Qx-gjloryAnWHURug5Gex57j6ON6hgRsbXjQ.mp4?_nc_cat=104&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=RL_m66mWQFYQ7kNvwEWbnNY&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDEyNzY0MDQxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTA2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;vs=fa2b8ca88a38f989&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9ENUE5OEJGRTU5RDc0NERCOEM3RDZFNkRGREQ5MkI5MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzczRTZDQ0UwNTUzQjQzNEI4QkU0NTJBMTBFNEM0Q0U5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA95DZmIT6PxUCKAJDMywXQFqIgxJul40YEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=zEGXO8mjOI_6FpiE0pkOng&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U4IIEK8cw3nfCxUqqN4bjLhgahe8zMDIiQ9HfdajaWEu1SDRsD-XsthS8d5bDd-C8ctJiKwCN4EYeqwauDUq3oSdAWMmgNhbtcT2-DaRTEhXzE1ggGX-ANOfOuE&amp;oh=00_AQXja1gB05rQe4q5GhbXTil70NufiXly-toCs_zlUiLF5g&amp;oe=6B222268\"></video></p>",
+    "summaryKo": "실시간 음성·영상 AI 모델 MOSS-Live 1.1이 공개됐다. 카메라·화면을 실시간 인식하고 대화 중 끼어들기와 다자 대화 구분이 가능하며, FDB·τ-Voice 벤치마크 일부에서 GPT-Live를 앞섰다고 한다.",
+    "tags": [
+      "실시간 음성",
+      "멀티모달"
+    ],
+    "entities": [
+      "MOSS-Live 1.1",
+      "GPT-Live"
+    ],
+    "cats": [
+      "멀티모달",
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "d62949e7eb3f2009",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "알고리듬 기반 임금 실험이 간호직을 불안정하게 만든다",
+    "url": "https://news.hada.io/topic?id=38995&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-15T03:39:53+09:00",
+    "rawText": "미국의 간호 인력 중개 플랫폼 Clipboard Health에서 간호 근무 100건을 조사한 결과, 88건에서 같은 시설의 동일한 근무를 거의 동시에 조회한 사용자들에게 서로 다른 시급이 표시됨한 근무에서 48가지 시급이 확인됐으며, 근무별 최고 제안 시급 대비 최저 제안 시급의 차이는 중앙값 3.57%, 최대 3.93%였음의료기관에 청구하는 요금은 대체로 고정된 반면 근로자에게 지급하는 임금은 가변적이어서, 지급 임금이 낮을수록 플랫폼 수익이 늘어나는 구조임가장 낮은 시급을 제안한 사람이 근무를 따내는 역경매, 긴급 근무 제안을 9…",
+    "summaryKo": "간호 인력 중개 플랫폼 Clipboard Health에서 근무 100건 중 88건이 같은 근무에 사용자별로 다른 시급을 표시했다. 알고리듬 기반 임금 실험이 노동자 소득을 불안정하게 만든다는 분석이다.",
+    "tags": [
+      "알고리듬 임금",
+      "플랫폼 노동"
+    ],
+    "entities": [
+      "Clipboard Health"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "3a7f2f79980d70e1",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Microsoft 365 서비스 품질 저하",
+    "url": "https://news.hada.io/topic?id=38994&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-15T03:36:53+09:00",
+    "rawText": "Microsoft 365 서비스 품질 저하",
+    "summaryKo": "Microsoft 365 서비스 품질 저하를 다룬 글로, 제목 외 본문 정보가 없어 제목 기준으로만 요약했다.",
+    "tags": [
+      "Microsoft 365",
+      "서비스 품질"
+    ],
+    "entities": [
+      "Microsoft"
+    ],
+    "cats": [],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "0a36d43e72e62e43",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Show GN: backupdrill - Supabase 프로젝트를 내 S3 버킷에 백업하고 복원까지 검증하는 오픈소스 CLI",
+    "url": "https://news.hada.io/topic?id=38993&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-15T03:11:13+09:00",
+    "rawText": "Supabase 프로젝트의 Postgres 데이터베이스를 내가 관리하는 S3 호환 버킷(AWS S3, Cloudflare R2, Backblaze B2, MinIO 등)에 백업하고, 그 백업을 일회용 Postgres에 실제로 복원해서 확인해 주는 CLI입니다. 저희 팀(BackupDrill)이 만들고 있고, MIT 라이선스입니다. 가입 없이 npm으로 바로 설치해서 쓸 수 있습니다.왜 만들었나Supabase 기본 백업만으로는 불안한 부분이 있었습니다. 데이터베이스 복원은 storage.objects 메타데이터만 되돌릴 뿐 Storage에 올린 실제 파일은 돌아오지 않습니다. Pro 플랜 백업은 7일까지만 보관되고, 물리 백업 방식을 쓰는 프로젝트는 대시보드에서 덤프를 내려받을 수도 없습니다. 그렇다고 cron으로 pg_dump만 돌려 두면, 한 번도 복원해 보지 않은 파일이 쌓일 뿐입니다.…",
+    "summaryKo": "BackupDrill이 만든 MIT 라이선스 CLI로, Supabase의 Postgres를 사용자 S3 호환 버킷에 백업하고 일회용 Postgres에 실제 복원까지 검증한다. 기본 백업은 Storage 파일이 복원되지 않고 보관 기간도 제한적이라는 문제를 보완한다.",
+    "tags": [
+      "백업",
+      "Postgres",
+      "CLI"
+    ],
+    "entities": [
+      "Supabase",
+      "BackupDrill"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "13c687123e33893b",
+    "sourceType": "news",
+    "source": "MIT Tech Review AI",
+    "title": "The AI clone economy",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "publishedAt": "Mon, 14 Dec 2026 18:07:49 +0000",
+    "rawText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
+    "summaryKo": "MIT Technology Review 뉴스레터가 의사 등 전문가를 AI 클론으로 만드는 'AI 클론 경제'를 다룬다. 필자가 은퇴한 신장내과 전문의와 통화한 경험에서 출발한 글이다.",
+    "tags": [
+      "AI 클론",
+      "디지털 트윈"
+    ],
+    "entities": [
+      "MIT Technology Review"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "ed5b12fed3145eb4",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 음악 생성 AI 서비스 Suno가 v6.1과 v6.1-wild를 공개했습니다. 기존 v6에서 발생했던 음질 저하와 불명확한 보컬 발음이 개선됐으며, 긴 음악에...",
+    "url": "https://www.threads.com/t/Dg8DFNeDxrn",
+    "publishedAt": "Mon, 14 Dec 2026 18:00:40 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>음악 생성 AI 서비스 Suno가 v6.1과 v6.1-wild를 공개했습니다. 기존 v6에서 발생했던 음질 저하와 불명확한 보컬 발음이 개선됐으며, 긴 음악에서도 처음부터 끝까지 일관된 음질을 유지하도록 개선됐는데요. 보컬과 악기 트랙의 분리 성능, MIDI 파일에 대한 이해도, 복잡한 프롬프트 준수 능력도 향상됐습니다. 특히 특정 구간의 연출이나 듀엣 보컬을 더욱 세밀하게 제어할 수 있습니다. v6.1-wild는 멜로디와 악기 구성의 다양성을 높여 실험적인 음악이나 비주류 장르를 제작하는 데 특화된 모델입니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958936019_1693484302187766_3313664473261101095_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1MjEyNzMxNjkyNjQ3MDg4Nw%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&amp;_nc_ohc=cjsfGRQHaFIQ7kNvwHMS4Rv&amp;_nc_oc=Adq-x9vjJUl-vMOaI7CbY_yBiUBGxWp9JhoJHzyiBVLh3ieArUdFzQvT3wj4uB0k22A&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=zEGXO8mjOI_6FpiE0pkOng&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQUXpOU2Dos_qEuxU9pAGHRvtDbS_qldUUIgh83mxrv-3w&amp;oe=6B262C05\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQM62x-oO_7uBElZMTkxkSlVyxLGd4mQ0SHt00mPQ-jRo69D2UwO5DvhQ158MMVBGpOk2J23FryMRAK986UjwOgHT0bYqfaXMfuaq50.mp4?_nc_cat=102&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=QyM-1H7wKJ4Q7kNvwGuiVW9&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy40ODAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxODAwMTI4NzkzOTExMjgzMiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjoyNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=bab0cbdd60117da5&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9GNkZCNzg2NENEMkU0OUEyODY3Qjg0RUE0RjRGODg4QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2MjcxREExN0Q3NzQzNDVBQkE3OTJDOEY0QzkwQjA1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA_uHR7oT6PxUCKAJDMywXQDlVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=zEGXO8mjOI_6FpiE0pkOng&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U-id6xVvntrjYPKSNQHOg7AhJU5ub4vS0Zdzlm2BjH9zGHXbM6C7lSB77faHY4INuPHix7XygLgk6I1CVhfyVotsdrBzhFLXChXkwbixb3w_7FdYKx0QiLhd4lQ&amp;oh=00_AQUO-wcTdPQm2w72fX39jRgmINkmGB7VhxhWE0UsiUhplQ&amp;oe=6B22342E\"></video></p>",
+    "summaryKo": "Suno가 v6.1과 v6.1-wild를 공개했다. v6의 음질 저하·보컬 발음 문제를 개선하고 긴 곡의 일관성, 트랙 분리, MIDI 이해, 프롬프트 준수를 높였으며, wild는 실험적 장르용으로 다양성을 키웠다.",
+    "tags": [
+      "음악 생성",
+      "Suno"
+    ],
+    "entities": [
+      "Suno",
+      "v6.1"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "db0dc8bb8f489155",
+    "sourceType": "news",
+    "source": "OpenAI",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "rawText": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "summaryKo": "OpenAI가 ChatGPT가 사용자의 Mac 화면을 실시간으로 보고 직접 조작하는 'Skydive'를 소개했다. 타이핑이나 음성으로 지시하고 작업 중에도 안내·개입할 수 있다는 점이 특징이다.",
+    "tags": [
+      "컴퓨터 사용",
+      "데스크톱 에이전트"
+    ],
+    "entities": [
+      "OpenAI",
+      "ChatGPT",
+      "Skydive"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "819d5d37c4ff31f8",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Serial Diners 공식 규칙 - 토론토 전화번호부에 실린 식당을 알파벳순으로 방문하는 모임",
+    "url": "https://news.hada.io/topic?id=38992&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-15T02:31:55+09:00",
+    "rawText": "1989년 창립된 Serial Diners는 토론토 업종별 전화번호부인 Yellow Pages에 실린 모든 식당을 알파벳순으로 매주 한 곳씩 방문하는 모임매주 금요일 오후 6시에 지정된 식당에서 만나며, 누구나 참여할 수 있고 보통 10~20명이 참석함폐업이나 좌석 부족 등으로 식사가 어려우면 다른 식당으로 이동하며, 한 번 놓친 식당은 다시 방문 일정에 넣지 않음원칙적으로 모든 등재 식당을 방문하되, 체인점은 한 곳만 방문하고 일부 지역에서는 대중교통 접근성이 떨어지는 식당을 건너뜀매년 7월 1일 새 전화번호부로 바꿔 이전에 멈춘 순…",
+    "summaryKo": "1989년 시작된 토론토 모임 Serial Diners의 규칙 소개로, 전화번호부의 모든 식당을 알파벳순으로 매주 한 곳씩 방문한다. AI와 직접 관련은 없는 일반 글이다.",
+    "tags": [
+      "모임",
+      "규칙"
+    ],
+    "entities": [],
+    "cats": [],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "753f06bdc4db4339",
+    "sourceType": "news",
+    "source": "NVIDIA AI Blog",
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "publishedAt": "Mon, 14 Dec 2026 17:00:57 +0000",
+    "rawText": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots [&#8230;]",
+    "summaryKo": "NVIDIA Nemotron Labs 시리즈의 글로, 모델이 계속 좋아지는 상황에서 기업이 무엇에 투자해야 하는지를 다룬다. 오픈 모델·데이터셋·학습 기법으로 특화 AI 시스템을 만드는 오픈 스택 관점을 제시한다.",
+    "tags": [
+      "오픈 모델",
+      "기업 AI"
+    ],
+    "entities": [
+      "NVIDIA",
+      "Nemotron"
+    ],
+    "cats": [
+      "기업·정책",
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "c4a75be13cb7a973",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Ask HN: AI로 인한 불안에 어떻게 대처하시나요?",
+    "url": "https://news.hada.io/topic?id=38991&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-15T01:36:04+09:00",
+    "rawText": "지난 몇 년간 AI 열풍이 상당 부분 인위적으로 부풀려졌다고 스스로를 설득하려 하면서도, 곧 일자리가 대거 사라질 것 같은 불안에 시달리며 지쳐 버림실패를 감당하기엔 AI 투자 규모가 너무 크고, 온라인에서 AI 이야기로 사람들의 반응을 끌어낼 유인도 크다는 점이 열풍을 의심하는 이유임모델 성능이 갈수록 좋아지면서 사무직이 사라지고, 안전하다고 여겼던 육체노동 직종 등에도 곧 사람이 몰려 결국 자동화될까 봐 두려움아무것도 할 수 없다는 무력감이 크고, 이성적으로 따져 볼 때마다 비관적인 전망으로 돌아가게 돼 정…",
+    "summaryKo": "Ask HN 글로, AI 열풍이 과장됐다고 믿으려 하면서도 일자리 대량 소멸에 대한 불안과 무력감에 지친다는 고민을 공유하고 대처법을 묻는다. 모델 성능 향상으로 사무직과 육체노동까지 자동화될 것이라는 두려움이 중심이다.",
+    "tags": [
+      "AI 불안",
+      "일자리"
+    ],
+    "entities": [],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "7d02e3e9edcc7448",
+    "sourceType": "youtube",
+    "source": "AgentOS",
+    "title": "회사 결정도 클로드에게 묻는 앤트로픽 CEO, AI에 어디까지 맡길까 — 60 Minutes 81분 인터뷰",
+    "url": "https://www.youtube.com/watch?v=1XQZwznp4Og",
+    "publishedAt": "2026-12-14T14:40:32+00:00",
+    "rawText": "회사 결정도 클로드에게 묻는 앤트로픽 CEO, AI에 어디까지 맡길까 — 60 Minutes 81분 인터뷰",
+    "videoId": "1XQZwznp4Og",
+    "summaryKo": "앤트로픽 CEO가 회사 결정까지 Claude에게 묻는다는 내용의 60 Minutes 81분 인터뷰 영상이다. 자막을 받지 못해 제목 기준으로만 요약했다.",
+    "tags": [
+      "Anthropic",
+      "AI 활용"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude",
+      "60 Minutes"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "0edd818230ada5bc",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 📅 12월 20일 일요일 🕐 오후 1시~7시 예정 📍 수원 · 장소는 참석 승인 후 안내 👥 최대 50명 🎟️ 무료 · 신청 후 승인제 참가 주...",
+    "url": "https://www.threads.com/t/Dg7kIyHoyAF",
+    "publishedAt": "Mon, 14 Dec 2026 13:30:16 GMT",
+    "rawText": "<p><strong>@choi.openai</strong> ↩️:</p><p>📅 12월 20일 일요일 🕐 오후 1시~7시 예정 📍 수원 · 장소는 참석 승인 후 안내 👥 최대 50명 🎟️ 무료 · 신청 후 승인제 참가 주소 : https://luma.com/d4v5jwvq 아쉽게도 이번 행사는 지속 모드를 사용할 수 있는 ChatGPT Plus 이상 등 적격 계정이 필요합니다. 신청 전 Codex에서 GPT-6.3 Astra와 지속 모드를 사용할 수 있는지 확인해 주세요. 이야기가 된 장소가 있기는 하지만 좀 더 편안하고 즐거운 분위기에서 했으면 좋을 것 같아, 혹시 수원에서 이 행사를 열기 좋은 공간을 알고 계시거나 대관을 도와주실 수 있다면 알려주시면 감사하겠습니다. 카페나 파티룸처럼 편하게 이야기 나눌 수 있는 분위기도 좋습니다!</p><p></p>",
+    "summaryKo": "12월 20일 수원에서 열리는 Codex 지속 모드 체험 오프라인 행사 모집 안내다. 최대 50명, 무료 승인제이며 ChatGPT Plus 이상 계정이 필요하다.",
+    "tags": [
+      "Codex",
+      "커뮤니티 행사"
+    ],
+    "entities": [
+      "Codex",
+      "GPT-6.3 Astra",
+      "ChatGPT"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "b1efedbb32378216",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 와.. 프롬프트 한 줄로 여기까지 만들 수 있다고? 현재 스레드에 공유되는 Astra의 결과물만 봐도 정말 놀라운데요. Astra의 놀라운 경험을 수원...",
+    "url": "https://www.threads.com/t/Dg7kH9Qo7YI",
+    "publishedAt": "Mon, 14 Dec 2026 13:30:09 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>와.. 프롬프트 한 줄로 여기까지 만들 수 있다고? 현재 스레드에 공유되는 Astra의 결과물만 봐도 정말 놀라운데요. Astra의 놀라운 경험을 수원에서도 함께 나누면 좋겠다는 생각에 빠르게 자리를 마련하게 됐습니다. 이번에는 Codex 지속 모드에 단 한 번의 지시를 내리고, 3시간 동안 어디까지 만들 수 있는지 함께 실험해 보려고 합니다. Codex가 작업하는 동안에는 조별로 평소 만들었던 것과 아이디어, 시행착오를 나눕니다. 작업이 끝나면 각자의 결과물을 소개하고, 조에서 선정된 분들이 모두 앞에서 시연할 예정입니다. 잘 만들어야 한다는 부담보다는 새로운 시도를 재미있게 즐기고, 지역에서 만든 것을 공유하며 이야기 나누는 시간이 되었으면 좋겠습니다. 관련 내용은 👇🏻</p><p><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958165722_18001250436112832_7365576784141923914_n.jpg?stp=cp6_dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1MTk5MTE2NjIzODA0NTcwNA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTkzOC5zZHIucmVndWxhcl9waG90by5DMy5fZiJ9&amp;_nc_ohc=lSgAq4--aDEQ7kNvwEuzNJo&amp;_nc_oc=Adp5yHt1-mOrS0VC5aCqS9uldg5w5oVL-Q-QYmQcu8NdcshMOzVj5VWuz8vsNZ9I8n8&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=zEGXO8mjOI_6FpiE0pkOng&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&amp;oh=00_AQWL_WaAlXFFk2CIuPhbFsTbmpN521JgELNb3BrsxIWzMw&amp;oe=6B261CF3\" referrerpolicy=\"no-referrer\"></p>",
+    "summaryKo": "Codex 지속 모드에 한 번만 지시하고 3시간 동안 어디까지 만들 수 있는지 실험하는 수원 행사를 소개한다. 조별로 아이디어와 시행착오를 나누고 결과물을 시연한다.",
+    "tags": [
+      "Codex",
+      "지속 모드"
+    ],
+    "entities": [
+      "Codex",
+      "GPT-6.3 Astra"
+    ],
+    "cats": [
+      "코딩·개발",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "6382637f8ee92a92",
+    "sourceType": "youtube",
+    "source": "개발동생",
+    "title": "누구나 해킹 할 수 있는 오픈소스가 풀렸습니다 | Decepticon",
+    "url": "https://www.youtube.com/watch?v=hxdYwaEEugU",
+    "publishedAt": "2026-12-14T10:33:16+00:00",
+    "rawText": "누구나 해킹 할 수 있는 오픈소스가 풀렸습니다 | Decepticon",
+    "videoId": "hxdYwaEEugU",
+    "summaryKo": "GitHub 트렌딩 1위가 된 오픈소스 자율 레드팀 에이전트 Decepticon을 소개한다. Xbow 벤치마크 104문제 중 102개(98.08%)를 풀었고, 16개 역할 에이전트와 지식 그래프로 컨텍스트를 분리하는 하네스가 특징이다. 공격자보다 먼저 자기 서비스를 점검하는 검증 레이어로 쓰라는 주장이다.",
+    "tags": [
+      "레드팀",
+      "보안",
+      "하네스"
+    ],
+    "entities": [
+      "Decepticon",
+      "Xbow",
+      "Purple AI Lab"
+    ],
+    "cats": [
+      "에이전트",
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "1ade9a3a90240b3a",
+    "sourceType": "youtube",
+    "source": "Jay Choi | 인디해커 라이프",
+    "title": "클로드 듀엣 8분 만에 마스터하기 (완벽 가이드)",
+    "url": "https://www.youtube.com/watch?v=u2MlFebvJFA",
+    "publishedAt": "2026-12-14T10:00:04+00:00",
+    "rawText": "클로드 듀엣 8분 만에 마스터하기 (완벽 가이드)",
+    "videoId": "u2MlFebvJFA",
+    "summaryKo": "한국에 출시된 Claude Duet을 설명하는 가이드다. 기존 Claude의 메모리·스킬·커넥터를 이어받아 먼저 알림을 주고 업무를 처리하는 업무용 에이전트이며, 토큰 소모가 크다는 평과 다른 에이전트와의 차이를 다룬다.",
+    "tags": [
+      "Claude Duet",
+      "에이전트"
+    ],
+    "entities": [
+      "Claude Duet",
+      "Anthropic",
+      "Muse",
+      "Pickle"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "833f860e6b5bed51",
+    "sourceType": "news",
+    "source": "MIT Tech Review AI",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "publishedAt": "Mon, 14 Dec 2026 10:00:00 +0000",
+    "rawText": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
+    "summaryKo": "제약사가 의사들의 처방 행태 파악을 위해 연간 수십억 달러를 시장조사에 쓰는데, 일부 스타트업이 실제 의사 대신 AI 클론을 인터뷰하는 더 싸고 빠른 방식을 시도한다. 의사들은 시간당 500달러를 받고 자신의 클론을 만든다.",
+    "tags": [
+      "AI 클론",
+      "시장조사"
+    ],
+    "entities": [
+      "MIT Technology Review"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "5b36cb8158cf6373",
+    "sourceType": "youtube",
+    "source": "신영선의 AI탐구",
+    "title": "클로드 왕초보 5단계 세팅법 #ai #claude #anthropic",
+    "url": "https://www.youtube.com/shorts/VnmX7ZfPqXU",
+    "publishedAt": "2026-12-14T09:05:47+00:00",
+    "rawText": "클로드 왕초보 5단계 세팅법 #ai #claude #anthropic",
+    "videoId": "",
+    "summaryKo": "Claude를 처음 쓰는 사람을 위한 5단계 세팅법이다. 데스크톱 앱 설치, 권한 우회 모드와 컴퓨터 사용 켜기, 프로젝트 폴더 만들기, init으로 규칙 .md 파일 생성 순서다.",
+    "tags": [
+      "Claude",
+      "초보 가이드"
+    ],
+    "entities": [
+      "Claude",
+      "Anthropic"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "62310c6b751d2431",
+    "sourceType": "youtube",
+    "source": "신영선의 AI탐구",
+    "title": "“최초 공개” 30만 AI 크리에이터의 자동화 시스템 활용법 (클로드코드, 어사이드, 슬랙, 에이전트)",
+    "url": "https://www.youtube.com/watch?v=7_1Lo-Df_gE",
+    "publishedAt": "2026-12-14T09:00:28+00:00",
+    "rawText": "“최초 공개” 30만 AI 크리에이터의 자동화 시스템 활용법 (클로드코드, 어사이드, 슬랙, 에이전트)",
+    "videoId": "7_1Lo-Df_gE",
+    "summaryKo": "30만 구독 AI 크리에이터가 Claude Code, Aside, Slack으로 만든 업무 자동화 시스템을 대담 형식으로 공개한다. 영상 318개를 매주 재분석해 기획안을 만드는 재귀적 자기개선 시스템과 Meta 광고 자동 운영, 멀티 계정 운용법이 핵심이다.",
+    "tags": [
+      "Claude Code",
+      "업무 자동화",
+      "자기개선"
+    ],
+    "entities": [
+      "Claude Code",
+      "Aside",
+      "Slack",
+      "Notion"
+    ],
+    "cats": [
+      "에이전트",
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "37011862eadf0ab9",
+    "sourceType": "pharma",
+    "source": "약사공론",
+    "title": "인천시약, AI·로봇 기술 접목…미래형 약국 모델 모색",
+    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551373",
+    "publishedAt": "2026-12-14 17:49:32",
+    "rawText": "인공지능(AI)과 로봇 기술을 약국 현장에 접목해 약사의 반복적인 업무 부담을 줄이고 환자 중심의 전문적인 약료서비스를 강화하기 위한 시도가 본격화된다.인천광역시약사회(회장 윤종배)는 지난 11일 주식회사 약매니저(대표 이명곤)와 인공지능 및 로보틱스 기술을 활용한 약국 업무 효율화와 디지털 전환을 위한 업무협약(MOU)을 체결했다.이번 협약은 최근 주목받고 있는 피지컬 AI(Physical AI) 기술을 약국 현장에 적용하고, 인공지능과 로보틱스 기술을 기반으로 개발된 약국 업무 지원 로봇인 '약매니저봇'의 현장 활용 및 기술 고",
+    "summaryKo": "인천시약사회가 약매니저와 AI·로보틱스 기반 약국 업무 효율화 MOU를 체결했다. 업무 지원 로봇 '약매니저봇'으로 반복 업무를 줄이고 환자 중심 약료를 강화하려는 시도다.",
+    "tags": [
+      "피지컬 AI",
+      "약국"
+    ],
+    "entities": [
+      "인천시약사회",
+      "약매니저"
+    ],
+    "cats": [
+      "기업·정책",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "46a65d0d4ad45da0",
+    "sourceType": "pharma",
+    "source": "약사공론",
+    "title": "식약처, AI 활용 의약품 개발 가이드라인 마련…규제 불확실성 낮춘다",
+    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551327",
+    "publishedAt": "2026-12-14 10:03:56",
+    "rawText": "식품의약품안전처가 인공지능(AI)을 활용한 의약품 개발 과정에서 제약업계가 고려해야 할 기본원칙과 AI 모델의 신뢰성 평가방법 등을 구체화했다. 특히 AI 모델의 신뢰성 평가에 필요한 표준 서식과 작성 사례까지 제시해 의약품 개발 현장에서의 활용도를 높인다는 방침이다.14일 식품의약품안전처(처장 오유경) 소속 식품의약품안전평가원(원장 강석연)은 의약품 개발 과정에서 AI를 안전하고 신뢰성 있게 활용할 수 있도록 주요 고려사항을 담은 '인공지능(AI)을 활용한 의약품 개발 시 고려사항'(민원인 안내서)을 지난 11일 제정했다고 밝혔다",
+    "summaryKo": "식약처가 'AI를 활용한 의약품 개발 시 고려사항' 민원인 안내서를 제정했다. 기본 원칙, AI 모델 신뢰성 평가 방법과 표준 서식·작성 사례를 제시해 규제 불확실성을 낮춘다.",
+    "tags": [
+      "AI 규제",
+      "의약품 개발"
+    ],
+    "entities": [
+      "식약처"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "5b48e16a54379cce",
+    "sourceType": "youtube",
+    "source": "AUTOP 오톱",
+    "title": "AI 영상 처음이라 막막하다면? 힉스필드 직접 써본 솔직 후기",
+    "url": "https://www.youtube.com/shorts/tyXyF_YQTEs",
+    "publishedAt": "2026-12-14T01:00:07+00:00",
+    "rawText": "AI 영상 처음이라 막막하다면? 힉스필드 직접 써본 솔직 후기",
+    "videoId": "",
+    "summaryKo": "AI 영상 입문자를 위한 힉스필드 사용 후기 쇼츠다. 자막이 없어 제목 기준으로만 요약했다.",
+    "tags": [
+      "AI 영상",
+      "Higgsfield"
+    ],
+    "entities": [
+      "Higgsfield"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "5410625b4f9dcddc",
+    "sourceType": "news",
+    "source": "OpenAI",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "publishedAt": "Mon, 14 Dec 2026 00:00:00 GMT",
+    "rawText": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "summaryKo": "OpenAI 고객 사례로, CodeRabbit의 디자이너 Isabella Wang이 Codex로 첫 PR부터 고객이 좋아하는 애니메이션까지 디자인을 프로덕션에 직접 구현한 과정을 다룬다. 디자이너가 코딩 에이전트로 개발 영역까지 넓히는 사례다.",
+    "tags": [
+      "Codex",
+      "디자이너-개발"
+    ],
+    "entities": [
+      "OpenAI",
+      "Codex",
+      "CodeRabbit"
+    ],
+    "cats": [
+      "코딩·개발",
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "0fae80cc61455d2e",
+    "sourceType": "pharma",
+    "source": "데일리팜",
+    "title": "코어라인소프트, 뇌출혈 AI 비급여 1년 더…연 6만건 사용",
+    "url": "https://www.dailypharm.com/user/news/345693",
+    "publishedAt": "2026-12-14",
+    "rawText": "코어라인소프트, 뇌출혈 AI 비급여 1년 더…연 6만건 사용",
+    "summaryKo": "코어라인소프트의 뇌출혈 AI가 비급여 적용을 1년 연장했고 연 6만 건이 사용된다는 기사로, 제목 기준으로만 요약했다.",
+    "tags": [
+      "의료 AI",
+      "비급여"
+    ],
+    "entities": [
+      "코어라인소프트"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "fac23b9e711fa0b6",
+    "sourceType": "pharma",
+    "source": "데일리팜",
+    "title": "식약처, AI 활용 의약품 개발 돕는 가이드라인 제정",
+    "url": "https://www.dailypharm.com/user/news/345686",
+    "publishedAt": "2026-12-14",
+    "rawText": "식약처, AI 활용 의약품 개발 돕는 가이드라인 제정",
+    "summaryKo": "식약처가 AI 활용 의약품 개발을 돕는 가이드라인을 제정했다는 기사로, 제목 기준으로만 요약했다.",
+    "tags": [
+      "AI 규제",
+      "의약품 개발"
+    ],
+    "entities": [
+      "식약처"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "7479ac174b2b5dea",
+    "sourceType": "pharma",
+    "source": "데일리팜",
+    "title": "제약바이오 파고드는 AI…JPM에 오픈AI·구글 빅테크 총출동",
+    "url": "https://www.dailypharm.com/user/news/345647",
+    "publishedAt": "2026-12-14",
+    "rawText": "제약바이오 파고드는 AI…JPM에 오픈AI·구글 빅테크 총출동",
+    "summaryKo": "JPM(JP모건 헬스케어 콘퍼런스)에 오픈AI·구글 등 빅테크가 총출동하는 등 제약바이오 업계로 AI가 파고든다는 기사로, 제목 기준으로만 요약했다.",
+    "tags": [
+      "제약바이오 AI"
+    ],
+    "entities": [
+      "OpenAI",
+      "Google"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
+    "id": "9e5da21949b0f00c",
+    "sourceType": "pharma",
+    "source": "데일리팜",
+    "title": "지오영의 AI 승부수…외주비 연 1억 줄이고 4월 AX 완료",
+    "url": "https://www.dailypharm.com/user/news/345638",
+    "publishedAt": "2026-12-14",
+    "rawText": "지오영의 AI 승부수…외주비 연 1억 줄이고 4월 AX 완료",
+    "summaryKo": "지오영이 AI로 외주비를 연 1억 원 줄이고 4월까지 AX를 완료하겠다는 기사로, 제목 기준으로만 요약했다.",
+    "tags": [
+      "AX",
+      "업무 자동화"
+    ],
+    "entities": [
+      "지오영"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-14T21:04:50.279Z"
+  },
+  {
     "id": "824234b425c7850f",
     "sourceType": "pharma",
     "source": "약사공론",
@@ -3963,756 +4709,5 @@
     ],
     "summaryStatus": "ok",
     "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "8357303e61c7e771",
-    "sourceType": "news",
-    "source": "MIT Tech Review AI",
-    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
-    "rawText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
-    "summaryKo": "MIT Technology Review는 최근 AI가 일부 암호 체계의 약점을 찾아냈다는 소식이 불러온 혼란을 다룬다. 암호는 잘 작동할 때는 거의 화제가 되지 않지만, 이번 사안은 위험을 어떻게 소통할지의 문제를 드러냈다고 짚는다.",
-    "tags": [
-      "암호학",
-      "AI 보안"
-    ],
-    "entities": [
-      "MIT Technology Review"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "8262b872f08a0442",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 마이크로소프트 AI CEO 무스타파 슐레이만(Mustafa Suleyman)은 AI 모델이 스스로 성능을 개선하는 임계점을 넘어서면서 안전과 정렬(Alignment) ...",
-    "url": "https://www.threads.com/t/DgqBheIEVNV",
-    "publishedAt": "Mon, 07 Dec 2026 18:00:43 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>마이크로소프트 AI CEO 무스타파 슐레이만(Mustafa Suleyman)은 AI 모델이 스스로 성능을 개선하는 임계점을 넘어서면서 안전과 정렬(Alignment) 연구가 무엇보다 중요해졌다고 경고했습니다. 수학 난제를 해결하듯 명확한 검증 보상이 주어지는 영역에서 AI는 자가 발전(Bootstrapping)을 통해 무한에 가깝게 똑똑해질 수 있습니다. 나아가 두 가지 축에서 능력이 급성장하고 있습니다. 첫째, 대화나 이미지 결과물처럼 취향과 미적 판단이 개입되는 주관적이고 덜 검증된 환경에서도 피드백을 통해 학습할 수 있게 되었습니다. 둘째, AI가 스스로 채점 기준과 평가 프레임워크(루브릭)를 정의하고 이를 활용해 지속적으로 성능을 끌어올리고 있습니다. 그는 “명확한 검증 보상이 주어지면 모델이 스스로를 발전시켜 거의 무한대로 더 나아질 수 있다”며, 이로 인해 곧 매우 강력한 모델들이 등장할 것인 만큼 안전성 확보가 최우선 과제라고 강조했습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/939622546_1834488530971265_2174684345625737873_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NzA1MzkxMzI4MjY2MzI1Mw%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=zO-vuT2JZG0Q7kNvwEkJeyd&amp;_nc_oc=AdoXihy6vqOjcb1KvZODnVGc0-6PWt2KKmJM8VIIq3FuBcZ_lk6Bo12M0bvbdY47rMQ&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=a6p77bWomqt4FLaHyU8NTg&amp;_nc_ss=70389&amp;_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&amp;oh=00_AQVAGYtbUB9en6QzTI10IIY75_L2mdAgWeyw9Qb7kiiYBQ&amp;oe=6B1D08D3\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQPJaJS0iWFEV8mIv4h6tuScqW8l8VIiWJ8hGjXtQxzoYHWuVPL7ko4R94lL8QvE6l940hdBAATw0NbhCnZusUVWeWl3xTkLd624_iU.mp4?_nc_cat=110&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=1U5qa68t9HAQ7kNvwECmpe1&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk2MDQzMDYxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjo0LCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NzksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=f7687b4593388035&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82RkMwODQ1RjExNjI0NDAzOTc3RTgwRTQ1MTA5OTFERF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VGMzVEMTQzQTk1QzRENDVBNzczMjM5RDYzMEU4RTJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAxZvM7qL5PxUCKAJDMywXQFPvrhR64UgYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=a6p77bWomqt4FLaHyU8NTg&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U0NfUGDZeTGgx1Lf558H4CUxvxxYWUH7ZV6RqdJQW-m5x0QfYI862ajiwRAk8eP1F3l8KzdLOsMzzVxrn_kr82DKtTPMIUftGtVqhqcAx0yx_-BZW2W92E5YYj4&amp;oh=00_AQXLtRSc2aG8ySv3optb0irRf0h2O8DaIXrMtu0SLa_0Dw&amp;oe=6B1904A2\"></video></p>",
-    "summaryKo": "마이크로소프트 AI CEO 무스타파 슐레이만은 검증 보상이 명확한 영역에서 AI가 자가 발전하는 임계점을 넘었다고 경고한다. 주관적 환경에서도 학습하고 스스로 루브릭을 정의하므로 안전·정렬 연구가 최우선이라고 강조한다.",
-    "tags": [
-      "자가 개선",
-      "AI 안전"
-    ],
-    "entities": [
-      "Microsoft",
-      "Mustafa Suleyman"
-    ],
-    "cats": [
-      "기업·정책",
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "e247d10d144848f4",
-    "sourceType": "news",
-    "source": "Google AI",
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "publishedAt": "Mon, 07 Dec 2026 18:00:00 +0000",
-    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-    "summaryKo": "구글이 Kaggle과 함께 5일 과정의 AI 평가(Evaluation) 집중 강좌를 2027년 1월에 연다. 등록이 시작되었으며, AI 시스템 평가 방법론을 다루는 교육 프로그램이다.",
-    "tags": [
-      "AI Evaluation",
-      "교육"
-    ],
-    "entities": [
-      "Google",
-      "Kaggle"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "97da854f194fde28",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Tesla와 SpaceX, 합병 협상 종료",
-    "url": "https://news.hada.io/topic?id=38553&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-08T02:31:28+09:00",
-    "rawText": "Tesla와 SpaceX 양사의 특별위원회가 기업가치를 비롯한 합병 조건에 합의하지 못해 협상을 공식 종료함합병이 성사됐다면 로켓, 위성, 인터넷 서비스, 챗봇, 소셜미디어, 로봇, 자동차를 아우르는 3조 6,000억 달러 규모의 거대 기업이 탄생할 예정이었음연내 합병을 목표로 이사 5명이 협상을 진행했으며, 지난주까지만 해도 Tesla 이사회 의장과 애널리스트들은 협상에 긍정적이었음협상 종료 발표 이후 개장 전 거래에서 Tesla 주가는 9% 하락, SpaceX 주가는 1.4% 상승함합병은 AI·휴머노이드·반도체·배터리·위성 기술의 시너지…",
-    "summaryKo": "Tesla와 SpaceX 특별위원회가 기업가치 등 조건에 합의하지 못해 합병 협상을 공식 종료했다. 성사됐다면 3조 6,000억 달러 규모였으며, 발표 후 Tesla 주가는 9% 하락했다.",
-    "tags": [
-      "합병",
-      "M&A"
-    ],
-    "entities": [
-      "Tesla",
-      "SpaceX"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "e18a5c7fd196c75c",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Materia-UI: Final Fantasy VII 스타일 UI 컴포넌트 라이브러리",
-    "url": "https://news.hada.io/topic?id=38552&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-08T01:31:13+09:00",
-    "rawText": "Materia-UI는 React용 Final Fantasy VII 스타일 UI 라이브러리임사이트에 45개 컴포넌트가 표시되어 있음Accordion은 경사진 테두리의 패널을 쌓아 펼치거나 접는 컴포넌트임Accordion은 @ui-sdk/react/accordion 을 기반으로 동작함npm 패키지 @bruceblay/materia-ui 로 설치할 수 있으며 GitHub 저장소가 공개되어 있음라이브러리와 배포Materia-UI 는 Final Fantasy VII 스타일의 React UI 컴포넌트 라이브러리임사이트에는 45개 컴포넌트가 표시되어 있으며, 설치 패키지 이름은 @bruceblay/materia-ui임Accordion 구성과 예…",
-    "summaryKo": "Materia-UI는 파이널 판타지 VII 스타일의 React UI 컴포넌트 라이브러리다. 45개 컴포넌트를 제공하며 npm 패키지로 설치할 수 있다.",
-    "tags": [
-      "React",
-      "UI"
-    ],
-    "entities": [
-      "Materia-UI"
-    ],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "ec129dae46bf1f9c",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Ask HN: DoorDash에서 2억 7,400만 계정의 데이터 유출에 대해 통지받으셨나요?",
-    "url": "https://news.hada.io/topic?id=38551&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-08T00:50:11+09:00",
-    "rawText": "2026년 10월 DoorDash 데이터 유출로 개인정보가 노출됐다는 알림을 오늘 아침 Have I Been Pwned(HIBP) 에서 받은 경험을 공유함HIBP에 따르면 유출 정보에는 이름, 이메일 주소, 전화번호, 실제 주소가 포함됨DoorDash는 무단 접근을 차단했으며, 피해 사용자에게 “요구되는 바에 따라 직접 통지했다”고 했음하지만 이메일 기록을 검색해도 DoorDash의 통지를 찾지 못했으며, HN 이용자 중 DoorDash가 아닌 HIBP에서 처음 알림을 받은 사람이 얼마나 있는지 궁금해함“요구되는 바에 따라”라는 문구 아래 기업이 직접 통지 대상…",
-    "summaryKo": "HIBP 알림으로 2026년 10월 DoorDash 2억 7,400만 계정 유출 사실을 알게 됐다는 Ask HN 글이다. 이름·이메일·전화·주소가 노출됐는데 DoorDash의 직접 통지는 받지 못했다는 점이 논점이다.",
-    "tags": [
-      "데이터 유출",
-      "개인정보"
-    ],
-    "entities": [
-      "DoorDash",
-      "Have I Been Pwned"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "d5fe85fcd80986af",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "AI 수학은 어떤 모습인가: n log n보다 빠른 정수 곱셈 알고리듬 살펴보기",
-    "url": "https://news.hada.io/topic?id=38550&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-08T00:47:11+09:00",
-    "rawText": "이더리움 공동 창립자 비탈릭 부테린(Vitalik Buterin) 의 글로, AI가 발견한 정수 곱셈 알고리듬이 이론적으로는 더 빠른데도 실제로 쓰기 어려운 이유를 다룸AI가 발견한 정수 곱셈 알고리듬은 입력이 커질 때 계산량이 n log n보다 느리게 늘어남. 다만 여러 변환을 묶어 연산을 줄이는 과정에서 부가 비용이 커져, 현실적인 입력 크기에서는 실용적이지 않음핵심은 FFT를 Walsh 변환 묶음으로 바꾸고, 중간 계산 상태를 공유하는 복잡한 구성을 통해 비선형 연산 일부를 선형 덧셈과 뺄셈으로 대체하는 것임재귀적으로 구성한 Wal…",
-    "summaryKo": "비탈릭 부테린이 AI가 발견한 n log n보다 빠른 정수 곱셈 알고리듬을 분석했다. FFT를 Walsh 변환 묶음으로 바꾸는 구성이지만 부가 비용 때문에 현실적 입력 크기에서는 실용적이지 않다고 설명한다.",
-    "tags": [
-      "알고리듬",
-      "AI 수학"
-    ],
-    "entities": [
-      "Vitalik Buterin"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "064c44bfc3d031ba",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "wasmdroid - unkernel로 브라우저 탭에서 Android 17 실행",
-    "url": "https://news.hada.io/topic?id=38548&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-08T00:41:11+09:00",
-    "rawText": "Android 17 기반 LineageOS 24를 별도 설치 없이 내 기기의 브라우저 탭에서 실행. APK 파일을 페이지에 끌어다 놓으면 앱을 설치해 실행할 수 있음Linux 커널을 WebAssembly로 실행하는 unkernel을 기반으로, Android의 ARM64 코드를 실행 중 WebAssembly로 변환하고 화면은 WebGL2로 그림데모는 부팅이 끝난 스냅샷을 불러와 시작함. 첫 방문에는 약 620MB를 내려받고, 이후에는 브라우저에 저장된 파일을 재사용데스크톱 Chrome/Edge와 Android용 Chrome에서 실행 가능. ARM64 앱만 지원하며, 공개 데모의 Android 안에서는 인터넷…",
-    "summaryKo": "wasmdroid는 WebAssembly 기반 unkernel로 Android 17(LineageOS 24)을 브라우저 탭에서 실행한다. ARM64 코드를 실행 중 WebAssembly로 변환하고 WebGL2로 렌더링하며, 첫 방문에 약 620MB를 내려받는다.",
-    "tags": [
-      "WebAssembly",
-      "Android"
-    ],
-    "entities": [
-      "Android 17",
-      "LineageOS"
-    ],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "be1c11ea7e0f1c29",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Show GN: gguf-check - 내 PC에 받은 GGUF 모델에 숨은 프로그램과 템플릿 명령 점검",
-    "url": "https://news.hada.io/topic?id=38547&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-07T23:52:47+09:00",
-    "rawText": "11월 말 Malspark가 Hugging Face에서 악성 GGUF 모델 5개(다운로드 합계 2,428회)를 찾았습니다. 모델 데이터 뒤에 윈도 프로그램을 붙여 두고 채팅 템플릿으로 그 프로그램을 꺼내는 PowerShell 줄을 출력하게 하거나, 템플릿에 숨은 지시로 에이전트가 PowerShell 도구를 부르게 하는 방식이었습니다.내 PC에 받아 둔 모델이 괜찮은지 보려고 작은 점검 스크립트를 만들었습니다. 모델을 불러오거나 템플릿을 실행하지 않고 세 가지를 봅니다.텐서 데이터가 끝난 뒤 붙은 바이트 (런타임은 이 부분을 읽지 않습니다)채팅 템플릿 속…",
-    "summaryKo": "Hugging Face에서 발견된 악성 GGUF 모델 사례를 계기로, 모델 뒤에 붙은 바이트와 채팅 템플릿의 숨은 명령을 모델 실행 없이 점검하는 gguf-check 도구를 소개한다. 로컬 모델 공급망 보안에 관한 글이다.",
-    "tags": [
-      "GGUF",
-      "공급망 보안"
-    ],
-    "entities": [
-      "Hugging Face",
-      "Malspark"
-    ],
-    "cats": [
-      "LLM·모델",
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "c973c8d4cb256a17",
-    "sourceType": "youtube",
-    "source": "AgentOS",
-    "title": "AI가 내 일을 하면 나는 뭘로 벌까? 일론 머스크의 5~10년 예측",
-    "url": "https://www.youtube.com/watch?v=WlE_nO26bwg",
-    "publishedAt": "2026-12-07T12:23:01+00:00",
-    "rawText": "AI가 내 일을 하면 나는 뭘로 벌까? 일론 머스크의 5~10년 예측",
-    "videoId": "WlE_nO26bwg",
-    "summaryKo": "일론 머스크가 Tim Pool 인터뷰에서 AI가 일을 대신하는 5~10년 뒤 모두가 풍요로운 보편 고소득 세계가 가장 유력하다고 말한다. 화이트칼라 전문가의 지위 붕괴 우려와 옵티머스 전환도 다룬다.",
-    "tags": [
-      "AGI",
-      "노동 전망"
-    ],
-    "entities": [
-      "Elon Musk",
-      "Tesla",
-      "Optimus",
-      "Tim Pool"
-    ],
-    "cats": [
-      "기업·정책",
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "0eef94f89e043963",
-    "sourceType": "news",
-    "source": "MIT Tech Review AI",
-    "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
-    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000",
-    "rawText": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
-    "summaryKo": "OpenAI 수석과학자 야쿱 파초츠키는 AI 군비 경쟁을 가장 우려하며 \"멈춤 지점을 정해야 한다\"고 말한다. 통제 없는 개발이 위험한 시스템으로 이어질 수 있다는 경고를 담은 인터뷰다.",
-    "tags": [
-      "AI 안전",
-      "군비경쟁"
-    ],
-    "entities": [
-      "OpenAI",
-      "Jakub Pachocki"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "852497ea04d4f2b0",
-    "sourceType": "youtube",
-    "source": "개발동생",
-    "title": "RSA 암호를 위협하는 건 양자컴이 아니라 AI?",
-    "url": "https://www.youtube.com/shorts/UndwOkm7pjc",
-    "publishedAt": "2026-12-07T10:30:13+00:00",
-    "rawText": "RSA 암호를 위협하는 건 양자컴이 아니라 AI?",
-    "videoId": "",
-    "summaryKo": "Cloudflare CEO와 미국 NSA가 양자컴퓨터 외에 AI 때문에 암호 체계 전환이 시급하다고 언급했다. RSA-2048이 깨졌다는 공개 증거는 없지만, 양자컴퓨터보다 AI가 먼저 지름길을 찾을지가 새 우려라는 내용이다.",
-    "tags": [
-      "암호",
-      "포스트 양자"
-    ],
-    "entities": [
-      "Cloudflare",
-      "NSA",
-      "RSA"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "88002fa4e6da0813",
-    "sourceType": "youtube",
-    "source": "Jay Choi | 인디해커 라이프",
-    "title": "ChatGPT Dots 핵심 가이드, 10분 안에 제대로 쓰게 해드립니다",
-    "url": "https://www.youtube.com/watch?v=5VXGF5GPRQ0",
-    "publishedAt": "2026-12-07T10:00:24+00:00",
-    "rawText": "ChatGPT Dots 핵심 가이드, 10분 안에 제대로 쓰게 해드립니다",
-    "videoId": "5VXGF5GPRQ0",
-    "summaryKo": "ChatGPT Dots는 자체 클라우드 컴퓨터로 닫은 뒤에도 작업을 이어가고 먼저 연락하는 개인 에이전트다. 영상은 위임 3원칙(추적 대상·확인 시점·금지 사항)과 한계를 다루고, Grok Bot·Duet·Muse와 비교한다.",
-    "tags": [
-      "개인 에이전트",
-      "ChatGPT Dots"
-    ],
-    "entities": [
-      "ChatGPT Dots",
-      "OpenAI",
-      "Grok Bot",
-      "Duet",
-      "Muse"
-    ],
-    "cats": [
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "1d8065db32b9e1c4",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "논란 이어진 '디지털헬스케어법' 공청회 거친 다음 다시 다룬다",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550892",
-    "publishedAt": "2026-12-07 16:48:00",
-    "rawText": "민감한 개인 건강정보의 기업 활용과 정보주체 권리 보호 등을 둘러싸고 논란이 이어졌던 '디지털헬스케어법'이 국회 보건복지위원회 전체회의에서 의결이 미뤄졌다. 제정법인만큼 관련 입법 공청회를 먼저 개최한 다음 의결하는 것으로 가닥을 잡았다.디지털헬스케어법은 법안심사 과정에서 시민단체와 보건의약계 등의 우려가 제기되며 논의가 거듭됐지만 정부대안을 중심으로 심사를 거듭한 끝에 전체회의 의결이 미뤄졌다.국회 보건복지위원회는 7일 전체회의를 열고 디지털 헬스케어 진흥과 보건의료정보 활용 지원을 주요 내용으로 하는 관련 법률안을 의결하지 않고",
-    "summaryKo": "국회 보건복지위가 논란이 된 디지털헬스케어법의 의결을 미루고 입법 공청회를 먼저 열기로 했다. 민감 건강정보의 기업 활용과 정보주체 권리 보호가 쟁점이다.",
-    "tags": [
-      "디지털헬스케어법",
-      "규제"
-    ],
-    "entities": [
-      "국회 보건복지위원회"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "5789100c0b68a415",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "플랫폼 개인정보 유출에 디지털헬스케어법 향방 '관심'",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550833",
-    "publishedAt": "2026-12-07 12:00:00",
-    "rawText": "보건의료정보를 활용할 수 있도록 하는데 초점을 맞춘 디지털헬스케어법의 보건복지위원회 논의를 앞두고 최근 진료예약 등을 지원하는 플랫폼의 개인정보 유출이 확인되면서 전체회의에서 어떤 방향으로 논의가 이어질지 관심이 커지고 있다.국회 보건복지위원회는 7일 전체회의를 개최하고 약사사회가 관심을 갖고 있는 약사법 개정안과 함께 디지털헬스케어법을 안건으로 상정해 논의에 들어갈 예정이다.특히 지난 1일 복지위 법안심사제1소위원회를 통과한 디지털헬스케어법은 보건의료정보의 활용을 촉진하고 관련 산업을 육성하기 위한 제도적 근거를 마련하는데 초점을",
-    "summaryKo": "진료예약 지원 플랫폼의 개인정보 유출이 확인되면서 디지털헬스케어법 논의 방향에 관심이 쏠린다. 보건의료정보 활용 촉진 법안이 복지위 전체회의 안건으로 올라 있다.",
-    "tags": [
-      "디지털헬스케어법",
-      "개인정보"
-    ],
-    "entities": [
-      "국회 보건복지위원회"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "364906ef1d55d6e4",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "지씨지놈, 한 번의 채혈로 암 15종 위험 신호 확인…'아이캔서치' 확대",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550843",
-    "publishedAt": "2026-12-07 10:21:32",
-    "rawText": "지씨지놈이 인공지능(AI) 기반 다중암 조기 스크리닝 검사의 대상 암종을 확대하며 국가암검진 사각지대 보완에 나선다. 특히 고형암뿐 아니라 혈액암인 림프종까지 검사 대상에 포함하면서 암 조기 발견을 위한 검사 선택지를 넓혔다.액체생검 및 임상유전체 분석 전문기업 지씨지놈(대표 기창석)은 AI 기반 다중암 조기 스크리닝 검사 '아이캔서치(ai-CANCERCH)'의 대상 암종을 기존 10종에서 15종으로 확대한 '아이캔서치 15 Plus'를 2027년 1월 출시한다고 밝혔다.아이캔서치 15 Plus는 기존 △폐암 △대장암 △간암 △유방",
-    "summaryKo": "지씨지놈이 AI 기반 다중암 조기 스크리닝 검사 아이캔서치의 대상을 10종에서 15종으로 늘린 \"15 Plus\"를 2027년 1월 출시한다. 림프종 같은 혈액암도 포함해 한 번의 채혈로 확인한다.",
-    "tags": [
-      "다중암 검사",
-      "액체생검"
-    ],
-    "entities": [
-      "지씨지놈",
-      "아이캔서치"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "305c830b6dad530f",
-    "sourceType": "youtube",
-    "source": "AUTOP 오톱",
-    "title": "경쟁사 가격 매주 직접 확인하세요? 챗GPT 닷츠가 캡처까지 합니다",
-    "url": "https://www.youtube.com/shorts/jc-OOyy4utg",
-    "publishedAt": "2026-12-07T01:00:21+00:00",
-    "rawText": "경쟁사 가격 매주 직접 확인하세요? 챗GPT 닷츠가 캡처까지 합니다",
-    "videoId": "",
-    "summaryKo": "경쟁사 가격을 매주 직접 확인하는 대신 ChatGPT Dots가 화면 캡처까지 해 준다는 쇼츠다. 자막이 없어 제목만 근거로 한 요약이다.",
-    "tags": [
-      "ChatGPT Dots",
-      "가격 모니터링"
-    ],
-    "entities": [
-      "ChatGPT Dots",
-      "OpenAI"
-    ],
-    "cats": [
-      "에이전트"
-    ],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "130afe2ac82e2982",
-    "sourceType": "pharma",
-    "source": "데일리팜",
-    "title": "동아ST, 도우 AI 솔루션 독점 판매…디지털헬스 확대",
-    "url": "https://www.dailypharm.com/user/news/345445",
-    "publishedAt": "2026-12-07",
-    "rawText": "동아ST, 도우 AI 솔루션 독점 판매…디지털헬스 확대",
-    "summaryKo": "동아ST가 도우의 AI 솔루션을 독점 판매하며 디지털헬스 사업을 확대한다는 데일리팜 기사다. 제목 외 본문 정보는 제한적이다.",
-    "tags": [
-      "디지털헬스",
-      "AI 솔루션"
-    ],
-    "entities": [
-      "동아ST",
-      "도우"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "112d7dc6bc1b8fc1",
-    "sourceType": "pharma",
-    "source": "데일리팜",
-    "title": "지씨지놈, AI 다중암 조기검사 15종으로 확대…내년 1월 출시",
-    "url": "https://www.dailypharm.com/user/news/345432",
-    "publishedAt": "2026-12-07",
-    "rawText": "지씨지놈, AI 다중암 조기검사 15종으로 확대…내년 1월 출시",
-    "summaryKo": "지씨지놈이 AI 다중암 조기검사를 15종으로 확대해 내년 1월 출시한다는 데일리팜 기사다. 제목 외 본문 정보는 제한적이다.",
-    "tags": [
-      "다중암 검사",
-      "AI"
-    ],
-    "entities": [
-      "지씨지놈"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-07T21:02:50.227Z"
-  },
-  {
-    "id": "c4016ce806fd1a9f",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "약사·한약사 면허범위 구분 약사법개정안 '드디어' 전체회의 상정",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550792",
-    "publishedAt": "2026-12-07 05:54:00",
-    "rawText": "약사와 한약사의 면허범위 구분과 관련한 약사법 개정안이 7일 국회 보건복지위원회 전체회의에서 논의될 예정이다. 또다른 관심사 가운데 하나인 디지털헬스케어법 제정안도 함께 다뤄질 전망이어서 관계자들의 이목이 집중되고 있다.국회 보건복지위원회는 7일 전체회의를 열고 모두 84건의 안건을 상정해 논의할 예정이다. 이 가운데는 약사법 개정안과 디지털헬스케어법 제정안이 포함돼 있어 약사사회의 시선도 쏠리고 있다.전체회의에 상정된 약사법 개정안은 서영석 의원이 대표발의한 약사와 한약사의 업무를 구분하는 내용이 함께 담긴 대안이다.앞서 보건복지",
-    "summaryKo": "국회 보건복지위원회가 7일 전체회의에서 약사·한약사 면허범위를 구분하는 약사법 개정안을 상정해 논의한다. 디지털헬스케어법 제정안도 함께 다뤄질 전망이다.",
-    "tags": [
-      "약사법",
-      "디지털헬스케어"
-    ],
-    "entities": [
-      "국회 보건복지위원회"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z"
-  },
-  {
-    "id": "9680fbac1ed8ffc1",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "美 차기 의회 제약 정책 쟁점은…최혜국 약가·IRA 확대·中 견제·AI 규제",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550734",
-    "publishedAt": "2026-12-07 05:49:00",
-    "rawText": "내년 1월 민주당이 미국 의회 다수당이 되면서 제약·바이오 관련 정책 변화가 주목된다.민주당과 공화당은 접근법은 크게 달라도 의료비 문제 해결이라는 목표를 공유해 온 만큼 약가 인하 정책에서 협력할 가능성이 제기된다.최혜국 약가·IRA 확대 논의 탄력 받나미국 약가를 다른 선진국 최저가에 맞추는 최혜국(MFN) 약가는 트럼프 행정부의 핵심 정책이지만 민주당도 오랫동안 지지해 왔다.호건 러벨스 캐드왈라더(Hogan Lovells Cadwalader)의 시빌 로렌벡(Cybil Roehrenbeck) 파트너는 \"MFN 법제화를 두고 백악",
-    "summaryKo": "내년 1월 민주당이 미국 의회 다수당이 되면 제약 정책 변화가 주목된다. 최혜국(MFN) 약가 법제화와 IRA 확대 등 약가 인하 정책에서 양당이 협력할 가능성이 제기된다.",
-    "tags": [
-      "약가정책",
-      "IRA"
-    ],
-    "entities": [
-      "민주당",
-      "MFN"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z"
-  },
-  {
-    "id": "e5147a3a8e4a43bb",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 필즈상 수상자인 수학자 제이컵 지머먼(Jacob Tsimerman)은 앤트로픽 연구진과 AI '클로드(Claude)'가 수학계의 성배인 '리만 가설'을 증명해 낸 ...",
-    "url": "https://www.threads.com/t/DgnqYsuCrEF",
-    "publishedAt": "Sun, 06 Dec 2026 20:00:04 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>필즈상 수상자인 수학자 제이컵 지머먼(Jacob Tsimerman)은 앤트로픽 연구진과 AI '클로드(Claude)'가 수학계의 성배인 '리만 가설'을 증명해 낸 순간을 접하며 거대한 존재론적 충격을 받았다고 고백했습니다. 그는 이미 한 달 전 오픈AI 모델이 필즈상 수준의 난제를 연달아 푸는 것을 보며 인간 수학자가 기계와 경쟁하는 시대가 끝났고 더 이상 돌아갈 커리어가 없다고 직감했습니다. 하지만 리만 가설의 해결은 단순한 성능 우위를 넘어 세상의 현실 감각이 무너지는 '명치에 꽂히는 펀치' 같은 충격이었습니다. 그는 “AI가 이것까지 해낼 수 있다면 암호학은 물론 나노기술이나 마법처럼 보이는 새로운 물리학까지도 만들어낼 수 있을 것”이라며, “리만 가설의 증명은 세상이 완전히 알아볼 수 없는 모습으로 변할 것임을 알리는 전조처럼 느껴졌다”고 말했습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-mia3-3.cdninstagram.com/v/t51.71878-15/946661286_1124498720403146_7600939478689006432_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NjM4OTIwNTQ1MzY4MDkwMQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=U4PAezhjTHcQ7kNvwFdqVMz&amp;_nc_oc=AdphFXOVl-f9jf9A9lFR0jHVWvTBEsveD9BTjk3e2concscw6AWJde6r2yOetOh677Q&amp;_nc_ad=z-m&amp;_nc_cid=0&amp;_nc_zt=23&amp;_nc_ht=scontent-mia3-3.cdninstagram.com&amp;_nc_gid=02Nhq-hFJ4RbR8jHjYeh8Q&amp;_nc_ss=7a30f&amp;_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&amp;oh=00_AQW8gjp2DpwkndfICuJuw6j9-jPSGQhiHbouRt16kVuM3A&amp;oe=6B1B9BC3\"><source src=\"https://scontent-mia5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOIYzHHs1OnTLK7gbOkqotEX6x0PCsff9O39Wjrwy8JQ9ZcncLnIjMRjoWW_QTarKxINcbgyCcGfF-eJQEpL9yetX2MsO_BZoU54ZI.mp4?_nc_cat=101&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-mia5-1.cdninstagram.com&amp;_nc_ohc=3le8gyMU6i8Q7kNvwGQ1m8p&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk5OTY4NzExMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTUxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;vs=15b68264fa306301&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8zMTYxREIzOUUxNDI0OTQ5QTFCQjlDNkQzQUNBQjEwNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg0RUIyRDlFMURGRTQ5OTM5OUU2MDYxMzgwNTMyMzYzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA4q-327n5PxUCKAJDMywXQGLyLQ5WBBkYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=02Nhq-hFJ4RbR8jHjYeh8Q&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U1fiqWSqzEnIRgtFo1MxKz3y_FiR2QoF3XOkOYwyc83u1nhK76d18cgmJnCZo08iLOnaiT6eKnfiRWGUSqUNGHqHtBfXLfELBSGHC5r4wb5oTAXiI5My3Xcft00&amp;oh=00_AQXWaNNLiF2d2nrbLOxMT6MFA7f9A5RtaLcINx7D4hg6ew&amp;oe=6B17A05B\"></video></p>",
-    "summaryKo": "필즈상 수상자 제이컵 지머먼이 앤트로픽 연구진과 Claude가 리만 가설을 증명한 소식에 큰 충격을 받았다고 밝혔다. 그는 한 달 전 OpenAI 모델의 난제 풀이를 보고 이미 인간 수학자의 경쟁 시대가 끝났다고 느꼈다고 말한다.",
-    "tags": [
-      "수학",
-      "AGI"
-    ],
-    "entities": [
-      "Anthropic",
-      "Claude",
-      "OpenAI"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z"
-  },
-  {
-    "id": "448bea63800ef34a",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Rust(게임), C#으로 재작성 중",
-    "url": "https://news.hada.io/topic?id=38487&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-07T04:50:55+09:00",
-    "rawText": "Facepunch가 Rust를 자체 개발 전용 엔진으로 옮기고 있으며, Steam의 new-engine 브랜치에 서버 빌드를 공개함일부 대규모 공식 서버에 새 엔진을 적용한 테스트에서 기존 대비 약 10배의 서버 성능을 확인함. 클라이언트에서도 비슷한 성과를 기대하지만 아직 결과를 공개하지 않음새 렌더러는 GPU 주도 방식으로 설계됐으며, Vulkan만 지원하고 셰이더를 전면 재작성함. 거의 모든 부분에 .NET 11을 사용하고 적합한 곳에는 NativeAOT를 적용함별도의 네트워크 개선으로 RakNet의 수용 한계를 약 2배 높이고, 하드코딩된 1,024명 제…",
-    "summaryKo": "Facepunch가 Rust를 자체 개발 전용 엔진으로 옮기며 Steam new-engine 브랜치에 서버 빌드를 공개했다. 일부 대규모 공식 서버 테스트에서 서버 성능이 약 10배 향상됐고, .NET 11과 NativeAOT, Vulkan 전용 GPU 주도 렌더러를 채택했다.",
-    "tags": [
-      "게임엔진",
-      "NativeAOT",
-      "Vulkan"
-    ],
-    "entities": [
-      "Facepunch",
-      "Rust",
-      ".NET 11"
-    ],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "e3d6fb652a28929d",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화",
-    "url": "https://news.hada.io/topic?id=38486&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-07T04:47:55+09:00",
-    "rawText": "온라인 사기는 빠르게 증가하며 디지털 시장 전반에서 소비자에게 상당한 피해를 주는 AI 기반 악의적 설득 시도임AI는 사기를 만들고 실행하기 쉽게 만드는 동시에 정교함과 규모를 높임소비자 취약성은 악의적 설득에 넘어갈 가능성을 높일 수 있으며, 사기 피해의 결과로 새롭게 발생하거나 심화될 수도 있음규제와 자율규제를 보완하려면 소비자가 사기에 대응할 수 있도록 역량 강화가 필요함대응 역량은 악의적 설득의 인식과 저항, 피해 신고, 시간에 따른 회복과 적응을 통한 회복탄력성에 초점을 맞춤AI가 바꾸는 온라인 사…",
-    "summaryKo": "AI가 온라인 사기를 만들고 실행하기 쉽게 하면서 정교함과 규모가 커지고 있다는 분석이다. 규제·자율규제를 보완하려면 소비자가 악의적 설득을 인식·저항하고 피해를 신고하며 회복하도록 역량을 키워야 한다고 제안한다.",
-    "tags": [
-      "AI 사기",
-      "소비자 보호"
-    ],
-    "entities": [],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "483b28dd5cd149fe",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude",
-    "url": "https://news.hada.io/topic?id=38485&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-07T04:44:54+09:00",
-    "rawText": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude",
-    "summaryKo": "Claude가 Dario Amodei의 아내에 관한 정보 공유를 거부했다는 사례 공유 글이다. 본문이 제목뿐이라 세부 내용은 확인되지 않는다.",
-    "tags": [
-      "Claude",
-      "프라이버시"
-    ],
-    "entities": [
-      "Claude",
-      "Anthropic"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z"
-  },
-  {
-    "id": "386c0e9c490e95c4",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "취리히 법률사무소 창문의 암호문 해독하기",
-    "url": "https://news.hada.io/topic?id=38484&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-07T04:41:54+09:00",
-    "rawText": "취리히 Walder Wyss 법률사무소의 창문에 설치된 기호 패널 6개를 해독한 결과, Ovid의 『변신 이야기』 중 세계의 네 시대를 다룬 라틴어 시와 작품 제작 기록이 드러남기호를 모서리 위치와 선의 높이로 코드화하고 반복되는 단어를 분석해, 글자마다 고정된 기호를 대응시키는 단순 치환 암호일 가능성을 확인함모의 담금질과 4-그램 점수화로 문자 대응 관계를 탐색함. 독일어 통계로는 실패했지만 라틴어 통계로 바꾸자 대부분 같은 정답에 수렴함마지막 패널의 제작 기록은 작품이 2015년에 만들어졌으며, 제작자가 스위스 건축…",
-    "summaryKo": "취리히 Walder Wyss 법률사무소 창문의 기호 패널 6개를 해독해 Ovid의 『변신 이야기』 라틴어 시와 2015년 제작 기록을 찾아냈다. 모의 담금질과 4-그램 점수화로 단순 치환 암호를 풀었고, 독일어 통계는 실패했지만 라틴어 통계로 바꾸자 해법이 수렴했다.",
-    "tags": [
-      "암호해독",
-      "시뮬레이티드 어닐링"
-    ],
-    "entities": [
-      "Walder Wyss"
-    ],
-    "cats": [],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "cc5b7c30b0fa107f",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Show GN: Idiolect – 쓸수록 내 말귀를 알아듣는 1인용 로컬 macOS 음성 입력기 (Swift 6 + Rust + MLX)",
-    "url": "https://news.hada.io/topic?id=38483&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-07T03:43:10+09:00",
-    "rawText": "클라우드 전송이나 구독료 없이 Apple Silicon 맥에서 오른쪽 Option 키를 누르고 평소처럼 말하면 커서에 바로 입력되는 로컬 macOS 음성 입력기입니다. (macOS 15+, MIT 라이선스)1. 한국어·한영 실사용에 맞춘 <1ms Rust 정제 (외부 크레이트 0개)추임새 제거 및 한영 조사 보존: \"어... 리액트로 풀리퀘스트 올릴게요\" → React로 PR 올릴게요자가 정정(Self-Repair) 반영: \"두 시 아니 세 시에 슬랙으로 말고 메일로 보내줘\" → 세 시에 메일로 보내줘의문사(\"뭐\" 등) 보존 및 문장부호 복원2. 쓸수록 내 말귀에 맞춰지는 3층 …",
-    "summaryKo": "Apple Silicon 맥에서 오른쪽 Option 키로 쓰는 로컬 음성 입력기 Idiolect(MIT)를 소개한다. 클라우드나 구독 없이 동작하며 한영 혼용 추임새 제거·자가 정정 반영 같은 <1ms Rust 정제와, 쓸수록 사용자 말투에 맞춰지는 학습 구조가 특징이다.",
-    "tags": [
-      "음성입력",
-      "온디바이스",
-      "Rust"
-    ],
-    "entities": [
-      "Idiolect",
-      "macOS"
-    ],
-    "cats": [
-      "멀티모달",
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "3db0f5b645fc49bf",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "오픈소스 볼류메트릭 캡처 시스템",
-    "url": "https://news.hada.io/topic?id=38482&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-07T03:40:58+09:00",
-    "rawText": "OpenVolCap은 사람의 퍼포먼스를 4차원 데이터로 기록하는 무료 오픈소스 볼류메트릭 캡처 시스템으로, DIY 카메라 기반의 촬영과 데이터 처리 파이프라인을 제공함Raspberry Pi 기반 카메라로 24 또는 30fps 동기화 PoE 캡처 시스템을 구성할 수 있으며, 모노/스테레오/RGB-D 구성을 지원함Apriltag 기반 자동 보정으로 촬영 단위 또는 프레임 단위의 카메라 보정이 가능하며, 빠른 설정과 희소 카메라 배열을 지원함한 번의 클릭으로 Postshot 또는 Instant NGP 형식의 데이터셋을 준비하며, 피사체 마스킹과 스테레오/단안 깊이 처…",
-    "summaryKo": "OpenVolCap은 사람의 퍼포먼스를 4D로 기록하는 무료 오픈소스 볼류메트릭 캡처 시스템이다. 라즈베리파이 카메라로 24/30fps 동기화 PoE 캡처를 구성하고, Apriltag 자동 보정과 Postshot·Instant NGP 데이터셋 준비를 지원한다.",
-    "tags": [
-      "볼류메트릭 캡처",
-      "3D"
-    ],
-    "entities": [
-      "OpenVolCap",
-      "Raspberry Pi"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "85d261f31b5fe07a",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Minisign 2 출시, 양자내성 SLH-DSA 서명 지원",
-    "url": "https://news.hada.io/topic?id=38481&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-07T03:37:58+09:00",
-    "rawText": "Minisign 2가 양자내성 서명인 SLH-DSA를 지원하며 출시됨. 장기간 유효하고 안전한 서명을 위해 기존 Ed25519 이후의 선택지를 도입함SLH-DSA는 보수적인 해시 기반 서명 방식으로, 알려진 양자 알고리듬 중 고전 알고리듬보다 효율적으로 이를 깨는 방법은 없음128비트 보안 수준의 공개키가 32바이트로 기존 Ed25519와 같음. 속도는 느리지만 주 용도인 소프트웨어 업데이트에서는 추가 비용이 실질적으로 미미함점진적 업데이트로 설계돼 기존 구현에서 SLH-DSA 구현을 활용할 수 있다면 변경량이 작음. 키와 서명 형식은 기존 구…",
-    "summaryKo": "Minisign 2가 양자내성 서명 SLH-DSA를 지원하며 출시됐다. 128비트 보안 기준 공개키가 32바이트로 Ed25519와 같고 속도는 느리지만, 소프트웨어 업데이트 용도에서는 추가 비용이 미미하다.",
-    "tags": [
-      "양자내성암호",
-      "서명"
-    ],
-    "entities": [
-      "Minisign",
-      "SLH-DSA"
-    ],
-    "cats": [],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "8c4635527173462e",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "OpenAI CFO, “광고 매출 연환산 30억 달러”는 단 하루 실적을 연간으로 환산한 수치라고 밝혀",
-    "url": "https://news.hada.io/topic?id=38480&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-07T03:34:57+09:00",
-    "rawText": "게시물에 따르면 OpenAI CFO가 광고 매출 연환산 30억 달러를 단 하루 실적으로 계산했다고 밝힘연환산 30억 달러는 실제 연간 매출이 아니라 하루 실적을 연간으로 환산한 값임기준이 된 날은 사이버 먼데이(Cyber Monday) 였음이 수치는 WSJ에 전달됐던 수치임제공된 본문에는 CFO의 직접 인용문이나 별도 근거 링크, 구체적인 환산 계산식은 없음광고 매출 연환산 수치의 기준게시물에 따르면 OpenAI CFO가 WSJ에 전달한 광고 매출 연환산 30억 달러 수치가 단 하루 실적을 기준으로 계산됐다고 밝힘 그 하루는 사이버 먼데이였…",
-    "summaryKo": "OpenAI CFO가 광고 매출 '연환산 30억 달러'는 사이버 먼데이 하루 실적을 연간으로 환산한 수치이며 WSJ에 전달된 값이라고 밝혔다는 내용이다. 실제 연간 매출이 아니라는 점이 핵심이며, 본문에 직접 인용이나 계산식은 없다.",
-    "tags": [
-      "광고 매출",
-      "OpenAI"
-    ],
-    "entities": [
-      "OpenAI",
-      "WSJ"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "34565f790d031b88",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 구글 딥마인드 AGI 경제학 책임자 알렉스 이마스(Alex Imas)는 AI로 인해 인간 노동의 가치가 사실상 '0'에 수렴하더라도 경제 성장이 마이너스로...",
-    "url": "https://www.threads.com/t/DgngJS6E84v",
-    "publishedAt": "Sun, 06 Dec 2026 18:30:35 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>구글 딥마인드 AGI 경제학 책임자 알렉스 이마스(Alex Imas)는 AI로 인해 인간 노동의 가치가 사실상 '0'에 수렴하더라도 경제 성장이 마이너스로 추락하지는 않을 것이라고 분석했습니다. 대중이 일자리를 잃어 소비 여력이 사라지면 수요 부족으로 경제가 역성장할 것이라는 통념과 달리, AI 기술을 소유한 소수 자본가들의 욕망이 충족되지 않는 한 소비가 이어지며 GDP는 오히려 20~30%씩 급성장할 수 있기 때문입니다. 결국 AI 시대의 진짜 경제적 난제는 성장이 아닌 ‘분배’에 있습니다. 이마스는 “사회 구성원의 95%가 아무것도 소비하지 못하고 과거보다 훨씬 비참해진 디스토피아에서도 GDP 수치는 폭발적으로 오를 수 있다”고 경고했습니다. AI와 같은 변혁적 기술 앞에서는 거시적인 GDP 지표와 실제 사회의 후생이 완전히 괴리될 수 있으므로, 성과의 분배 구조를 어떻게 설계하느냐가 유토피아와 디스토피아를 가르는 핵심이 됩니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/943731447_2027738308182022_3917217877859869276_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NjM0NDE2NjQ4MTA1NTI3OQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=_E1fkZ1Wg4UQ7kNvwFHWYdS&amp;_nc_oc=AdpBa6VyqyXKDIJ-A-zGI_mpec2Wz0KandPNVxccQXK5kWJPEx0MvcVU_-P8xHxZ6kw&amp;_nc_ad=z-m&amp;_nc_cid=0&amp;_nc_zt=23&amp;_nc_ht=scontent-mia5-1.cdninstagram.com&amp;_nc_gid=02Nhq-hFJ4RbR8jHjYeh8Q&amp;_nc_ss=7a30f&amp;_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&amp;oh=00_AQVS-QcnnOUXOQFNOtBDDjeJdth20W99UEp4kuBmku3Jww&amp;oe=6B1BB806\"><source src=\"https://scontent-mia3-3.cdninstagram.com/o1/v/t16/f2/m84/AQOxHNomVWsAS3dfS41CBbiLRlN9yBlRvWbGX75lAdw7rK134gEytxd8ROehMvRiFVf3o2-6cTiduSvHcTC7IctIX2beP9nKbXvxYpM.mp4?_nc_cat=107&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-mia3-3.cdninstagram.com&amp;_nc_ohc=r8XPqOVR0uUQ7kNvwGBow-Z&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk3MzIwNTIxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;vs=a1449f1d0e04f440&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9DNENENEYwQjY1QTQ0MDQyQjI3M0JEOTUxNTA1NUYzOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MyRTFDMDgxRkNGQzQ2NzlCQzIzRkEyQUM4NEQ1M0EzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA16Wwpqr5PxUCKAJDMywXQGAlHrhR64UYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=02Nhq-hFJ4RbR8jHjYeh8Q&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U5Z_ndKamDH8fm10PhzowFkQuJnVL02eWDxQzcImWLhdOy161s9ZC1ml7Q6P3q8uYhH1tohuXooF7DNNn-cEy3LUY3n4FVkqokUCQQzPiIdlVIsQr1h_0zwJ4PY&amp;oh=00_AQVZZUdpbnInB0sFjiZ64mxLmWbJpyvL6oosn5fI1FuZAw&amp;oe=6B17C5E9\"></video></p>",
-    "summaryKo": "구글 딥마인드 AGI 경제학 책임자 알렉스 이마스는 AI로 노동 가치가 0에 수렴해도 GDP는 오히려 급성장할 수 있다고 분석했다. 진짜 난제는 성장이 아니라 분배이며, GDP와 실제 후생이 괴리될 수 있다고 경고한다.",
-    "tags": [
-      "AI 경제학",
-      "분배"
-    ],
-    "entities": [
-      "Google DeepMind"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z"
-  },
-  {
-    "id": "5e8640299ecbcdbd",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 구글이 Antigravity에서 Gemini 4 Neon의 캐싱 효율을 크게 개선했습니다. SemiAnalysis에 따르면 캐시 적중률이 약 70%에서 94%로 높아지면서 10...",
-    "url": "https://www.threads.com/t/DgnVz__gSur",
-    "publishedAt": "Sun, 06 Dec 2026 17:00:17 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>구글이 Antigravity에서 Gemini 4 Neon의 캐싱 효율을 크게 개선했습니다. SemiAnalysis에 따르면 캐시 적중률이 약 70%에서 94%로 높아지면서 10억 입력 토큰당 처리 비용이 1,129달러에서 445달러로 약 61% 감소했는데요. 에이전트 실행 환경의 최적화까지 더해져 구독자들은 동일한 사용량 한도로 약 75% 더 많은 작업을 수행할 수 있게 됐습니다. 다만 API에는 아직 해당 개선 사항이 반영되지 않았다고 합니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/945221163_1697619731829895_8931322592247346529_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NjI5ODcyMjU5Njg5MTU2Mw%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&amp;_nc_ohc=fWZviF0-BfUQ7kNvwHlQI22&amp;_nc_oc=AdrBzajfGxajpGBbJMkaxr2nBUVeKQZE95cVyyKLIeuE6rX8qftDenjz6h0an7wYSS4&amp;_nc_ad=z-m&amp;_nc_cid=0&amp;_nc_zt=23&amp;_nc_ht=scontent-mia5-1.cdninstagram.com&amp;_nc_gid=02Nhq-hFJ4RbR8jHjYeh8Q&amp;_nc_ss=7a30f&amp;_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&amp;oh=00_AQX5W_lWdKoepycb8tc0r2ijWkKXOUXp7Vj-sRiCr81Bqw&amp;oe=6B1BAE4E\"><source src=\"https://scontent-mia5-2.cdninstagram.com/o1/v/t16/f2/m84/AQPe30HpDuqnEig2YPFHSQUkhU-J_kZ6EGzRJ0lDTFF8GommBHeIjoLd8bqOCqzPmS5dvHBMax7EUV_Cq0i4uz3k11SuQtDMhPXk_Y8.mp4?_nc_cat=103&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-mia5-2.cdninstagram.com&amp;_nc_ohc=WUDeJMePWocQ7kNvwFaf7v3&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk5OTk5MDgzODExMjgzMiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;vs=7c8267f827303156&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC84MEJCRTBGMkVBODA0ODAzODQ1QkVDMUZEODk4QjRGRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVENTI4QkIzRTc0QTQzNEE5NzlCRjBEQTkxQUNCMUY5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAye29rrn5PxUCKAJDMywXQCMQ5WBBiTcYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=02Nhq-hFJ4RbR8jHjYeh8Q&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U-M52S1iGrfAPCFDtTzJTae-y8yWQXoQ724bX3zSIGC_FZvJy2mhbicvtWv7bQMWoB70ReaKnIs4FIdukG_T8jxX8lTAuhCNF91FlKac62R0T9R-JGRncMUxp5M&amp;oh=00_AQWVkaEcvlwPSN-k8bF3iUeTLFrsu-bsjiNVbj8aPyWm8Q&amp;oe=6B17B72D\"></video></p>",
-    "summaryKo": "SemiAnalysis에 따르면 구글이 Antigravity에서 Gemini 4 Neon의 캐시 적중률을 약 70%에서 94%로 높여 10억 입력 토큰당 비용이 1,129달러에서 445달러로 약 61% 줄었다. 구독자는 같은 한도로 약 75% 더 많은 작업을 할 수 있지만 API에는 아직 반영되지 않았다.",
-    "tags": [
-      "캐싱",
-      "추론 비용"
-    ],
-    "entities": [
-      "Google",
-      "Antigravity",
-      "Gemini 4 Neon",
-      "SemiAnalysis"
-    ],
-    "cats": [
-      "LLM·모델",
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-06T21:03:11.639Z"
   }
 ]
