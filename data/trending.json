@@ -7,13 +7,13 @@
     "url": "https://github.com/ccch1mneyyy/dsh-Go",
     "publishedAt": "2026-10-25T08:09:52Z",
     "rawText": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-    "score": 54032,
+    "score": 56619,
     "lang": "Dart",
     "rank": 1,
-    "summaryKo": "dsh-go는 DeepSeek 하네스를 휴대폰에서 로컬로 돌리면서 내 컴퓨터를 원격 제어할 수 있게 하는 프로젝트다.",
+    "summaryKo": "dsh-go는 DeepSeek Harness를 휴대폰에서 로컬로 실행하고 원격으로 PC를 제어하게 해 주는 프로젝트다.",
     "tags": [
       "DeepSeek",
-      "하네스"
+      "모바일 에이전트"
     ],
     "entities": [
       "DeepSeek"
@@ -22,61 +22,7 @@
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
-  },
-  {
-    "id": "479aad624a0c9377",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "Qwen/Qwen4-35B-A3B",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "publishedAt": "2026-12-03T02:45:46.000Z",
-    "rawText": "image-text-to-text | transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results, endpoints_compatible, region:us",
-    "score": 1982,
-    "rank": 1,
-    "summaryKo": "Qwen의 Qwen4-35B-A3B가 Apache-2.0으로 Hugging Face에 공개됐다. 이미지-텍스트 입력을 받는 MoE 모델이며 평가 결과가 함께 올라와 있다.",
-    "tags": [
-      "MoE",
-      "멀티모달 LLM"
-    ],
-    "entities": [
-      "Qwen",
-      "Qwen4-35B-A3B"
-    ],
-    "cats": [
-      "LLM·모델",
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
-  },
-  {
-    "id": "e3d1e773220085d6",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "wrong-nebula/sculta",
-    "url": "https://github.com/wrong-nebula/sculta",
-    "publishedAt": "2026-12-02T18:09:07Z",
-    "rawText": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "score": 26007,
-    "lang": "Rust",
-    "rank": 2,
-    "summaryKo": "sculta는 AI 에이전트용 1.2MB 순수 Rust 3D 모델링 엔진으로, headless Blender의 독립 대안이다. B-rep 모델링, CLI, MCP 서버를 제공한다.",
-    "tags": [
-      "3D 모델링",
-      "MCP",
-      "Rust"
-    ],
-    "entities": [
-      "sculta",
-      "Blender"
-    ],
-    "cats": [
-      "에이전트",
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "050531955e6e3c09",
@@ -86,22 +32,76 @@
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "publishedAt": "2026-12-12T15:40:56.000Z",
     "rawText": "image-text-to-text | transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational, license:mit, eval-results",
-    "score": 1633,
-    "rank": 2,
-    "summaryKo": "DeepSeek-V4.1-Flash-1214가 MIT 라이선스로 공개됐다. 이미지-텍스트 입력을 지원하는 대화형 모델이며 평가 결과가 포함돼 있다.",
+    "score": 2439,
+    "rank": 1,
+    "summaryKo": "DeepSeek이 이미지-텍스트 입력을 받는 DeepSeek-V4.1-Flash-1214를 MIT 라이선스로 Hugging Face에 공개했다.",
     "tags": [
       "LLM",
       "멀티모달"
     ],
     "entities": [
       "DeepSeek",
-      "DeepSeek-V4.1-Flash"
+      "DeepSeek-V4.1"
     ],
     "cats": [
-      "LLM·모델"
+      "LLM·모델",
+      "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
+  },
+  {
+    "id": "e3d1e773220085d6",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "publishedAt": "2026-12-02T18:09:07Z",
+    "rawText": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "score": 28122,
+    "lang": "Rust",
+    "rank": 2,
+    "summaryKo": "sculta는 1.2MB 순수 Rust 3D 모델링 엔진으로 AI 에이전트용 headless Blender 대안이다. B-rep 모델링과 CLI, MCP 서버를 제공한다.",
+    "tags": [
+      "3D 모델링",
+      "MCP"
+    ],
+    "entities": [
+      "Blender",
+      "Rust"
+    ],
+    "cats": [
+      "에이전트",
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
+  },
+  {
+    "id": "479aad624a0c9377",
+    "sourceType": "model",
+    "source": "HuggingFace",
+    "title": "Qwen/Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "publishedAt": "2026-12-03T02:45:46.000Z",
+    "rawText": "image-text-to-text | transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results, endpoints_compatible, region:us",
+    "score": 1788,
+    "rank": 2,
+    "summaryKo": "Qwen이 MoE 구조의 이미지-텍스트 모델 Qwen4-35B-A3B를 Apache 2.0으로 공개했다.",
+    "tags": [
+      "MoE",
+      "LLM"
+    ],
+    "entities": [
+      "Qwen",
+      "Qwen4"
+    ],
+    "cats": [
+      "LLM·모델",
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "e47775e88855d1c3",
@@ -111,23 +111,22 @@
     "url": "https://github.com/microsoft/FreeHand",
     "publishedAt": "2026-11-17T09:07:41Z",
     "rawText": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-    "score": 11756,
+    "score": 12229,
     "lang": "Python",
     "rank": 3,
-    "summaryKo": "Microsoft의 FreeHand는 'bitter lesson'을 에이전트 하네스에 적용해 bash 도구 하나와 약 200단어 프롬프트만 두고 나머지는 모델에 맡긴다. 컨텍스트·비용·시간 계측기를 포함한다.",
+    "summaryKo": "Microsoft의 FreeHand는 '쓴 교훈'을 에이전트 하네스에 적용해, 프리셋 워크플로가 프런티어 모델을 제약한다고 본다. bash 도구 하나와 약 200단어 프롬프트, 모델이 직접 관리하는 컨텍스트로 최소화했다.",
     "tags": [
       "에이전트 하네스",
-      "bitter lesson"
+      "미니멀리즘"
     ],
     "entities": [
-      "Microsoft",
-      "FreeHand"
+      "Microsoft"
     ],
     "cats": [
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "f3cbf77cada1bcf1",
@@ -137,22 +136,22 @@
     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "publishedAt": "2026-12-04T06:23:33.000Z",
     "rawText": "image-text-to-text | gguf, safetensors, llama.cpp, qwen4, uncensored, abliteration, imatrix, atomic-chat",
-    "score": 931.6999999999999,
+    "score": 891.0999999999999,
     "rank": 3,
-    "summaryKo": "AtomicChat이 Qwen4-35B-A3B를 abliteration으로 검열을 푼 Uncensored GGUF 버전을 올렸다. llama.cpp용 imatrix 양자화다.",
+    "summaryKo": "AtomicChat이 Qwen4-35B-A3B의 검열 해제(abliteration) GGUF 버전을 공개했다. llama.cpp로 로컬 실행할 수 있다.",
     "tags": [
       "GGUF",
-      "abliteration"
+      "Uncensored"
     ],
     "entities": [
-      "AtomicChat",
-      "Qwen4-35B-A3B"
+      "Qwen4",
+      "AtomicChat"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "1e03415a592fab86",
@@ -162,48 +161,46 @@
     "url": "https://github.com/wangzan101/Mika",
     "publishedAt": "2026-10-29T14:34:07Z",
     "rawText": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-    "score": 11390,
+    "score": 11440,
     "lang": "Kotlin",
     "rank": 4,
-    "summaryKo": "Mika는 Android에서 앱과 웹을 직접 조작해 작업을 처리하는 온디바이스 AI 에이전트다.",
+    "summaryKo": "Mika는 앱과 웹을 직접 조작해 일을 처리하는 안드로이드 온디바이스 AI 에이전트다.",
     "tags": [
-      "온디바이스",
-      "모바일 에이전트"
+      "모바일 에이전트",
+      "온디바이스"
     ],
     "entities": [
-      "Mika",
       "Android"
     ],
     "cats": [
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
-    "id": "1ceec18528e49475",
+    "id": "e8dd2d0261d0e0fb",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "unsloth/Qwen4-35B-A3B-GGUF",
-    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "publishedAt": "2026-12-03T04:11:31.000Z",
-    "rawText": "image-text-to-text | gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0",
-    "score": 922,
+    "title": "ideogram-ai/Ideogram-4.6-dev",
+    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "publishedAt": "2026-12-01T19:10:20.000Z",
+    "rawText": "image-to-image | diffusers, safetensors, image-to-image, image-editing, text-to-image, image-generation, diffusion, flow-matching",
+    "score": 855,
     "rank": 4,
-    "summaryKo": "Unsloth가 Qwen4-35B-A3B의 GGUF 양자화 버전을 공개했다. llama.cpp 등 로컬 환경에서 돌리기 위한 변환본이다.",
+    "summaryKo": "Ideogram이 이미지 편집과 텍스트-이미지 생성을 지원하는 flow-matching 기반 Ideogram-4.6-dev를 공개했다.",
     "tags": [
-      "GGUF",
-      "양자화"
+      "Diffusion",
+      "이미지 편집"
     ],
     "entities": [
-      "Unsloth",
-      "Qwen4-35B-A3B"
+      "Ideogram"
     ],
     "cats": [
-      "LLM·모델"
+      "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "66c6c22e7581c7e2",
@@ -213,22 +210,20 @@
     "url": "https://github.com/mdiri-ai/SoduWork",
     "publishedAt": "2026-10-29T02:43:14Z",
     "rawText": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-    "score": 10571,
+    "score": 10438,
     "lang": "JavaScript",
     "rank": 5,
-    "summaryKo": "SoduWork는 팀과 에이전트를 위한 AI 네이티브 엔진으로, 멀티 하네스·멀티 에이전트를 지원하는 셀프호스팅 도구다.",
+    "summaryKo": "SoduWork는 팀과 에이전트를 위한 AI 네이티브 엔진으로 멀티 하네스·멀티 에이전트를 지원하고 자체 호스팅할 수 있다.",
     "tags": [
       "멀티 에이전트",
-      "셀프호스팅"
+      "자체 호스팅"
     ],
-    "entities": [
-      "SoduWork"
-    ],
+    "entities": [],
     "cats": [
       "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "1a0b3b89eb0d40e0",
@@ -238,22 +233,22 @@
     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "publishedAt": "2026-12-05T18:27:15.000Z",
     "rawText": "image-text-to-text | gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, qwen4",
-    "score": 910,
+    "score": 806,
     "rank": 5,
-    "summaryKo": "ISTA-DASLab이 Qwen4-35B-A3B에 GSQ-RCO 혼합 정밀도 양자화를 적용한 GGUF를 공개했다.",
+    "summaryKo": "ISTA-DASLab이 Qwen4-35B-A3B를 GSQ·RCO 혼합 정밀도로 양자화한 GGUF를 공개했다.",
     "tags": [
       "양자화",
-      "MoE"
+      "GGUF"
     ],
     "entities": [
-      "ISTA-DASLab",
-      "Qwen4-35B-A3B"
+      "Qwen4",
+      "ISTA-DASLab"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "886299adc4b73faf",
@@ -289,100 +284,95 @@
     "url": "https://github.com/alesha-pro/llm.asm",
     "publishedAt": "2026-11-25T07:28:51Z",
     "rawText": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-    "score": 8129,
+    "score": 8524,
     "lang": "Assembly",
     "rank": 6,
-    "summaryKo": "llm.asm은 OS 없이 UEFI Ring-0에서 순수 x86-64 NASM과 SM86 SASS로 Qwen4-35B-A3B를 RTX 3090 한 장에서 구동하는 실험이다. 150 tok/s, 64K 컨텍스트를 22GB VRAM에 올린다고 한다.",
+    "summaryKo": "llm.asm은 OS 없이 UEFI Ring-0에서 x86-64 NASM과 SASS로 Qwen4-35B-A3B를 RTX 3090 한 장에서 150 tok/s로 돌리는 베어메탈 AI OS 프로젝트다. 22GB VRAM에서 64K 컨텍스트를 지원한다.",
     "tags": [
-      "베어메탈 추론",
-      "MoE"
+      "추론 최적화",
+      "베어메탈"
     ],
     "entities": [
-      "Qwen4-35B-A3B",
+      "Qwen4",
       "RTX 3090"
     ],
     "cats": [
       "LLM·모델"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
-    "id": "e8dd2d0261d0e0fb",
+    "id": "1ceec18528e49475",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "ideogram-ai/Ideogram-4.6-dev",
-    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "publishedAt": "2026-12-01T19:10:20.000Z",
-    "rawText": "image-to-image | diffusers, safetensors, image-to-image, image-editing, text-to-image, image-generation, diffusion, flow-matching",
-    "score": 806,
+    "title": "unsloth/Qwen4-35B-A3B-GGUF",
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "publishedAt": "2026-12-03T04:11:31.000Z",
+    "rawText": "image-text-to-text | gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0",
+    "score": 795,
     "rank": 6,
-    "summaryKo": "Ideogram-4.6-dev 가중치가 Hugging Face에 공개됐다. flow-matching 기반 diffusers 모델로 텍스트-이미지 생성과 이미지 편집을 지원한다.",
+    "summaryKo": "Unsloth가 Qwen4-35B-A3B의 GGUF 양자화 버전을 공개했다. 로컬 환경에서 모델을 돌리기 쉬워진다.",
     "tags": [
-      "Diffusion",
-      "이미지 편집"
+      "GGUF",
+      "양자화"
     ],
     "entities": [
-      "Ideogram",
-      "Ideogram-4.6-dev"
+      "Unsloth",
+      "Qwen4"
+    ],
+    "cats": [
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
+  },
+  {
+    "id": "2958d99d1164341a",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "publishedAt": "2026-12-06T05:12:35Z",
+    "rawText": "Game-Anything: Play Games. Learn Anything",
+    "score": 7728,
+    "lang": "JavaScript",
+    "rank": 7,
+    "summaryKo": "HKUDS의 Game-Anything은 'Play Games. Learn Anything'을 표방하는 프로젝트로 설명이 짧아 세부 기능은 확인이 어렵다.",
+    "tags": [
+      "게임",
+      "학습"
+    ],
+    "entities": [
+      "HKUDS"
+    ],
+    "cats": [],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
+  },
+  {
+    "id": "225b05dda41848ae",
+    "sourceType": "model",
+    "source": "HuggingFace",
+    "title": "ACE-Music/ACE-Music-V1-Flash",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "publishedAt": "2026-12-11T04:24:00.000Z",
+    "rawText": "text-to-audio | ace-music, safetensors, music, music-generation, song-generation, text-to-music, looped-transformer, text-to-audio",
+    "score": 661,
+    "rank": 7,
+    "summaryKo": "ACE-Music-V1-Flash는 looped-transformer 기반 텍스트-음악 생성 모델로 곡 생성을 지원한다.",
+    "tags": [
+      "음악 생성",
+      "Transformer"
+    ],
+    "entities": [
+      "ACE-Music"
     ],
     "cats": [
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
-  },
-  {
-    "id": "2a3dc20019c6a4be",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "EL4CTEO/fast-anything",
-    "url": "https://github.com/EL4CTEO/fast-anything",
-    "publishedAt": "2026-11-21T14:40:27Z",
-    "rawText": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-    "score": 7572,
-    "lang": "Rust",
-    "rank": 7,
-    "summaryKo": "fast-anything은 느린 명령어를 주면 프로파일링하고 비공개 복사본에서 변경을 시도해 절약 시간을 입증하는 도구다. CLI, MCP 서버, 코딩 에이전트용 플러그인을 제공한다.",
-    "tags": [
-      "성능 최적화",
-      "MCP"
-    ],
-    "entities": [
-      "fast-anything"
-    ],
-    "cats": [
-      "코딩·개발",
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
-  },
-  {
-    "id": "c780fca3156bd7ac",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "Nanbeige/Nanbeige4.3-3B",
-    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "publishedAt": "2026-12-08T01:40:01.000Z",
-    "rawText": "text-generation | transformers, safetensors, nanbeige, text-generation, llm, agent, conversational, custom_code",
-    "score": 595,
-    "rank": 7,
-    "summaryKo": "Nanbeige4.3-3B는 에이전트 용도를 내세운 3B 규모 소형 LLM이 Hugging Face에 올라온 것이다.",
-    "tags": [
-      "소형 LLM",
-      "에이전트"
-    ],
-    "entities": [
-      "Nanbeige",
-      "Nanbeige4.3-3B"
-    ],
-    "cats": [
-      "LLM·모델",
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "8eb5062b143a8a3b",
@@ -410,30 +400,28 @@
     "fetchedAt": "2026-12-09T21:02:51.994Z"
   },
   {
-    "id": "1e52228e1c5c3f80",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "thinkingmachines/Inkling-2-Mini",
-    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "publishedAt": "2026-11-17T00:26:57.000Z",
-    "rawText": "image-text-to-text | transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe, license:apache-2.0, eval-results",
-    "score": 435,
-    "rank": 7,
-    "summaryKo": "Thinking Machines의 Inkling-2-Mini는 Apache-2.0 라이선스의 MoE 이미지-텍스트 대화 모델이다.",
+    "id": "2a3dc20019c6a4be",
+    "sourceType": "repo",
+    "source": "GitHub",
+    "title": "EL4CTEO/fast-anything",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "publishedAt": "2026-11-21T14:40:27Z",
+    "rawText": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+    "score": 7631,
+    "lang": "Rust",
+    "rank": 8,
+    "summaryKo": "fast-anything은 느린 명령을 프로파일링하고 비공개 복사본에서 변경을 시도해 절감 시간과 메모리 비용을 diff와 함께 증명하는 도구다. CLI, MCP 서버, 코딩 에이전트용 플러그인으로 제공된다.",
     "tags": [
-      "MoE",
-      "비전-언어"
+      "성능 최적화",
+      "MCP"
     ],
-    "entities": [
-      "Thinking Machines",
-      "Inkling-2-Mini"
-    ],
+    "entities": [],
     "cats": [
-      "LLM·모델",
-      "멀티모달"
+      "코딩·개발",
+      "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-08T21:03:30.414Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "d51d4d67577c8a7a",
@@ -461,28 +449,29 @@
     "fetchedAt": "2026-12-14T21:04:50.279Z"
   },
   {
-    "id": "225b05dda41848ae",
+    "id": "c780fca3156bd7ac",
     "sourceType": "model",
     "source": "HuggingFace",
-    "title": "ACE-Music/ACE-Music-V1-Flash",
-    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "publishedAt": "2026-12-11T04:24:00.000Z",
-    "rawText": "text-to-audio | ace-music, safetensors, music, music-generation, song-generation, text-to-music, looped-transformer, text-to-audio",
-    "score": 589,
+    "title": "Nanbeige/Nanbeige4.3-3B",
+    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "publishedAt": "2026-12-08T01:40:01.000Z",
+    "rawText": "text-generation | transformers, safetensors, nanbeige, text-generation, llm, agent, conversational, custom_code",
+    "score": 623,
     "rank": 8,
-    "summaryKo": "ACE-Music-V1-Flash는 looped-transformer 기반 텍스트-음악·노래 생성 모델이 공개된 것이다.",
+    "summaryKo": "Nanbeige4.3-3B는 에이전트 용도를 겨냥한 3B 규모 소형 텍스트 생성 LLM이다.",
     "tags": [
-      "음악 생성",
-      "looped transformer"
+      "소형 LLM",
+      "에이전트"
     ],
     "entities": [
-      "ACE-Music"
+      "Nanbeige"
     ],
     "cats": [
-      "멀티모달"
+      "LLM·모델",
+      "에이전트"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "7b7c31d0b328c7d5",
@@ -510,54 +499,54 @@
     "fetchedAt": "2026-12-10T21:05:31.197Z"
   },
   {
-    "id": "ce12d6ce94ea0b1f",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "google/cellgemma-e4b",
-    "url": "https://huggingface.co/google/cellgemma-e4b",
-    "publishedAt": "2026-09-27T03:08:55.000Z",
-    "rawText": "text-generation | transformers, safetensors, gemma4_text, text-generation, biology, single-cell, transcriptomics, perturbation-prediction",
-    "score": 410,
-    "rank": 8,
-    "summaryKo": "Google의 cellgemma-e4b는 Gemma 4 기반으로 단일세포 전사체와 교란 예측 같은 생물학 분야에 특화된 텍스트 생성 모델이다.",
-    "tags": [
-      "바이오",
-      "Gemma"
-    ],
-    "entities": [
-      "Google",
-      "cellgemma-e4b",
-      "Gemma"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-08T21:03:30.414Z"
-  },
-  {
-    "id": "2958d99d1164341a",
+    "id": "9a921a11b5132110",
     "sourceType": "repo",
     "source": "GitHub",
-    "title": "HKUDS/Game-Anything",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "publishedAt": "2026-12-06T05:12:35Z",
-    "rawText": "Game-Anything: Play Games. Learn Anything",
-    "score": 7352,
-    "lang": "JavaScript",
+    "title": "fengyiqicoder/awesome-fable-5.2",
+    "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+    "publishedAt": "2026-11-10T13:56:30Z",
+    "rawText": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "score": 2590,
+    "lang": "",
     "rank": 9,
-    "summaryKo": "HKUDS의 Game-Anything은 'Play Games. Learn Anything'을 표방하는 프로젝트다. 설명이 짧아 구체 기능은 확인되지 않는다.",
+    "summaryKo": "Claude Fable 5.2로 만든 게임, 3D 월드, 웹페이지 309개와 영상 데모 179개를 모아 매일 갱신하는 큐레이션 저장소다. 링크를 모두 검증하고 GIF 미리보기를 제공한다.",
     "tags": [
-      "게임",
-      "학습"
+      "큐레이션",
+      "바이브코딩"
     ],
     "entities": [
-      "HKUDS",
-      "Game-Anything"
+      "Claude Fable 5.2",
+      "Anthropic"
     ],
-    "cats": [],
+    "cats": [
+      "코딩·개발"
+    ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
+  },
+  {
+    "id": "fd31551531dd98a8",
+    "sourceType": "model",
+    "source": "HuggingFace",
+    "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "publishedAt": "2026-12-07T17:02:52.000Z",
+    "rawText": "image-to-image | diffusion-single-file, comfyui, ideogram, image-to-image, image-editing, text-to-image, license:other, region:us",
+    "score": 567,
+    "rank": 9,
+    "summaryKo": "Ideogram-4.6-dev를 ComfyUI에서 쓸 수 있게 단일 파일로 변환한 버전이다.",
+    "tags": [
+      "ComfyUI",
+      "Diffusion"
+    ],
+    "entities": [
+      "Ideogram"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "6db4baca74358cd1",
@@ -611,54 +600,29 @@
     "fetchedAt": "2026-12-11T21:02:20.663Z"
   },
   {
-    "id": "9a921a11b5132110",
+    "id": "86c71dfd3666e265",
     "sourceType": "repo",
     "source": "GitHub",
-    "title": "fengyiqicoder/awesome-fable-5.2",
-    "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-    "publishedAt": "2026-11-10T13:56:30Z",
-    "rawText": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
-    "score": 2562,
-    "lang": "",
+    "title": "patch-gg/anymove",
+    "url": "https://github.com/patch-gg/anymove",
+    "publishedAt": "2026-10-27T08:00:42Z",
+    "rawText": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
+    "score": 792,
+    "lang": "Python",
     "rank": 10,
-    "summaryKo": "Claude Fable 5.2로 만든 게임·3D 월드·웹페이지 309개 라이브 작품과 영상 데모 179개를 모은 큐레이션 저장소다. 링크를 검증하고 매일 갱신한다.",
+    "summaryKo": "anymove는 AI 영상 한 편으로 모든 생물의 모션 캡처를 만든다. 두 카메라 시점, DINOv2 관절 인식, 양쪽 뷰 리그 피팅을 거쳐 GLB를 출력한다.",
     "tags": [
-      "바이브코딩",
-      "쇼케이스"
+      "모션 캡처",
+      "DINOv2"
     ],
     "entities": [
-      "Claude Fable 5.2"
-    ],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
-  },
-  {
-    "id": "fd31551531dd98a8",
-    "sourceType": "model",
-    "source": "HuggingFace",
-    "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "publishedAt": "2026-12-07T17:02:52.000Z",
-    "rawText": "image-to-image | diffusion-single-file, comfyui, ideogram, image-to-image, image-editing, text-to-image, license:other, region:us",
-    "score": 527,
-    "rank": 10,
-    "summaryKo": "Ideogram-4.6-dev의 ComfyUI용 단일 파일 버전이 공개됐다. 라이선스는 'other'이며 이미지 편집·생성을 지원한다.",
-    "tags": [
-      "Diffusion",
-      "ComfyUI"
-    ],
-    "entities": [
-      "Ideogram",
-      "ComfyUI"
+      "DINOv2"
     ],
     "cats": [
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "59a89b432895de11",
@@ -684,6 +648,30 @@
     ],
     "summaryStatus": "ok",
     "fetchedAt": "2026-12-13T21:02:51.263Z"
+  },
+  {
+    "id": "d98f4525ecde45e3",
+    "sourceType": "model",
+    "source": "HuggingFace",
+    "title": "ukisai/Swift-Qwen4-35B-A3B",
+    "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+    "publishedAt": "2026-12-07T18:55:29.000Z",
+    "rawText": "image-text-to-text | transformers, safetensors, qwen4_moe, image-text-to-text, qwen4, moe, reasoning, efficient-thinking",
+    "score": 433,
+    "rank": 10,
+    "summaryKo": "Swift-Qwen4-35B-A3B는 Qwen4-35B-A3B를 효율적 사고(efficient thinking)에 맞춘 추론 지향 MoE 파생 모델이다.",
+    "tags": [
+      "MoE",
+      "추론"
+    ],
+    "entities": [
+      "Qwen4"
+    ],
+    "cats": [
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "638e4d02c75fdd85",
@@ -737,32 +725,6 @@
     "fetchedAt": "2026-12-11T21:02:20.663Z"
   },
   {
-    "id": "86c71dfd3666e265",
-    "sourceType": "repo",
-    "source": "GitHub",
-    "title": "patch-gg/anymove",
-    "url": "https://github.com/patch-gg/anymove",
-    "publishedAt": "2026-10-27T08:00:42Z",
-    "rawText": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
-    "score": 787,
-    "lang": "Python",
-    "rank": 11,
-    "summaryKo": "anymove는 AI 생성 영상 하나에서 임의 생물의 모션 캡처를 뽑는 프로젝트다. 한 프레임에 두 카메라를 두고 DINOv2로 관절을 읽어 두 뷰에 리그를 맞춘 뒤 GLB로 출력한다.",
-    "tags": [
-      "모션 캡처",
-      "DINOv2"
-    ],
-    "entities": [
-      "anymove",
-      "DINOv2"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
-  },
-  {
     "id": "89d4144a42241b82",
     "sourceType": "repo",
     "source": "GitHub",
@@ -772,21 +734,20 @@
     "rawText": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
     "score": 717,
     "lang": "",
-    "rank": 12,
-    "summaryKo": "PatchMind는 Blender에서 선택한 영역만 편집하는 무료 AI 플러그인이다. 영역을 그리거나 면·오브젝트를 골라 리텍스처, 스타일 변경, 스컬프팅을 하며 API 키가 필요 없다.",
+    "rank": 11,
+    "summaryKo": "Blender용 무료 AI 플러그인으로 선택한 영역만 리텍스처·리스타일·스컬프트·교체한다. API 키가 필요 없다.",
     "tags": [
       "Blender",
       "3D 편집"
     ],
     "entities": [
-      "PatchMind",
       "Blender"
     ],
     "cats": [
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "2cdbde5f3f6dec21",
@@ -796,22 +757,20 @@
     "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
     "publishedAt": "2026-11-22T06:22:10Z",
     "rawText": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
-    "score": 671,
+    "score": 678,
     "lang": "TypeScript",
-    "rank": 13,
-    "summaryKo": "open-intelligent-ui는 컴포넌트 카탈로그 없이 UI SDK와 DESIGN.md만으로 모델이 페이지를 만드는 생성형 UI 프로젝트다.",
+    "rank": 12,
+    "summaryKo": "open-intelligent-ui는 컴포넌트 카탈로그 없이 모델이 UI SDK와 DESIGN.md로 페이지를 만드는 생성형 UI 프로젝트다.",
     "tags": [
       "생성형 UI",
       "DESIGN.md"
     ],
-    "entities": [
-      "open-intelligent-ui"
-    ],
+    "entities": [],
     "cats": [
       "코딩·개발"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   },
   {
     "id": "ad78367ddb6cb15e",
@@ -821,21 +780,19 @@
     "url": "https://github.com/IgorAherne/Spellcast3d",
     "publishedAt": "2026-11-25T00:49:15Z",
     "rawText": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
-    "score": 484,
+    "score": 493,
     "lang": "Python",
-    "rank": 14,
-    "summaryKo": "Spellcast3d는 이미지→3D→리토폴로지→텍스처로 이어지는 빠른 3D 에셋 생성 파이프라인이다. VRAM 8GB 이상 게임 개발자를 대상으로 한다.",
+    "rank": 13,
+    "summaryKo": "Spellcast3d는 이미지→3D→리토폴로지→텍스처 파이프라인으로 고품질 3D 에셋을 빠르게 생성한다. VRAM 8GB 이상 게임 개발자를 대상으로 한다.",
     "tags": [
       "3D 생성",
-      "리토폴로지"
+      "게임 에셋"
     ],
-    "entities": [
-      "Spellcast3d"
-    ],
+    "entities": [],
     "cats": [
       "멀티모달"
     ],
     "summaryStatus": "ok",
-    "fetchedAt": "2026-12-14T21:04:50.279Z"
+    "fetchedAt": "2026-12-15T21:04:47.578Z"
   }
 ]
