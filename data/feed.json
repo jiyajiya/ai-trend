@@ -1,5 +1,737 @@
 [
   {
+    "id": "6fd2e7645db88ddd",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Mistral 5 Nano와 Flash - 자체 인프라에서 실행할 수 있는 오픈 웨이트 AI 모델 프리뷰 공개",
+    "url": "https://news.hada.io/topic?id=39191&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-18T05:32:36+09:00",
+    "rawText": "Mistral이 NVIDIA, Nemotron Coalition과 공동 개발한 Mistral 5 Nano와 Flash를 공개함. 기존 최상위 오픈 모델보다 적은 매개변수로 두 모델 모두 Artificial Analysis 지능 지수에서 오픈 웨이트 모델 상위 5위에 진입함Nano는 전체 매개변수 950억 개 중 70억 개를 활성화하며, 평균적인 최상위 모델의 약 1/10 크기로 NVIDIA Hopper GPU 한 대에서 실행 가능함Flash는 전체 매개변수 4,220억 개 중 240억 개를 활성화하며, Mistral의 비교에 따르면 크기가 더 큰 DeepSeek, GLM, Qwen의 최신 모델과 동등한 성능을 냄Nano는 Arti…",
+    "summaryKo": "Mistral이 NVIDIA 등과 공동 개발한 오픈 웨이트 모델 Mistral 5 Nano와 Flash를 프리뷰로 공개했습니다. Nano는 950억 중 70억, Flash는 4,220억 중 240억 파라미터만 활성화하는 MoE 구조로 자체 인프라에서 실행할 수 있습니다.",
+    "tags": [
+      "MoE",
+      "오픈 웨이트"
+    ],
+    "entities": [
+      "Mistral",
+      "NVIDIA"
+    ],
+    "cats": [
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "9ea99c0297af8be5",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 허깅페이스 : https://huggingface.co/perplexity-ai/hydra-1-flash",
+    "url": "https://www.threads.com/t/DhD_PyJjoBU",
+    "publishedAt": "Thu, 17 Dec 2026 20:01:05 GMT",
+    "rawText": "<p><strong>@choi.openai</strong> ↩️:</p><p>허깅페이스 : https://huggingface.co/perplexity-ai/hydra-1-flash</p><p></p>",
+    "summaryKo": "Perplexity의 Hydra 1 Flash 모델 Hugging Face 링크를 공유한 게시물입니다.",
+    "tags": [
+      "오픈 웨이트"
+    ],
+    "entities": [
+      "Perplexity",
+      "Hydra 1 Flash"
+    ],
+    "cats": [
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "bb3158b74f0a8a90",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 퍼플렉시티가 비동기 멀티 에이전트 강화학습(RL)을 통해 개발한 가중치 공개형 리서치 모델 Hydra 1 Flash를 공개했습니다. GLM-5.3-Flash를 기...",
+    "url": "https://www.threads.com/t/DhD_OZKjsv_",
+    "publishedAt": "Thu, 17 Dec 2026 20:00:53 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>퍼플렉시티가 비동기 멀티 에이전트 강화학습(RL)을 통해 개발한 가중치 공개형 리서치 모델 Hydra 1 Flash를 공개했습니다. GLM-5.3-Flash를 기반으로 개발했으며, 별도의 법률 분야 학습 없이도 Vals AI의 Legal Research Bench v2에서 가중치 공개형 모델 중 1위를 기록했는데요. 자체 리서치 벤치마크에서는 단일 에이전트로 Claude Opus 5.5와 비슷한 성능을 5분의 1 미만의 비용으로 달성했으며, 4개의 에이전트를 활용하면 GPT-6.2 Sol을 넘어섰습니다. 특히 최대 4개의 에이전트로 학습했음에도 8개, 16개로 확장할수록 성능이 향상됐으며, 별도로 가르치지 않았는데도 리더 에이전트가 다른 에이전트에게 업무를 위임하고 조율하는 행동이 나타났다고 합니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/957933747_1725784265732705_5190902894021903363_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDM2MjE1NTU4NzEyODMxOQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=6FgsSAzYKfkQ7kNvwGN38Bi&amp;_nc_oc=Adp4xVNjljrQdEqA-X8KKMZuoTjRO6ymOJuXoa3xOwCplOjEZ7uZdl2860p7e8LXCbc&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQVrmxTMBNS0YQCuCC_9DuyZwxbE7zgK_A8S7l-d_DDr5A&amp;oe=6B2A17A4\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMwOWgFdz1x6kvp2QlMMY-GODdRqt762SHzSKpJmqSzH45kY6uSq5YT2JhcJFlQClHLCHd049Yp9tnxm0MgaTaBkAoNMFFeBz8qf68.mp4?_nc_cat=108&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=WQJVYqIL_osQ7kNvwEvh--h&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjY0LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDE4ODk1MjMxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=c51c3236ab9d7bbb&amp;_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC80MjU1RkE1ODcwQkU0RTYyQjAwNTFFNjVBQUFGMURDMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgO785PCn-j8VAigCQzMsF0AiEOVgQYk3GBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U04BT0OQsOuJyndj3pFDENL2YGEIyMf91WIozSvhPwQa4F2mwEfAEXNlMLg1thU3G7lZ-YmZC33HaoDWh_mz1WwYNLf0hAI2-apZpTNK7L2xqg8lAwJu21NEprc&amp;oh=00_AQXGb_s0_SkVjSrfDv2nBQeyYz5T0cP2FdRbSxEZBNbShQ&amp;oe=6B264048\"></video></p>",
+    "summaryKo": "Perplexity가 비동기 멀티에이전트 강화학습으로 만든 오픈 웨이트 리서치 모델 Hydra 1 Flash를 공개했습니다. GLM-5.3-Flash 기반이며, 자체 벤치마크에서 단일 에이전트로 Claude Opus 5.5 수준의 성능을 5분의 1 미만 비용에 냈다고 주장합니다.",
+    "tags": [
+      "멀티에이전트",
+      "강화학습",
+      "오픈 웨이트"
+    ],
+    "entities": [
+      "Perplexity",
+      "Hydra 1 Flash",
+      "GLM-5.3-Flash"
+    ],
+    "cats": [
+      "LLM·모델",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "e787726c6030403d",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
+    "url": "https://news.hada.io/topic?id=39190&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-18T04:41:25+09:00",
+    "rawText": "Anthropic이 두 달간 Claude 에이전트와 공개 유전체 데이터를 분석해 찾아낸 잠재적 발견 수만 건 중 유망한 수백 건을 선별해 공개함수천 개의 에이전트가 자율적으로 역할을 나눠 탐색하고, 다른 에이전트들이 비판적 검토와 분석 재현, 문헌 조사를 거친 뒤 과학자들이 연구 아이디어를 다듬음염기를 한 번에 8개씩 읽는 유전 암호, 인간 뇌에서 활성화되지만 그동안 알려지지 않았던 유전자, 자연적으로 존재하는 유전자 편집 도구 등이 후보에 포함됨각 후보는 근거가 충분하지만 실험으로 확증되지 않은 추측이며, Anthropic은…",
+    "summaryKo": "Anthropic이 Claude 에이전트와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 공개 카탈로그로 내놨습니다. 각 후보는 근거는 있지만 실험으로 확증되지 않은 추측입니다.",
+    "tags": [
+      "멀티에이전트",
+      "AI 과학연구"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "0989a415395c8c6a",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+    "url": "https://news.hada.io/topic?id=39189&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-18T04:38:25+09:00",
+    "rawText": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨주차장 차단기를 열어주는 AI 음성 에이전트가 멈추면서 새벽 1시 57분부터 오전 8시 12분까지 운전자들의 전화에 응답하지 못함평소 실제 통화 일부를 처리하던 Azure로 모든 전화를 전환하고, Firestore 에뮬레이터를 운영 환경에 투입해 정지 사실을 확인한 지 72분 만에 전화 서비스를 복구함Firestore 시점 복구 기능도 프로젝트에 접근할 수 없으니 무용지…",
+    "summaryKo": "Google이 구체적 사유 없이 Canarics의 GCP 프로젝트 전체를 정지해 AI 음성 에이전트와 DB·웹사이트가 함께 멈췄습니다. Azure 전환 등으로 72분 만에 전화 서비스를 복구한 사례로, 단일 클라우드 의존 위험을 보여줍니다.",
+    "tags": [
+      "클라우드",
+      "장애 대응",
+      "음성 에이전트"
+    ],
+    "entities": [
+      "Google",
+      "Gemini",
+      "Azure"
+    ],
+    "cats": [
+      "기업·정책",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "27ffec486daf66cd",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+    "url": "https://news.hada.io/topic?id=39188&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-18T03:39:34+09:00",
+    "rawText": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+    "summaryKo": "Spotify가 아티스트에게 돈을 주지 않고 음악을 유통하는 다른 경로에 놀랐다는 내용의 글입니다. 본문이 없어 제목만으로 정리했습니다.",
+    "tags": [
+      "음악 산업"
+    ],
+    "entities": [
+      "Spotify"
+    ],
+    "cats": [],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "d3cfbfcc1a464098",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Mistral 5 Flash와 Nano 출시, Flash는 100만 토큰 컨텍스트 지원",
+    "url": "https://news.hada.io/topic?id=39187&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-18T03:36:33+09:00",
+    "rawText": "Mistral AI가 자사 API에 Mistral 5 Flash와 Mistral 5 Nano 모델을 추가함Flash는 100만 토큰 컨텍스트 윈도우를 갖추고 도구 사용과 이미지 입력을 지원함활성 파라미터 수는 Flash가 240억 개, Nano가 70억 개로 알려짐두 모델 모두 MXFP4 양자화를 사용함Mistral AI는 공식 발표나 벤치마크 공개 없이 토렌트 링크로도 두 모델을 배포함API 모델과 지원 기능Mistral AI가 API에 추가한 두 모델의 식별자는 다음과 같음 Mistral 5 Flash: mistral-5-0-flashMistral 5 Nano: mistral-5-0-nanoFlash는 100만 토큰 컨텍스트 윈도…",
+    "summaryKo": "Mistral AI가 API에 Mistral 5 Flash와 Nano를 추가했습니다. Flash는 100만 토큰 컨텍스트와 도구 사용, 이미지 입력을 지원하며 두 모델은 토렌트로도 배포됩니다.",
+    "tags": [
+      "MoE",
+      "긴 컨텍스트",
+      "양자화"
+    ],
+    "entities": [
+      "Mistral",
+      "Mistral 5"
+    ],
+    "cats": [
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "322e3a2c98fc90be",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 허깅페이스 : https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+    "url": "https://www.threads.com/t/DhD07HsDgnD",
+    "publishedAt": "Thu, 17 Dec 2026 18:30:53 GMT",
+    "rawText": "<p><strong>@choi.openai</strong> ↩️:</p><p>허깅페이스 : https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4</p><p></p>",
+    "summaryKo": "NVIDIA Nemotron 3.5 Decision 8B 모델의 Hugging Face 링크를 공유한 게시물입니다.",
+    "tags": [
+      "오픈 모델"
+    ],
+    "entities": [
+      "NVIDIA",
+      "Nemotron"
+    ],
+    "cats": [
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "99a4e7fdc303a397",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 엔비디아가 자사의 첫 의사결정 특화 AI 모델 Nemotron 3.5 Decision 8B를 공개했습니다. 80억 파라미터 규모의 공개형 모델로, AI 에이전트가 어...",
+    "url": "https://www.threads.com/t/DhD055vDoGr",
+    "publishedAt": "Thu, 17 Dec 2026 18:30:43 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>엔비디아가 자사의 첫 의사결정 특화 AI 모델 Nemotron 3.5 Decision 8B를 공개했습니다. 80억 파라미터 규모의 공개형 모델로, AI 에이전트가 어떤 도구를 사용할지, 요청을 어떤 모델이나 시스템에 전달할지, 어떤 업무를 우선 처리할지 판단하는 데 특화되어 있는데요. GeForce RTX, RTX Spark, DGX Spark 등에서 로컬 구동이 가능합니다. AI 에이전트가 복잡한 작업을 수행할 때 모든 판단을 대형 AI 모델에 맡기는 대신, 경량 특화 모델을 활용해 전체 시스템의 비용과 지연 시간을 줄이는 방향으로 발전하고 있네요.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958174810_1157458663875834_8873458522437853705_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDMxNjc2Njk4NTA5MzU0Nw%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=e-fmtJ8lsGkQ7kNvwGKYi0X&amp;_nc_oc=Ado9Mi6iXLE7gRAGf7n2bcgbM0pr5UlLbnBfPobX9jA7CiTlkbuhR6lHI9YxFwxlFBQ&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQUQTzVJuptCCewMADI79P1odIWZWR0VbSBTA9nWq3zeCw&amp;oe=6B2A366E\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOB_bZebEtNHJRXvxUAj2fLWIdJzSo3L62k_ANcFmvrsO516XIuudCPlQDmYJWLfIuh3t48RxNaw38xiD7W5xXNNS9lyYBWvsYRsuI.mp4?_nc_cat=104&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=wso25ig0iywQ7kNvwF2jg4V&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDE4ODk4NjIxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=4d53298f3716e11a&amp;_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC81NjBBRTM5OTk0RjM0NERFODFENjE2NzdERDQ3M0JFMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgNmiqPOn-j8VAigCQzMsF0AuAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=Uy5TtHkFT6zClMTe90HL8XbBTvMT4Pn1Jb2UKvRWrqFplSiNFyrzWX_zixXfT6dvJ-Pg8WxHPQIrnFnNllFU8tCl0AXQ25USUjcOAJKpkHMxnAe9cFXLEM7T9lM&amp;oh=00_AQXP1td1Y9VLBi_hoIy7j_-eks3ROH-_o5J5_l0A7CZP_w&amp;oe=6B261C1C\"></video></p>",
+    "summaryKo": "NVIDIA가 첫 의사결정 특화 모델 Nemotron 3.5 Decision 8B를 공개했습니다. 에이전트의 도구 선택, 요청 라우팅, 우선순위 판단을 맡아 비용과 지연을 줄이며 로컬에서도 구동됩니다.",
+    "tags": [
+      "소형 모델",
+      "에이전트 라우팅"
+    ],
+    "entities": [
+      "NVIDIA",
+      "Nemotron"
+    ],
+    "cats": [
+      "LLM·모델",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "b7a28a795ce37bde",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 3/ 단서 대부분은 Claude가 DNA를 직접 읽는 '게놈 게이징'에서 나왔습니다. 세균, 진핵생물, 바이러스 유전체 53만여 개에서 6천억 개 염기를 최...",
+    "url": "https://www.threads.com/t/DhDxdqkI79o",
+    "publishedAt": "Thu, 17 Dec 2026 18:00:38 GMT",
+    "rawText": "<p><strong>@choi.openai</strong> 🔁:</p><p>3/ 단서 대부분은 Claude가 DNA를 직접 읽는 '게놈 게이징'에서 나왔습니다. 세균, 진핵생물, 바이러스 유전체 53만여 개에서 6천억 개 염기를 최대 6만 4천 글자씩 잘라 주고, 분석 소프트웨어 없이 읽게 했는데요. Claude가 읽으며 적은 관찰은 2억 8천만 개였고, 그중 상위 1.5%를 도구를 쓰는 에이전트가 하나에 최대 4시간씩 데이터베이스와 문헌으로 다시 확인했습니다. 9월 소개한 ART 효소도 에이전트 950개가 21시간 동안 DNA를 뒤져 찾았는데, 이번엔 판이 훨씬 커졌습니다. 단백질 수십억 개를 담은 mgdb는 Claude 커넥터로, 구조 비교 도구 VIA-align은 오픈소스로 함께 공개됐습니다.</p><p><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958273909_18002024829112832_3171759281347303817_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDM0NjI2MDA0NzgwNg%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1OS5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=9twwSYmLgusQ7kNvwE1L3gF&amp;_nc_oc=AdqR3y4M5DujkHprw33RIuQbVRviAZvT6wJ4gK-KG-81atdHt6ZMj1axQJjoodjSRLY&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQVLZmD6sXxXGRHVXOMoJEtblH_ryrhWDYsNxqmF1nvW8A&amp;oe=6B2A2CA2\" referrerpolicy=\"no-referrer\"><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958154866_18002024841112832_642016253190264043_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDM0NjMwNzMzNzYwMQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkzOC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=yU9NYgpijqUQ7kNvwHxK1ze&amp;_nc_oc=AdqCpp2qlp3ajXGxUW6RsiEyAn3Uro4Xq3lfCrTvVvRxuV32nLdeXt4dbnl83NUc6TU&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQWftzS8Fgdg3TOTtJRA1wYZCT4u0yaj1pSzH_JZWUoNJg&amp;oe=6B2A39F8\" referrerpolicy=\"no-referrer\"></p><blockquote><p>Claude가 기존에 알려지지 않았던 효소 시스템 ART를 발견했습니다. 앤트로픽은 약 950개의 Claude 에이전트로 21시간 동안 DNA 데이터를 분석했습니다. 20만 개 이상의 역전사효소(RT)를 조사해 3,500개 후보를 찾았고, 이 과정에서 박테리오파지 DNA에서 CRISPR와 비슷한 반복 구조를 발견했습니다. 아직 ART가 정확히 무엇을 하는지는 밝혀지지 않았습니다. 다만 비슷한 특징을 가진 기존 시스템들은 DNA를 자르고 복사하거나 붙이는 기능을 갖고 있어 추가 연구가 진행 중입니다. AI가 논문을 요약하는 수준을 넘어 직접 데이터를 뒤져 과학자가 실험할 새로운 후보를 찾아내는 단계로 넘어가고 있습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/817985698_1698381754583420_7131967534452675516_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=Mzk5MzE3ODc4OTM0NDU2NTU2Mg%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=7HQmunGS8J0Q7kNvwGyU5an&amp;_nc_oc=AdqFmlMSu3C-Ys3Cgrcd9h_1_1OkPFrSA9zzKkTDUXXRDUQ5I36IoIG8sae0s95oJCk&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQUN4113_rT4GmNmEAwS4HOpGga7SfP7JVGJXiSQhocvEQ&amp;oe=6B2A3603\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMXtRy8WtE06kgyckCGtfDlgYJhnA6hxVeyDpnPjqD3z2tqJ7jdXeiQMXTaxKKrlgxkcQodbeyXsEwl7NYW1HAlN3yaGC3CA4P1XP0.mp4?_nc_cat=102&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=r97lPqmhikQQ7kNvwFSkIUF&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy44NDQuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk4ODUyNjc3OTExMjgzMiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=fc0c9b1c3d769641&amp;_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC83ODRCNTc0OTE0RkQ4Q0IzM0ZBNzUzNTM4QkEwRTFBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgPacy4ie9D8VAigCQzMsF0AQZmZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U5NoYZwh2P3XQNc1nDi1R5bet8n631S-UsWZ0vCLwniLBiixJcGhzNIJ82fahP6MQCGt4EP8blgPi7l8usQEUQGQlSPkGHcjwnYsZJ9wotsvjy-d6nFzPnl4Uc4&amp;oh=00_AQUpjNe1IXpemXkvWTwuKyYSBjIr6_uuZVFWxO0HQxPfWQ&amp;oe=6B264576\"></video></p>— @choi.openai — <a href=\"https://www.threads.com/t/DdqnvO_gdk6\">Thu, 24 Sep 2026 10:00:28 GMT</a></blockquote>",
+    "summaryKo": "Claude Conjectures의 단서 대부분은 Claude가 분석 도구 없이 원시 DNA를 읽는 ‘게놈 게이징’에서 나왔습니다. 53만여 유전체의 6천억 염기를 읽었고, 단백질 DB mgdb와 구조 비교 도구 VIA-align도 함께 공개했습니다.",
+    "tags": [
+      "AI 과학연구",
+      "유전체학",
+      "에이전트"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude",
+      "mgdb",
+      "VIA-align"
+    ],
+    "cats": [
+      "에이전트",
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "f5b670669139086b",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 2/ 숫자로 보면 걸러내는 과정이 깔때기처럼 좁아집니다. 논문에 따르면 에이전트들은 고유한 단서 230만 개를 찾았고, 다른 에이전트가 그중 33...",
+    "url": "https://www.threads.com/t/DhDxctVI1vC",
+    "publishedAt": "Thu, 17 Dec 2026 18:00:31 GMT",
+    "rawText": "<p><strong>@choi.openai</strong> ↩️:</p><p>2/ 숫자로 보면 걸러내는 과정이 깔때기처럼 좁아집니다. 논문에 따르면 에이전트들은 고유한 단서 230만 개를 찾았고, 다른 에이전트가 그중 33만 1천 개를 유망하다고 보고 이어서 검토했습니다. 에이전트끼리 서로 결과를 주고받아, 다른 작업의 단서를 엮어 나온 단서도 많았습니다. 에이전트가 증거와 파급력으로 다시 걸러 약 6만 개를 과학자용 포럼에 올렸고, 과학자 17명이 상위 690개를 검토해 270개를 추측으로 확정했는데요. 앤트로픽 과학자들은 이 정도로 강한 아이디어를 보통 1년에 몇 개만 떠올려도 운이 좋은 편이라고 말합니다. 그중 4개는 이미 실험실에서 1차 확인까지 마쳤습니다.</p><p><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958793052_18002024736112832_3002523672292630360_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDMxODk3MTgwNDc2MQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1My5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=n4gaw0tmUG8Q7kNvwGDmB7U&amp;_nc_oc=AdrlLlTmbkAjpEb19ewhBZvst0NWyzQ6g9TsfV1llTSKKrJMWjgj7aoi5dcWA4aM0VM&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQU4V5fj-D-FjBb9ViqsjCOhalIQi2Av9ZHwkWglLpTAuw&amp;oe=6B2A1881\" referrerpolicy=\"no-referrer\"><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/966320015_18002024727112832_3891571805798837547_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDMxODUwMjIyNDQ4OA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkyNC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=0hQlbwTbACQQ7kNvwGJsW_Y&amp;_nc_oc=AdqEbM6JDKRgqeboVjY4yftFemvaWD2VXTbGDW-9Ycp35c-t0HlgtJVpya5VpYx6AZg&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQWaAifaSZkUSYdmuPbbvTP276wK5Pvvs3p9e7Z7RLEjJg&amp;oe=6B2A34A3\" referrerpolicy=\"no-referrer\"></p>",
+    "summaryKo": "Claude 에이전트가 찾은 단서 230만 개가 상호 검토를 거쳐 약 6만 개로 추려졌고, 과학자들이 상위 690개를 검토해 270개를 추측으로 확정했습니다. 그중 4개는 실험실에서 1차 확인을 마쳤습니다.",
+    "tags": [
+      "멀티에이전트",
+      "검증"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "9645919934b80782",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 1/ 앤트로픽이 Claude가 찾아낸 생물학 발견 후보를 모은 Claude Conjectures를 공개했습니다. Claude 에이전트 수천 개가 공개 유전체와 단백질 ...",
+    "url": "https://www.threads.com/t/DhDxbn6Iwf2",
+    "publishedAt": "Thu, 17 Dec 2026 18:00:22 GMT",
+    "rawText": "<p><strong>@choi.openai</strong> 🔁:</p><p>1/ 앤트로픽이 Claude가 찾아낸 생물학 발견 후보를 모은 Claude Conjectures를 공개했습니다. Claude 에이전트 수천 개가 공개 유전체와 단백질 데이터를 뒤져 수만 개의 후보를 냈고, 과학자들이 그중 270개를 골라 다듬었는데요. 앤트로픽은 이것을 '추측'이라고 부릅니다. 증거는 탄탄하지만 실험 확인을 기다리는 단계로, 가설보다 한 단계 더 발전한 아이디어라는 설명입니다. 이 추측을 실험할 연구실에는 최대 1억 달러를 지원합니다. 다리오 아모데이가 인터뷰에서 \"유전체를 살펴보는 것만으로 발견이 쏟아진다\"고 말한 연구가 바로 이것입니다. 영상은 생명과학팀을 이끄는 에릭 카우더러에이브럼스의 이야기입니다.</p><p><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/970806621_18002024640112832_8920227108368185243_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDI4Nzg3NTg5Nzc1Ng%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=o6pXjDVV8coQ7kNvwFuKuAv&amp;_nc_oc=AdpnhTxu3Tcb5XkpS0csSH00pL1693Jm-9zWToNGDbpm5ljK8T3sQQ7T1QBXF12T2hM&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQUTjPPQXAcmgMuxQa-xPisV8fnf5d0siiSxGxlrovaB1Q&amp;oe=6B2A2997\" referrerpolicy=\"no-referrer\"><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958152202_1515305503855770_1441363058165184605_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDI5MDg5MzcwMTI5Mg%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&amp;_nc_ohc=GznByBk5DC0Q7kNvwEj5-Bc&amp;_nc_oc=Ado_LFHPCeoiWNNOhDHVJlZIN6dC5_89C0zf1tKJkQwdaTBinNve6vSXqqZEhfRd0Ss&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&amp;oh=00_AQXN_qO-96CSUhQNZmuhNKgiCvnwTL2SFIADNWu6GYJyVQ&amp;oe=6B2A32EF\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQPCcS6k6fLy2424jbAkY9jbbaDGQ5FiepgUggvXP8LNvaJR0PQtYM9k1Fev7PWZvzwU8THoHt2wXuYdEPPluFu2_ZAJgOdGau2_IKU.mp4?_nc_cat=107&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=1OZ2ZxbNiCgQ7kNvwH4OjD2&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0FST1VTRUxfSVRFTS5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxODAwMjAyNDY5NDExMjgzMiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo1NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=8094733d8b1caa5&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EOUMwNTBCNkM3QTI0NzVFOTkzNTQzNUE3REM1Q0Y4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdENTExRjQ1RDhGQTQ1RkFCM0QzRkU0NTZDNkJGNjI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAiYvy36_6PxUCKAJDMywXQEwKn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAde4HZeieAQA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U2tfOPUgHXLKE-GBjNQPEni1DfIB9fQKqrT_VlZ5QeaSjaruynSg4lh9ZRSoXzAFSDG-TMXfUd2B_yBLxlSzJRdHccz9g3sxosjONIRLtoXujGo6bXdiXZ6dhcQ&amp;oh=00_AQUxhyu-b-2A7wm6H2bagTWHPI1dO9zIGo4WRVk54hCu3A&amp;oe=6B261451\"></video></p><blockquote><p>앤트로픽(Anthropic) CEO 다리오 아모데이(Dario Amodei)는 챗봇이나 일자리를 위협하는 지식노동 에이전트가 AI의 지수적 성장 곡선에서 먼저 모습을 드러냈을 뿐, 이제는 AI 성능이 생물학과 의학에서 실질적인 진전을 낼 수 있는 지점에 도달했다고 밝혔습니다. 1년 전만 해도 모델 역량이 부족했지만, 현재는 50~100명 규모의 팀이 인간과 진화적 조상의 유전체를 AI로 탐색하며 실험 없이도 새로운 단서를 찾아내고 있습니다. 실제로 실험이 쉬운 원핵생물(박테리아)에서 세포 내외 물질 수송과 치료 응용 가능성이 거론되는 캡슐 형태의 ‘볼트 단백질(Vault protein)’을 발견했고, 유전자 편집·복구의 새 메커니즘 후보도 포착했습니다. 아모데이는 “유전체를 살펴보는 것만으로도 쏟아져 나오는 발견들이 있다”며, 이 성과들이 새로운 신약 표적과 세포 치료·유전자 편집 같은 차세대 치료법으로 이어질 수 있다고 내다봤습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958183003_2052645718761222_5834951248557689711_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1MTc5NTEwOTM5MzQzMTExNQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=bW_Q9l4MTasQ7kNvwHXIGpo&amp;_nc_oc=AdrkGM_-5vN22LfWzzKTubQJTYkbUZZy7yh_JqwMxwR5BsBIP9TShKHG5y2_4KQTBrE&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQVqmSrgNdaSlNC3vKPcwEI7c5bWUfEPVNY9zhmYFiHe5w&amp;oe=6B2A08E1\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOCuMCIv89_vKUyISGH_K-KD0YA4Zk-OFk_jEsKZzQrXvo4T9bRXrys66lQhn_-efHLDOKUZc4aOUVda5rIDujviXfNbnwAXVBMKjg.mp4?_nc_cat=108&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=lPbWo9ytDKkQ7kNvwHUnJ50&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDExNzkzMjcxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjozLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;vs=295a7dca95c6f657&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82QTVFMzJBQjkwODk0MTYxOTI3MzQ5MUNGOTM4QzU5Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlGRUVEMzAwRThBRjRCQzE4NEI5Q0QxOUJDREVGMDYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAmqW1xf75PxUCKAJDMywXQGEzU_fO2RcYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=UxMhs6HGiRLrgbd_0pG2uAPTSw5R3alrWpGpGpILCRcTLpnS8OABdpJodq5WbpBlGQe95dhVkSCd5oXIf4qiXa1jMXW4rY8DXy-WgtJjFxk1xNCQ3jY4E93erQ4&amp;oh=00_AQXDNZ1YMPLjS7DT0Shv6eqxZUEVelK_DL4HLV_OQtXjLw&amp;oe=6B263AE4\"></video></p>— @choi.openai — <a href=\"https://www.threads.com/t/Dg63i9GD3pL\">Mon, 14 Dec 2026 07:00:38 GMT</a></blockquote>",
+    "summaryKo": "Anthropic이 Claude 에이전트 수천 개가 찾은 생물학 발견 후보 270개를 Claude Conjectures로 공개했습니다. 이를 실험할 연구실에는 최대 1억 달러를 지원합니다.",
+    "tags": [
+      "멀티에이전트",
+      "AI 과학연구"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude",
+      "Dario Amodei"
+    ],
+    "cats": [
+      "에이전트",
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "97121e21a2e6657b",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 앤트로픽 생물학자들이 요즘 잠을 못 잔다고 합니다. 매일 아침 Claude가 찾은 발견 수백 개가 피드에 올라오고, 그중 '올해의 발견' 후보급인 4...",
+    "url": "https://www.threads.com/t/DhDvyWFGh6f",
+    "publishedAt": "Thu, 17 Dec 2026 18:00:13 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>앤트로픽 생물학자들이 요즘 잠을 못 잔다고 합니다. 매일 아침 Claude가 찾은 발견 수백 개가 피드에 올라오고, 그중 '올해의 발견' 후보급인 4점짜리만 수백 개라고 하는데요. 회사 안에서만 쓰는 내부 모델 Model 7이 이끈 앤트로픽의 생물학 추측 270개를 정리했습니다 🧵</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958111512_2164614897502959_6775265384165350724_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDI1NzQzMTM1NTAzOQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=Xun13XRlIvYQ7kNvwHTW4AA&amp;_nc_oc=AdqRU7wDBlWk01yjjObGsvq5ixMtt8YYPLJtvLRBQp_fX0oO9GvdvA_a5puQri22V_Y&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQV8pR5ZFetOTCuXc3e80L0PviYnO4v9LkDiT9jafYOXfw&amp;oe=6B2A2C5B\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQPLsZ9z6t8cNA7SPP5kfwAG2gMhpo8ybN_lLgfsGXdFAo0brKD7jHmVqdjlo_qnvl9XoCj0iH0wr220iRcMHX6on-LUsOBMY1qokX4.mp4?_nc_cat=108&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=s_bSUhtJ3w0Q7kNvwEe3Ti4&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDIwMjQ2MTkxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=b25a506245e4b44f&amp;_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9COTdFQUREOUI0RkM0NEU3ODg5ODE0MjQ3MjBCNDNEOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgObHqt-v-j8VAigCQzMsF0A-gAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=UzHp7YdhA50aBVaYD5oqokuh98N_NTifqH82bq9LqNnJaFHbgYkz9H4tC8vqUmZqWl_vErALlVbtiMPOy2eW-OoR6XLCT5J4uJqodlSUt0rLv6A9fVZGtHVg_NM&amp;oh=00_AQXp-tEBrNWFZuVo_d7gq93vmdQS_qWpHwOOhvk0Y6I3jQ&amp;oe=6B263C5C\"></video></p>",
+    "summaryKo": "Anthropic의 생물학 추측 270개를 정리한 스레드의 도입부입니다. 사내 전용 모델 Model 7이 이끄는 에이전트가 매일 발견 후보 수백 건을 올린다고 소개합니다.",
+    "tags": [
+      "AI 과학연구",
+      "에이전트"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude",
+      "Model 7"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "141c1eca20ac080d",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
+    "url": "https://news.hada.io/topic?id=39186&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-18T02:38:55+09:00",
+    "rawText": "X.Org X 서버 26.1.0이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨macOS용 XQuartz에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨Rootless 모드의 프레임 그리기와 크기 조정 처리를 개선하고, 디스플레이 구성이 바뀌어도 창의 쌓임 순서를 유지하도록 수정함보안 정책을 변경해 단순 서버 충돌, 서비스 거부(DoS) 버그, 규격을 준수하지 않는 하드웨어 관련 문제를 보안 문제로 분류하지 않음Xorg 서버의 일부 버그 수정에 새 API가 필요해 li…",
+    "summaryKo": "X.Org X 서버 26.1.0이 5년 만의 메이저 릴리스로 출시됐습니다. XQuartz에서 X11 창의 접근성 지원이 추가되고 보안 문제 분류 정책이 바뀌었습니다.",
+    "tags": [
+      "X11",
+      "오픈소스"
+    ],
+    "entities": [
+      "X.Org",
+      "XQuartz"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "39e7e4d60a29c074",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "xkcd의 ‘Internet Friends’를 읽고 든 생각",
+    "url": "https://news.hada.io/topic?id=39185&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-18T02:35:55+09:00",
+    "rawText": "대형 소셜 미디어가 일상인 시대에 자랐지만, 직접 경험하지 못한 옛 인터넷이 지금보다 더 개방적이고 인간적으로 느껴져 그리워짐무언가를 보려면 또 계정을 만들고, 프로젝트 공지를 확인하려면 또 다른 Discord 서버에 가입해야 하는 일에 지친 탓이 큰 듯함주제별 포럼과 IRC 채널은 대체로 로그인 없이도 내용을 볼 수 있었고, 소셜 미디어 피드를 직접 가꾸는 것보다 관심사가 같은 사람을 찾기 쉬웠음검색엔진이 포럼 게시물을 색인할 수 있어 포럼이 남아 있다면 10년이나 15년 뒤 같은 문제를 겪는 사람에게도 도움이 됨지…",
+    "summaryKo": "xkcd의 ‘Internet Friends’를 계기로 계정 없이 읽고 검색할 수 있던 옛 포럼과 IRC의 개방성을 돌아본 글입니다. 계정과 Discord 가입을 요구하는 지금의 웹에 대한 피로감을 말합니다.",
+    "tags": [
+      "웹 문화",
+      "커뮤니티"
+    ],
+    "entities": [
+      "xkcd",
+      "Discord"
+    ],
+    "cats": [],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "87588e29dd0215bb",
+    "sourceType": "news",
+    "source": "OpenAI",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "publishedAt": "Thu, 17 Dec 2026 17:00:00 GMT",
+    "rawText": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "summaryKo": "OpenAI가 2026년 선거 기간 ChatGPT의 유권자 지원과 악용 대응을 정리한 사후 보고서를 냈습니다. Democracy Works·AP와 협력해 투표 절차 안내와 실시간 개표 정보를 제공했고, 정치적 중립 가드레일을 적용했다고 밝혔습니다.",
+    "tags": [
+      "선거 무결성",
+      "AI 안전"
+    ],
+    "entities": [
+      "OpenAI",
+      "ChatGPT",
+      "AP"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "c55ac896ce09b958",
+    "sourceType": "news",
+    "source": "Google AI",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "summaryKo": "Google이 의료 이미지·임상 텍스트·단일세포 데이터를 하나의 임베딩 공간에 담는 오픈 모델 EmbeddingGemma for Biomedicine을 공개했습니다. 온프레미스·오프라인에서 검색, 분류, RAG를 구동할 수 있어 민감한 환자 데이터를 외부로 보내지 않아도 됩니다.",
+    "tags": [
+      "임베딩",
+      "멀티모달",
+      "RAG",
+      "의료 AI"
+    ],
+    "entities": [
+      "Google",
+      "EmbeddingGemma",
+      "MedGemma 2"
+    ],
+    "cats": [
+      "LLM·모델",
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "e5453592470cc1df",
+    "sourceType": "news",
+    "source": "Google AI",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "summaryKo": "Google이 새 Google Finance 앱을 iOS에 전 세계 출시했습니다. 실시간 시세, 포트폴리오 동기화와 함께 금융 질문에 링크를 곁들여 답하는 AI 기능을 제공합니다.",
+    "tags": [
+      "AI 검색",
+      "핀테크"
+    ],
+    "entities": [
+      "Google",
+      "Google Finance"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "cfc3fa7564b5f070",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환해 최대 100배 빨라지고 RAM 사용량은 최저 40MB",
+    "url": "https://news.hada.io/topic?id=39184&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-18T01:40:13+09:00",
+    "rawText": "OpenCode v2.6.0은 데스크톱 앱과 내장 웹 UI를 Electron과 SolidJS에서 Rust 기반 Rune으로 전환해 브라우저에서도 같은 앱을 사용할 수 있음OpenCode 측 측정 결과 속도는 최대 100배 빨라졌으며, Windows 작업 관리자에 표시된 메모리 사용량은 CPU 측 최저 40MB, GPU 측 최저 90MB임앱 시작 시 Chromium을 실행하지 않으며 설치 파일은 최대 40% 작아졌지만, 내장 브라우저를 활성화하면 약 134~186MB의 브라우저 엔진을 별도로 다운로드함GUI 플러그인 런타임이 Psychoscript로 바뀌어 별도 빌드 없이 JavaScript로 개발할 수 있…",
+    "summaryKo": "코딩 에이전트 OpenCode 2.6.0이 데스크톱 앱을 Electron에서 Rust 기반 Rune으로 전환했습니다. 자체 측정으로 속도는 최대 100배 빨라지고 메모리는 최저 40MB 수준으로 줄었습니다.",
+    "tags": [
+      "Rust",
+      "코딩 에이전트"
+    ],
+    "entities": [
+      "OpenCode",
+      "Rune"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "10498b4d7f670abd",
+    "sourceType": "youtube",
+    "source": "김효율의 AI 개발단",
+    "title": "AI를 잘 쓴다고 착각했던 제가 꼭 드리고 싶은 질문 하나",
+    "url": "https://www.youtube.com/watch?v=XdohxA3OndM",
+    "publishedAt": "2026-12-17T15:21:25+00:00",
+    "rawText": "AI를 잘 쓴다고 착각했던 제가 꼭 드리고 싶은 질문 하나",
+    "videoId": "XdohxA3OndM",
+    "summaryKo": "AI를 오래 쓴 발표자가 판단까지 AI에 맡기지 말고 사람이 이해하고 방향을 정해야 한다고 강조합니다. 직접 부딪혀 질문해 보고, 코딩 에이전트를 써 보며, 작업마다 새 세션을 열라고 조언합니다.",
+    "tags": [
+      "AI 활용법",
+      "코딩 에이전트",
+      "컨텍스트 관리"
+    ],
+    "entities": [
+      "Claude Code",
+      "Codex",
+      "ChatGPT"
+    ],
+    "cats": [
+      "코딩·개발",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "5780ebee5f59eacf",
+    "sourceType": "news",
+    "source": "Google AI",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "publishedAt": "Thu, 17 Dec 2026 14:00:00 +0000",
+    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp\">Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+    "summaryKo": "Google이 영화감독·음악가·디자이너 등과 1년간 협업하며 얻은 창작 도구에 대한 교훈을 정리했습니다. 모델의 기본 스타일을 벗어나는 제어력과 팀 협업 캔버스가 필요하다는 피드백을 Google Flow와 Lyria 4에 반영하고 있습니다.",
+    "tags": [
+      "생성형 미디어",
+      "영상 생성"
+    ],
+    "entities": [
+      "Google",
+      "Google Flow",
+      "Veo",
+      "Lyria 4"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "ae3d9de5f0b57572",
+    "sourceType": "news",
+    "source": "MIT Tech Review AI",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "publishedAt": "Thu, 17 Dec 2026 09:40:09 +0000",
+    "rawText": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+    "summaryKo": "MIT Technology Review가 2026년 AI의 변화를 10개 차트로 정리했습니다. 스케일링의 한계, 중국 오픈 웨이트 모델의 추격, AI 사이버공격, 데이터센터 반발과 규제 움직임이 핵심 흐름입니다.",
+    "tags": [
+      "AI 동향",
+      "스케일링",
+      "규제"
+    ],
+    "entities": [
+      "Anthropic",
+      "OpenAI",
+      "Nvidia"
+    ],
+    "cats": [
+      "기업·정책",
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "7cb78df6737e539f",
+    "sourceType": "youtube",
+    "source": "시민개발자 구씨",
+    "title": "클로드 스킬 설치 전, 이름 말고 이 3가지를 꼭 확인하세요",
+    "url": "https://www.youtube.com/shorts/homsDMMXoVY",
+    "publishedAt": "2026-12-17T09:00:30+00:00",
+    "rawText": "클로드 스킬 설치 전, 이름 말고 이 3가지를 꼭 확인하세요",
+    "videoId": "",
+    "summaryKo": "클로드 스킬을 설치하기 전에는 이름이나 별점이 아니라 원작자 여부, 실행 파일 포함 여부, 출처 불명 파일을 내려받게 하는지를 확인하라고 안내합니다. 영상은 지난달 로그인 정보를 훔치는 가짜 복사본이 160개 넘게 발견됐다고 말합니다.",
+    "tags": [
+      "보안",
+      "에이전트 스킬",
+      "공급망"
+    ],
+    "entities": [
+      "Claude",
+      "skills.sh"
+    ],
+    "cats": [
+      "코딩·개발",
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "668aa599e88dca91",
+    "sourceType": "pharma",
+    "source": "약사공론",
+    "title": "JW중외제약, 우주 미세중력 활용한 인공지능 신약개발 추진",
+    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551650",
+    "publishedAt": "2026-12-17 15:51:00",
+    "rawText": "JW중외제약이 우주 미세중력 환경과 인공지능(AI) 기술을 접목한 신약개발에 나선다. 참여 컨소시엄이 중소벤처기업부 국가 연구개발사업에 최종 선정됐다.JW중외제약은 자사가 참여하는 우주의약 연구 컨소시엄이 중소벤처기업부의 ‘딥테크 챌린지 프로젝트(DeepTech Challenge Project, DCP) 생태계혁신형’ 사업에 최종 선정됐다고 17일 밝혔다.딥테크 챌린지 프로젝트는 기업과 대학, 연구기관 등이 협력해 기술적 난제를 해결하고 새로운 산업 생태계를 구축하는 대규모 국가 연구개발(R&D) 사업이다. 올해 총 206개 컨소시",
+    "summaryKo": "JW중외제약이 우주 미세중력 환경과 AI를 결합한 신약개발 컨소시엄에 참여해 정부 과제에 선정됐습니다. 우주에서 얻은 고해상도 단백질 구조정보를 자체 AI 플랫폼 JWave에 접목해 2030년까지 약 230억원 규모로 연구합니다.",
+    "tags": [
+      "AI 신약개발",
+      "단백질 구조"
+    ],
+    "entities": [
+      "JW중외제약",
+      "JWave",
+      "KIST"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "6b8f7d0c2d7d92f9",
+    "sourceType": "pharma",
+    "source": "약사공론",
+    "title": "동아제약, 소비자 ESG 혁신대상 서비스혁신상 수상",
+    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551643",
+    "publishedAt": "2026-12-17 15:29:12",
+    "rawText": "동아제약이 소비자 중심 서비스 혁신 성과를 인정받아 상을 받았다.동아제약은 17일 서울 여의도 국회의원회관에서 열린 2026 소비자 ESG 혁신대상 시상식에서 서비스혁신상을 수상했다고 밝혔다.소비자 ESG 혁신대상은 미래소비자행동과 소비자권익포럼이 공동으로 주최한다. 소비자 관점에서 환경·사회·지배구조(ESG) 경영을 실천하는 기업을 발굴하고 우수 사례를 확산하기 위해 마련됐다. 수상 기업은 전문가 심사와 소비자평가단 평가를 거쳐 선정된다.동아제약은 인공지능 컨택센터(AICC)를 도입해 고객 상담 서비스의 품질을 높였다. 고객 의견",
+    "summaryKo": "동아제약이 AI 컨택센터 도입 등 소비자 중심 서비스 혁신으로 소비자 ESG 혁신대상 서비스혁신상을 받았습니다. AI 상담 지원과 고객의 소리 자동 분석을 활용합니다.",
+    "tags": [
+      "AI 컨택센터",
+      "VOC 분석"
+    ],
+    "entities": [
+      "동아제약"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "91cab5bbf169592c",
+    "sourceType": "pharma",
+    "source": "약사공론",
+    "title": "약사 국가시험 부정행위자 응시 제한 '더' 강화될까",
+    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551591",
+    "publishedAt": "2026-12-17 12:00:00",
+    "rawText": "약사 국가시험에서 AI 등을 활용한 부정행위에 대한 응시 제한을 강화하는 내용의 약사법 개정안에 찬성 의견이 상당수 이어지고 있다. 부정행위에 대한 제재를 강화해 시험의 공정성을 확보하고, 약사 면허에 대한 국민 신뢰를 높여야 한다는 목소리에 힘이 실리고 있다.부정행위자에 대한 응시 제한을 강화하는데 초점을 맞춘 약사법 개정안이 최근 발의됐다. 국회 보건복지위원회 국민의힘 한지아 의원이 대표발의한 약사법 일부개정법률안으로 최근 입법예고 이후 의견 수렴 과정에서 찬성 의견이 이어지고 있다.개정안은 AI와 첨단 정보통신기술 발전으로 국",
+    "summaryKo": "AI 등을 이용한 약사 국가시험 부정행위의 응시 제한을 강화하는 약사법 개정안에 찬성 의견이 이어지고 있습니다. 현행 2년 제한을 최대 10회 범위의 응시 제한으로 바꾸는 내용입니다.",
+    "tags": [
+      "시험 부정행위",
+      "규제"
+    ],
+    "entities": [
+      "한지아"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
+    "id": "f64ea6bfbeba1a5a",
+    "sourceType": "youtube",
+    "source": "AUTOP 오톱",
+    "title": "클로드 코드로 만들다 만 게임, 챗GPT 닷츠가 이어서 완성할까?",
+    "url": "https://www.youtube.com/shorts/QwmZxOoY3N4",
+    "publishedAt": "2026-12-17T01:00:06+00:00",
+    "rawText": "클로드 코드로 만들다 만 게임, 챗GPT 닷츠가 이어서 완성할까?",
+    "videoId": "",
+    "summaryKo": "클로드 코드로 만들다 만 장애물 피하기 게임을 ChatGPT Dots에게 넘겨 이어서 개발하는 시연입니다. Dots는 진행 상황을 파악해 오류를 고치며 스토리를 넣었지만, 실제 플레이 검증은 아직 하지 않았다고 답했습니다.",
+    "tags": [
+      "코딩 에이전트",
+      "작업 인계"
+    ],
+    "entities": [
+      "ChatGPT Dots",
+      "Claude Code",
+      "OpenAI"
+    ],
+    "cats": [
+      "코딩·개발",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "a9e79e8ade0e8634",
+    "sourceType": "news",
+    "source": "OpenAI",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "rawText": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "summaryKo": "말차 브랜드 PerfectTed가 ChatGPT·Codex·OpenAI API로 캠페인 기획, 제품 설계, 행사 업무를 자동화한 사례입니다. 행사 업무에서 약 600시간을 절감했고, 직원의 10%가 참여하는 자동화 챔피언 네트워크를 운영합니다.",
+    "tags": [
+      "업무 자동화",
+      "에이전트"
+    ],
+    "entities": [
+      "PerfectTed",
+      "OpenAI",
+      "Codex"
+    ],
+    "cats": [
+      "기업·정책",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "699859a80f98f8df",
+    "sourceType": "news",
+    "source": "Anthropic News",
+    "title": "Introducing Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "rawText": "<article class=\"bg-default\"><span hidden=\"\" data-site-header-theme=\"dark\"></span><section class=\"qft7Yq_root\" data-width=\"full-bleed\" data-height=\"screen\" data-under-nav=\"true\"><div class=\"qft7Yq_ground theme-black\" data-nav-surface=\"dark\" data-site-header-over=\"\"><div class=\"CZ6E-a_root\"><div class=\"YRnoRW_root\" style=\"--film-kaleidoscope-still:url('/fx/film-kaleidoscope/still.webp?v=b3e479acf0')\"><div class=\"YRnoRW_artwork\" role=\"img\" aria-label=\"Stitched petals in deep and bright blues, and abstract cells, silk, fish scales, feathers and simple flowers in many colors, repeated and mirrored by a kaleidoscope\"></div><button type=\"button\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-secondary f9ZZrG_size-medium f9ZZrG_icon-format-icon-only YRnoRW_pause Dg4lqa_button\" aria-label=\"Pause artwork motion\" data-state=\"playing\"><span class=\"Dg4lqa_window\" aria-hidden=\"true\"><span class=\"Dg4lqa_strip\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 4.33116C3.0003 2.60537 4.86348 1.52222 6.36328 2.37609L19.832 10.046C21.3475 10.909 21.3474 13.0931 19.832 13.9562L6.36328 21.6261C4.86341 22.4801 3.00017 21.3969 3 19.671V4.33116ZM5.62109 3.6798C5.12124 3.39522 4.5003 3.75606 4.5 4.33116V19.671C4.50017 20.2462 5.12118 20.607 5.62109 20.3224L19.0898 12.6525C19.5947 12.3647 19.5948 11.6374 19.0898 11.3497L5.62109 3.6798Z\" fill=\"currentColor\"></path></svg><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M9 3C9.9665 3 10.75 3.7835 10.75 4.75V19.25C10.75 20.2165 9.9665 21 9 21H4.75C3.7835 21 3 20.2165 3 19.25V4.75C3 3.7835 3.7835 3 4.75 3H9ZM19.25 3C20.2165 3 21 3.7835 21 4.75V19.25C21 20.2165 20.2165 21 19.25 21H15C14.0335 21 13.25 20.2165 13.25 19.25V4.75C13.25 3.7835 14.0335 3 15 3H19.25ZM4.75 4.5C4.61193 4.5 4.5 4.61193 4.5 4.75V19.25C4.5 19.3881 4.61193 19.5 4.75 19.5H9C9.13807 19.5 9.25 19.3881 9.25 19.25V4.75C9.25 4.61193 9.13807 4.5 9 4.5H4.75ZM15 4.5C14.8619 4.5 14.75 4.61193 14.75 4.75V19.25C14.75 19.3881 14.8619 19.5 15 19.5H19.25C19.3881 19.5 19.5 19.3881 19.5 19.25V4.75C19.5 4.61193 19.3881 4.5 19.25 4.5H15Z\" fill=\"currentColor\"></path></svg></span></span></button></div><div class=\"CZ6E-a_copy\"><div class=\"CZ6E-a_panel\"><h1 class=\"CZ6E-a_title\"><span>Claude</span> <span>Conjectures</span></h1><hr class=\"CZ6E-a_rule\"><p class=\"tOQyXa_body-2--serif CZ6E-a_lede\" data-component=\"Body\">Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100&nbsp;million in grants so that scientists can pursue them.</p><div class=\"CZ6E-a_actions\"><a data-component=\"AnchorButton\" data-variant=\"primary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-primary f9ZZrG_size-small f9ZZrG_icon-format-trailing\" target=\"_blank\" rel=\"noopener\" href=\"https://conjectures.claude.com/\">Explore the catalog<span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M11.1465 4.64648C11.3417 4.45127 11.6582 4.45136 11.8535 4.64648L16.8535 9.64649L16.916 9.72267C16.9703 9.80418 17 9.90061 17 10C17 10.1326 16.9473 10.2598 16.8535 10.3535L11.8535 15.3535C11.6583 15.5486 11.3417 15.5487 11.1465 15.3535C10.9513 15.1583 10.9514 14.8418 11.1465 14.6465L15.293 10.5H3.5C3.2239 10.5 3.00006 10.2761 3 10C3 9.72387 3.22386 9.50001 3.5 9.50001H15.293L11.1465 5.35352C10.9514 5.15826 10.9513 4.8417 11.1465 4.64648Z\"></path></svg></span></a></div></div></div></div></div></section><div class=\"d6CHUa_region HESnMa_after-opening HESnMa_pinned\"><div class=\"f4L05W_Start\" aria-hidden=\"true\"></div><div class=\"f4L05W_Bar\" data-placement=\"overlay\" data-chapter-bar=\"true\"><div data-orientation=\"vertical\" data-hidden=\"true\" class=\"otSNYa_Accordion\"><div data-orientation=\"vertical\" data-hidden=\"\" data-index=\"-1\" data-closed=\"\" class=\"otSNYa_Item\"></div></div></div><section class=\"ZSMdoa_root\" data-theme=\"ivory\"><div class=\"ER2MHa_details\"><div class=\"ZRjNxq_MetalistContainer\"><dl class=\"fKLU0a_list ZRjNxq_Metalist\"><div class=\"fKLU0a_item\"><dt class=\"tOQyXa_caption-1 fKLU0a_label\" data-component=\"Caption\">Published</dt><dd class=\"tOQyXa_caption-1 fKLU0a_value\" data-component=\"Caption\"><time datetime=\"2026-12-17\">Dec 17, 2026</time></dd></div><div class=\"fKLU0a_item\"><dt class=\"tOQyXa_caption-1 fKLU0a_label\" data-component=\"Caption\">Category</dt><dd class=\"tOQyXa_caption-1 fKLU0a_value\" data-component=\"Caption\"><a class=\"wN10Da_link\" href=\"https://www.anthropic.com/news/announcements\">Announcements</a></dd></div><div class=\"fKLU0a_item\"><dt class=\"tOQyXa_caption-1 fKLU0a_label\" data-component=\"Caption\">Team</dt><dd class=\"tOQyXa_caption-1 fKLU0a_value\" data-component=\"Caption\"><a class=\"wN10Da_link\" href=\"https://www.anthropic.com/science\">Science</a></dd></div></dl></div></div><div class=\"HESnMa_content\"><div class=\"d6CHUa_rail HESnMa_rail\"><div class=\"f4L05W_List d6CHUa_railColumn\" data-pinned=\"true\"><nav aria-label=\"Table of contents\" class=\"F4VsqW_TableOfContentsDesktop F4VsqW_MarksReading\"><ul class=\"F4VsqW_List\"><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#introduction\" class=\"F4VsqW_Active\" aria-current=\"location\"><span class=\"F4VsqW_Number\">01</span><span class=\"F4VsqW_Text\">Introduction</span></a></li><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#making-conjectures-with-claude\" class=\"\"><span class=\"F4VsqW_Number\">02</span><span class=\"F4VsqW_Text\">Making conjectures with Claude</span></a></li><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#conjectures-across-the-tree-of-life\" class=\"\"><span class=\"F4VsqW_Number\">03</span><span class=\"F4VsqW_Text\">Conjectures across the tree of life</span></a></li><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#working-with-the-scientific-community\" class=\"\"><span class=\"F4VsqW_Number\">04</span><span class=\"F4VsqW_Text\">Working with the scientific community</span></a></li><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#how-to-apply\" class=\"\"><span class=\"F4VsqW_Number\">05</span><span class=\"F4VsqW_Text\">How to apply</span></a></li></ul></nav></div></div><div id=\"introduction\" class=\"HESnMa_introduction\"></div><div class=\"TxMZxG_content HESnMa_body\"><div class=\"TxMZxG_grid\"><div class=\"PA4F1q_body\" data-article-body=\"true\" data-theme=\"ivory\"><p class=\"PA4F1q_reading-column post-text\">Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an <a id=\"base-ui-_R_3s3qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/\">open catalog</a> in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.</p><p class=\"PA4F1q_reading-column post-text\">The catalog spans the tree of life. It includes conjectures about:</p><ul class=\"PA4F1q_reading-column text-body-1-serif post-text\"><li><a id=\"base-ui-_R_ui7qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/29\">Genetic codes</a> that are read eight letters at a time rather than three, challenging one of biology’s most basic rules;</li><li><a id=\"base-ui-_R_uk7qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/25\">A previously overlooked gene</a> that’s active in the human brain, a rare find in recent years;</li><li><a id=\"base-ui-_R_um7qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/37\">Naturally occurring gene editors</a> that could potentially be turned into tools for medicine;</li><li><a id=\"base-ui-_R_uo7qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/26\">A form of RNA splicing in human cells</a> that might contribute to some postviral autoimmune diseases; and even</li><li><a id=\"base-ui-_R_uq7qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/22\">A new family of olfactory receptors</a> that might resolve the long-standing question of why sharks have such a keen sense of smell.</li></ul><p class=\"PA4F1q_reading-column post-text\">We use the term <em>conjectures</em> to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than <em>hypotheses</em> (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research.</p><p class=\"PA4F1q_reading-column post-text\">Experiments will be critical in pursuing these conjectures—and we’re offering grants to researchers with the relevant expertise to design and conduct them. Scientists can apply for these grants with a form found alongside each conjecture on the <a id=\"base-ui-_R_3sbqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/\">catalog website</a> (see below for more on how to apply).</p><p class=\"PA4F1q_reading-column post-text\">We’ve also begun testing some of the conjectures in our own lab. We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of <a id=\"base-ui-_R_f4dqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/32\">a bacterial enzyme that has puzzled scientists for 50 years</a>, <a id=\"base-ui-_R_f8dqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/33\">a DNA-cutting enzyme in corals</a>, and what might be the <a id=\"base-ui-_R_fcdqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/34\">first described</a> “self-splicing” proteins in animals. We report the evidence from these tests in a <a href=\"https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena\">technical paper</a> that we’re also posting today.</p><p class=\"PA4F1q_reading-column post-text\">Claude Conjectures gives the first hint of a new era in biology in which ideas are plentiful. Our scientists have been impressed with the quality of the conjectures—they noted that they’d normally be lucky to come up with a handful of comparably strong ideas in a year. We look forward to working with scientists to see what this first catalog of conjectures yields, and to sharing what we learn as we go.</p><h2 class=\"tOQyXa_headline-4--serif PA4F1q_reading-column post-heading\" data-component=\"Headline\" id=\"making-conjectures-with-claude\">Making conjectures with Claude</h2><p class=\"PA4F1q_reading-column post-text\">We ran teams of thousands of Claude agents across publicly available data on genomes and protein structures. We usually gave the agents only high-level guidance, asking them to look for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” The agents organized themselves, with some coordinating the work and others brought in briefly for specialist jobs. Many of these searches are still running.</p><p class=\"PA4F1q_reading-column post-text\">The agents found leads in several ways. Some ran custom analyses, such as searching for repeat patterns in DNA or for signs of known DNA-binding enzymes. Some ran models that predict how molecules fold and fit together. Many of these searches drew on our team’s database of protein and DNA data, called mgdb, which lets agents look up billions of proteins and the DNA around them. We’re making a public version available today as a <a id=\"base-ui-_R_3slqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/methods/mgdb\">connector for Claude</a>.</p><p class=\"PA4F1q_reading-column post-text\">One of the key <a href=\"https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena\">methods</a> Claude used to make these conjectures is what we call “genome gazing.” We provide Claude with up to 64,000 letters of raw DNA from public databases and ask it to identify noteworthy patterns without using any specialist software. From the sequence alone, recent models are often able to tell the structure, and sometimes even the function, of the proteins the DNA encodes. Our models are rapidly improving at these tasks, and we expect to share more on this soon.</p><div class=\"PA4F1q_media-column\" data-type=\"video\" data-width=\"inline-width\"><div class=\"qJNyFq_post-wrapper\"><figure class=\"qJNyFq_post-video-container\"><video controls=\"\" playsinline=\"\" src=\"https://assets.claude.com/bd2a75836a9e9a06b51d3211b7e1274263f6725e.mp4\"></video><figcaption class=\"RMuY0W_root -LJkNq_container -LJkNq_container--default\" data-component=\"RichTextWrapper\"><div class=\"tOQyXa_caption-1 -LJkNq_text\" data-component=\"Caption\"><strong>Genome gazing is like recognizing constellations in stars:</strong> Claude looks for meaningful patterns in a vast amount of raw DNA. Here, the sky shows DNA from a soil virus, and the water shows the RNA version. Eight letters interrupt a gene read in threes. Claude’s conjecture, which hasn’t been tested by experiment, is that a tRNA with two anticodon arms may read all eight as a single amino acid, glycine.</div></figcaption></figure></div></div><p class=\"PA4F1q_reading-column post-text\">Another method is to find distant relatives among proteins by looking at their shapes, which can be similar even when their sequences are not. Tools for comparing protein shapes exist, but users must choose between accurate but slow ones and fast but less accurate ones. Working with our team, Claude developed an algorithm that matches the accuracy of the slow tools at nearly the speed of the fast ones. We’re releasing this algorithm today as an <a id=\"base-ui-_R_3srqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/methods/via-align\">open-source tool called VIA-align</a>.</p><p class=\"PA4F1q_reading-column post-text\">Even for agents, the process of discovery often involved teamwork and serendipity. One agent was wrapping up a search for salt-gland genes in sharks when it noticed <a id=\"base-ui-_R_7ktqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/22\">an overlooked group of genes</a> active in a shark’s nose. In another case, one team of agents had identified an interesting bacterial protein with no known target, and another was looking into unexplained edits in insect DNA. Together, their findings suggest <a id=\"base-ui-_R_7otqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/37\">a possible naturally occurring gene editor</a>. In a third case, an agent set out to disprove a claim about sloths’ antibodies and instead stumbled on signs of <a id=\"base-ui-_R_7stqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/111\">unusual antibodies in hippos</a>.</p><p class=\"PA4F1q_reading-column post-text\">When an agent finds an interesting lead, other agents critique it. They then evaluate its novelty and how well the evidence supports the lead by reading through and citing the openly available scientific literature. From there, they attempt to reproduce the analysis, and another group of agents grades how important the lead would be if true. If a lead does well on these checks, the agents post it in a forum that our science team monitors, often tagging the people they expect to be most interested. Our scientists then engage with the leads they find most promising, requesting clarification, suggesting further analyses, and challenging the agents’ reasoning. This back-and-forth refines a lead into a conjecture: an idea that at least one scientist on the team believes is well supported and worth testing.</p><div class=\"PA4F1q_media-column\" data-type=\"podcastEpisodeCard\"><aside aria-label=\"Podcast episode: The latest from our biology team\" class=\"fI8q8G_root\" data-component=\"PodcastEpisodeCard\"><div class=\"fI8q8G_details\"><div class=\"fI8q8G_eyebrow\"><span class=\"tOQyXa_caption-2\" data-component=\"Caption\">Inside Anthropic podcast</span><span class=\"tOQyXa_caption-2 fI8q8G_length\" data-component=\"Caption\">10 min</span></div><div class=\"fI8q8G_copy\"><h3 class=\"tOQyXa_headline-6 fI8q8G_heading\" data-component=\"Headline\"><a class=\"fI8q8G_link\" href=\"https://www.anthropic.com/podcast/the-latest-from-our-biology-team\">The latest from our biology team</a></h3><p class=\"tOQyXa_caption-1\" data-component=\"Caption\">Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement.</p></div></div><div class=\"F3TmVG_root\" data-variant=\"inset\"><audio preload=\"metadata\" style=\"display:none\"></audio><p class=\"tOQyXa_caption-2\" data-component=\"Caption\">Episode preview</p><div class=\"F3TmVG_playback\"><button type=\"button\" class=\"F3TmVG_playPause Dg4lqa_button\" aria-label=\"Play preview of The latest from our biology team\" data-state=\"paused\"><span class=\"Dg4lqa_window\" aria-hidden=\"true\"><span class=\"Dg4lqa_strip\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 4.33116C3.0003 2.60537 4.86348 1.52222 6.36328 2.37609L19.832 10.046C21.3475 10.909 21.3474 13.0931 19.832 13.9562L6.36328 21.6261C4.86341 22.4801 3.00017 21.3969 3 19.671V4.33116ZM5.62109 3.6798C5.12124 3.39522 4.5003 3.75606 4.5 4.33116V19.671C4.50017 20.2462 5.12118 20.607 5.62109 20.3224L19.0898 12.6525C19.5947 12.3647 19.5948 11.6374 19.0898 11.3497L5.62109 3.6798Z\" fill=\"currentColor\"></path></svg><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M9 3C9.9665 3 10.75 3.7835 10.75 4.75V19.25C10.75 20.2165 9.9665 21 9 21H4.75C3.7835 21 3 20.2165 3 19.25V4.75C3 3.7835 3.7835 3 4.75 3H9ZM19.25 3C20.2165 3 21 3.7835 21 4.75V19.25C21 20.2165 20.2165 21 19.25 21H15C14.0335 21 13.25 20.2165 13.25 19.25V4.75C13.25 3.7835 14.0335 3 15 3H19.25ZM4.75 4.5C4.61193 4.5 4.5 4.61193 4.5 4.75V19.25C4.5 19.3881 4.61193 19.5 4.75 19.5H9C9.13807 19.5 9.25 19.3881 9.25 19.25V4.75C9.25 4.61193 9.13807 4.5 9 4.5H4.75ZM15 4.5C14.8619 4.5 14.75 4.61193 14.75 4.75V19.25C14.75 19.3881 14.8619 19.5 15 19.5H19.25C19.3881 19.5 19.5 19.3881 19.5 19.25V4.75C19.5 4.61193 19.3881 4.5 19.25 4.5H15Z\" fill=\"currentColor\"></path></svg></span></span></button><div class=\"F3TmVG_progress\"><div class=\"F3TmVG_progressBar\"><div class=\"F3TmVG_progressBarFill\" style=\"width:0%\"></div></div><input type=\"range\" class=\"F3TmVG_seek\" min=\"0\" max=\"0\" step=\"5\" disabled=\"\" aria-label=\"Seek: preview of The latest from our biology team\" value=\"0\"></div><div class=\"F3TmVG_timeDisplay\"><span>0:00</span><span>/</span><span>0:00</span></div></div></div><div class=\"fI8q8G_actions\"><a aria-label=\"Listen now: The latest from our biology team\" data-component=\"AnchorButton\" data-variant=\"primary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-primary f9ZZrG_size-small f9ZZrG_icon-format-trailing f9ZZrG_no-hover-expand fI8q8G_button\" href=\"https://www.anthropic.com/podcast/the-latest-from-our-biology-team\">Listen now<span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M11.1465 4.64648C11.3417 4.45127 11.6582 4.45136 11.8535 4.64648L16.8535 9.64649L16.916 9.72267C16.9703 9.80418 17 9.90061 17 10C17 10.1326 16.9473 10.2598 16.8535 10.3535L11.8535 15.3535C11.6583 15.5486 11.3417 15.5487 11.1465 15.3535C10.9513 15.1583 10.9514 14.8418 11.1465 14.6465L15.293 10.5H3.5C3.2239 10.5 3.00006 10.2761 3 10C3 9.72387 3.22386 9.50001 3.5 9.50001H15.293L11.1465 5.35352C10.9514 5.15826 10.9513 4.8417 11.1465 4.64648Z\"></path></svg></span></a><div class=\"tYLZ7W_root\"><a aria-label=\"The latest from our biology team on Spotify\" data-component=\"AnchorButton\" data-variant=\"secondary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-secondary f9ZZrG_size-small f9ZZrG_icon-format-icon-only f9ZZrG_no-hover-expand tYLZ7W_link\" target=\"_blank\" rel=\"noopener\" href=\"https://open.spotify.com/episode/37WkOuXoOFmm8P3scpJx2D\"><span class=\"f9ZZrG_icon\"><svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z\"></path></svg></span></a><a aria-label=\"The latest from our biology team on Apple Podcasts\" data-component=\"AnchorButton\" data-variant=\"secondary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-secondary f9ZZrG_size-small f9ZZrG_icon-format-icon-only f9ZZrG_no-hover-expand tYLZ7W_link\" target=\"_blank\" rel=\"noopener\" href=\"https://podcasts.apple.com/us/podcast/the-latest-from-our-biology-team/id6845693117?i=1000808069398\"><span class=\"f9ZZrG_icon\"><svg viewBox=\"22 10 256 278\" width=\"15\" height=\"15\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M107 258A128 128 0 1 1 193 258L197 236A109 109 0 1 0 103 236ZM100.5 205A84 84 0 1 1 199.5 205Q203 194 199 181A65 65 0 1 0 101 181Q97 194 100.5 205ZM150 100A28 28 0 1 0 150 156A28 28 0 1 0 150 100ZM119 193C119 177 129 169 150 169S181 177 181 193C181 218 178 244 174 265C171 280 163 287.5 150 287.5S129 280 126 265C122 244 119 218 119 193Z\"></path></svg></span></a></div></div></aside></div><h2 class=\"tOQyXa_headline-4--serif PA4F1q_reading-column post-heading\" data-component=\"Headline\" id=\"conjectures-across-the-tree-of-life\">Conjectures across the tree of life</h2><p class=\"PA4F1q_reading-column post-text\">These conjectures concern bacteria, archaea, viruses, fungi, plants, and animals, as well as topics from the chemistry of DNA to the origins of complex cells to human disease. In the catalog, each conjecture is described, alongside the evidence that underlies it and suggestions for further research; the examples below give a sense of their range.</p><p class=\"PA4F1q_reading-column post-text\">Some conjectures suggest that biology’s basic rules are more flexible than we realized. Consider the genetic code. Conventional wisdom is that DNA is written in four letters, which cells read three at a time. Each group of three specifies one of 20 amino acids, the building blocks of proteins, or acts as punctuation, like “start” and “stop.” A few exceptions are known, but <a id=\"base-ui-_R_f57qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/genetic-codes\">Claude may have found more</a>: viruses that use <a id=\"base-ui-_R_f97qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/27\">new DNA letters</a>, bacteria that use <a id=\"base-ui-_R_fd7qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/4\">an unfamiliar amino acid</a>, and <!-- -->codes that are read <a id=\"base-ui-_R_fj7qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/30\">four</a>, <a id=\"base-ui-_R_fn7qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/29\">eight, or even 16 letters at a time</a>, a notable departure from the standard three.</p><p class=\"PA4F1q_reading-column post-text\">Other conjectures concern how cells apply these rules. Many of these involve messenger RNAs, the working instructions for making proteins. These are normally copied from genes, but <a id=\"base-ui-_R_7l9qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/24\">a marine microbe</a> appears to build some of them from hundreds of small, overlapping templates. Our own cells may do something unexpected, too. When a human cell senses a virus, it activates an enzyme that cuts up RNA (both that of the virus and its own). The pieces were thought to be destroyed, but <a id=\"base-ui-_R_7p9qj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/26\">cells appear to splice</a> some of them back together and may use them to make new proteins. Even more speculatively, this could be a way for cells to tell the immune system they’ve been infected, and could also help explain why infections sometimes trigger autoimmune disorders.</p><p class=\"PA4F1q_reading-column post-text\">Still other conjectures may lead to new tools for medicine and science. Following up on one of them, our scientists investigated a new family of RNA-guided enzymes that cut DNA, which we’ve named <a id=\"base-ui-_R_f5bqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/31\">FRIDGE</a>. <a id=\"base-ui-_R_f9bqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/37\">Another conjecture suggests</a> that some bacteria can naturally edit DNA, using an approach that’s similar to base editing, a human-made method now in clinical trials. Another bacterium, found in the mouse gut, <a id=\"base-ui-_R_fdbqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/9\">may rewrite part of a gene</a> using a library of 137 stored templates. The catalog lists about 60 more conjectures like these under “<a id=\"base-ui-_R_fhbqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/gene-editors\">Nature’s gene editors</a>.”</p><p class=\"PA4F1q_reading-column post-text\">And some conjectures may simply show us something new about the living world. For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; <a id=\"base-ui-_R_7ldqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/22\">Claude found</a> an overlooked group of genes—often hundreds or thousands of copies in a single shark species—that might encode a new family of smell receptors. In <a id=\"base-ui-_R_7pdqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/38\">another case</a>, agents noticed that hummingbirds may lack killer T cells, a part of the immune system that destroys infected cells and is thought to be present in all other land vertebrates. Other <a id=\"base-ui-_R_7tdqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/genome-gazing/39\">agents found</a> that some bread molds may pass down the shattered genome of a giant virus, scattered across hundreds of tiny rings of DNA, without the protein shell that normally encloses a virus—a surprise, since hundreds of separate pieces should be easy to lose from one generation to the next.</p><p class=\"PA4F1q_reading-column post-text\">These are just a few of the hundreds of conjectures in <a id=\"base-ui-_R_3tfqj55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/\">the catalog</a>. Some will undoubtedly prove false; others may already be known to scientists. For the rest, we hope that sharing them can give labs new insight into their existing work, as well as promising ideas to pursue.</p><h2 class=\"tOQyXa_headline-4--serif PA4F1q_reading-column post-heading\" data-component=\"Headline\" id=\"working-with-the-scientific-community\">Working with the scientific community</h2><p class=\"PA4F1q_reading-column post-text\">These conjectures build on the work of generations of scientists. As we’ve been developing them, we’ve received feedback on them from biologists outside Anthropic. Below, we share some reactions from external scientists who have read—and in some cases have already begun researching—the conjectures.</p><div class=\"PA4F1q_media-column\" data-type=\"spotlight\" data-size=\"reading\"><blockquote class=\"aYs60W_blockquote aYs60W_reading\"><div class=\"aYs60W_size-reading\"><span class=\"aYs60W_hanging-quote\">“</span>People will look back on this as a moment in time when something important changed. A common point of skepticism about AI is that it can’t generate new ideas. These conjectures challenge that premise; they show that scientists now have a new partner capable of generating ideas worth working on. So many important discoveries trace back to a molecular tool discovered in a genome mining campaign, like this project. New tools from the processes uncovered by these conjectures could have a massive impact.<!-- -->”</div><cite class=\"aYs60W_cite\"><span class=\"aYs60W_citePrimary\">Michael Fischbach</span><span class=\"aYs60W_citeSecondary\">Stanford University</span></cite></blockquote></div></div></div></div></div></section><section class=\"ZSMdoa_root theme-ivory-medium theme-surface\" data-theme=\"ivory\" data-nav-surface=\"ivory-medium\"><div class=\"TxMZxG_content\"><div class=\"TxMZxG_grid\"><div class=\"PA4F1q_body\" data-article-body=\"true\" data-theme=\"ivory\"><div class=\"PA4F1q_media-column\" data-type=\"quoteShowcase\"><div class=\"olUg_a_root\"><div class=\"olUg_a_inner\"><h2 class=\"tOQyXa_headline-5--serif olUg_a_title\" data-component=\"Headline\">Scientific institutions in the early phase of exploring conjectures</h2><section class=\"kN30kq_root\"><div class=\"eAdPIq_row kN30kq_button-tabs\" data-align=\"left\" data-variant=\"secondary\"><div role=\"tablist\" aria-label=\"Quotes\" class=\"YC-PYq_buttonGroup eAdPIq_group\"><button type=\"button\" role=\"tab\" id=\"_R_2ul55fiv9kcnnb_-tab-0\" aria-selected=\"true\" aria-controls=\"_R_2ul55fiv9kcnnb_-panel-0\" tabindex=\"0\" data-component=\"Button\" data-variant=\"secondary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-secondary f9ZZrG_size-small f9ZZrG_no-hover-expand eAdPIq_tab\">Johns Hopkins</button><button type=\"button\" role=\"tab\" id=\"_R_2ul55fiv9kcnnb_-tab-1\" aria-selected=\"false\" aria-controls=\"_R_2ul55fiv9kcnnb_-panel-1\" tabindex=\"-1\" data-component=\"Button\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_no-hover-expand eAdPIq_tab\">IBE</button><button type=\"button\" role=\"tab\" id=\"_R_2ul55fiv9kcnnb_-tab-2\" aria-selected=\"false\" aria-controls=\"_R_2ul55fiv9kcnnb_-panel-2\" tabindex=\"-1\" data-component=\"Button\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_no-hover-expand eAdPIq_tab\">Indiana</button><button type=\"button\" role=\"tab\" id=\"_R_2ul55fiv9kcnnb_-tab-3\" aria-selected=\"false\" aria-controls=\"_R_2ul55fiv9kcnnb_-panel-3\" tabindex=\"-1\" data-component=\"Button\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_no-hover-expand eAdPIq_tab\">Chicago</button></div><div class=\"eAdPIq_measure\" aria-hidden=\"true\"><span class=\"text-caption-1 eAdPIq_measure-tab\">Johns Hopkins</span><span class=\"text-caption-1 eAdPIq_measure-tab\">IBE</span><span class=\"text-caption-1 eAdPIq_measure-tab\">Indiana</span><span class=\"text-caption-1 eAdPIq_measure-tab\">Chicago</span><span class=\"eAdPIq_measure-more\"></span></div></div><div class=\"kN30kq_stage\"><div id=\"_R_2ul55fiv9kcnnb_-panel-0\" role=\"tabpanel\" aria-labelledby=\"_R_2ul55fiv9kcnnb_-tab-0\" class=\"kN30kq_panel\" data-panel=\"true\"><div class=\"olUg_a_entry\" data-has-slides=\"true\"><div class=\"olUg_a_words\"><h3 class=\"olUg_a_heading\"><span class=\"tOQyXa_body-3 tOQyXa_weight--semibold\" data-component=\"Body\">Johns Hopkins University</span></h3><figure class=\"olUg_a_figure\"><div class=\"tOQyXa_body-3--serif\" data-component=\"Body\"><blockquote class=\"olUg_a_quote\"><p class=\"body-2 serif\">These conjectures represent the product of applying a high-level understanding of molecular biology to the vastness of life’s diversity, which we life scientists seldom consider with the same level of depth that we reserve for the ‘classic model organisms,’ like E. coli, yeast, and humans. Not all of these cases surprised me, but some of its observations made me do a double-take and think: huh, that would be really cool if it were true; let’s test it out.</p></blockquote></div><figcaption class=\"olUg_a_author\"><div class=\"tOQyXa_caption-1\" data-component=\"Caption\">Stephen Fried</div><div class=\"tOQyXa_caption-1\" data-component=\"Caption\">Johns Hopkins University</div></figcaption></figure></div><div class=\"olUg_a_list\"><h4 class=\"tOQyXa_caption-1 tOQyXa_weight--semibold olUg_a_label\" data-component=\"Caption\">Conjectures</h4><ul class=\"olUg_a_picks\"><li><button type=\"button\" class=\"olUg_a_pick\" aria-current=\"true\" aria-controls=\"_R_1mul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT</span></button></li><li><button type=\"button\" class=\"olUg_a_pick\" aria-controls=\"_R_1mul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Copepod proteins with mirrored cysteine spacing may fold into exceptionally long β-hairpins held by disulfide ladders</span></button></li><li><button type=\"button\" class=\"olUg_a_pick\" aria-controls=\"_R_1mul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Membrane proteins from bacteria lacking the signal recognition particle may still need it when heterologously expressed</span></button></li></ul></div><div role=\"group\" id=\"_R_1mul55fiv9kcnnb_\" aria-label=\"Conjectures\" class=\"SjWC7W_root olUg_a_slides\"><div class=\"SjWC7W_head\"><div class=\"SjWC7W_stack\"><h4 class=\"SjWC7W_title\" data-active=\"true\"><span class=\"tOQyXa_body-4 tOQyXa_weight--semibold\" data-component=\"Body\">Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT</span></h4><h4 class=\"SjWC7W_title\" data-active=\"false\"><span class=\"tOQyXa_body-4 tOQyXa_weight--semibold\" data-component=\"Body\">Copepod proteins with mirrored cysteine spacing may fold into exceptionally long β-hairpins held by disulfide ladders</span></h4><h4 class=\"SjWC7W_title\" data-active=\"false\"><span class=\"tOQyXa_body-4 tOQyXa_weight--semibold\" data-component=\"Body\">Membrane proteins from bacteria lacking the signal recognition particle may still need it when heterologously expressed</span></h4></div><div role=\"group\" class=\"n4MhcW_carousel-controls SjWC7W_controls\" aria-label=\"Carousel controls\"><button disabled=\"\" aria-label=\"Previous conjecture\" data-component=\"Button\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-icon-only\"><span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M8.14648 4.64648C8.34176 4.45136 8.6583 4.45127 8.85352 4.64648C9.04868 4.8417 9.04862 5.15826 8.85352 5.35352L4.70703 9.50001H16.5C16.7761 9.50001 17 9.72387 17 10C16.9999 10.2761 16.7761 10.5 16.5 10.5H4.70703L8.85352 14.6465C9.04863 14.8418 9.04873 15.1583 8.85352 15.3535C8.6583 15.5487 8.34174 15.5486 8.14648 15.3535L3.14648 10.3535C3.05274 10.2598 3.00003 10.1326 3 10C3 9.90061 3.02967 9.80418 3.08398 9.72267L3.14648 9.64649L8.14648 4.64648Z\"></path></svg></span></button><div class=\"n4MhcW_carousel-controls-pagination\" aria-live=\"polite\"><div class=\"n4MhcW_carousel-count\">01</div><div>/</div><div class=\"n4MhcW_carousel-count\">03</div></div><button aria-label=\"Next conjecture\" data-component=\"Button\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-icon-only\"><span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M11.1465 4.64648C11.3417 4.45127 11.6582 4.45136 11.8535 4.64648L16.8535 9.64649L16.916 9.72267C16.9703 9.80418 17 9.90061 17 10C17 10.1326 16.9473 10.2598 16.8535 10.3535L11.8535 15.3535C11.6583 15.5486 11.3417 15.5487 11.1465 15.3535C10.9513 15.1583 10.9514 14.8418 11.1465 14.6465L15.293 10.5H3.5C3.2239 10.5 3.00006 10.2761 3 10C3 9.72387 3.22386 9.50001 3.5 9.50001H15.293L11.1465 5.35352C10.9514 5.15826 10.9513 4.8417 11.1465 4.64648Z\"></path></svg></span></button></div></div><div class=\"SjWC7W_frame\"><div class=\"SjWC7W_links\"><a aria-label=\"Learn more: Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT (opens in a new tab)\" data-component=\"AnchorButton\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-icon-only\" target=\"_blank\" rel=\"noopener\" href=\"https://conjectures.claude.com/genome-gazing/293\"><span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M9.5 3C9.77614 3 10 3.22386 10 3.5C10 3.77614 9.77614 4 9.5 4H4.5C4.22386 4 4 4.22386 4 4.5V15.5C4 15.7761 4.22386 16 4.5 16H15.5C15.7761 16 16 15.7761 16 15.5V10.5C16 10.2239 16.2239 10 16.5 10C16.7761 10 17 10.2239 17 10.5V15.5C17 16.3284 16.3284 17 15.5 17H4.5C3.67157 17 3 16.3284 3 15.5V4.5C3 3.67157 3.67157 3 4.5 3H9.5ZM16.5 3C16.5374 3 16.5747 3.00436 16.6113 3.0127C16.6347 3.01803 16.6574 3.02559 16.6797 3.03418C16.687 3.03701 16.6939 3.04076 16.7012 3.04395C16.7213 3.05283 16.7409 3.06272 16.7598 3.07422C16.7675 3.07892 16.7757 3.08274 16.7832 3.08789C16.8082 3.10508 16.8317 3.12471 16.8535 3.14648L16.918 3.22461C16.9289 3.24116 16.9356 3.25988 16.9443 3.27734C16.95 3.28857 16.9572 3.29894 16.9619 3.31055C16.9789 3.35212 16.9888 3.39547 16.9941 3.43945C16.9966 3.45953 17 3.47957 17 3.5V7.5C17 7.77614 16.7761 8 16.5 8C16.2239 8 16 7.77614 16 7.5V4.70703L11.8535 8.85352C11.6583 9.04878 11.3417 9.04878 11.1465 8.85352C10.9512 8.65825 10.9512 8.34175 11.1465 8.14648L15.293 4H12.5C12.2239 4 12 3.77614 12 3.5C12 3.22386 12.2239 3 12.5 3H16.5Z\"></path></svg></span></a></div><div class=\"SjWC7W_stack\"><div class=\"SjWC7W_media\" data-active=\"true\" role=\"figure\" aria-labelledby=\"_R_59mul55fiv9kcnnb_-0\"><img alt=\"Diagram titled “A bacterium’s eukaryote-like tubulins may fold without CCT”. In a eukaryote, α- and β-tubulin pass through the chaperonin CCT and five cofactors to form a folded dimer. In the Opitutales bacterium, both tubulin genes are transcribed but genes for CCT and the cofactors were not found, so its tubulins, 91% identical, are proposed to fold into a dimer without them.\" loading=\"lazy\" width=\"1600\" height=\"772\" decoding=\"async\" data-nimg=\"1\" sizes=\"(min-width: 1280px) 720px, (min-width: 1080px) 56vw, 100vw\" src=\"https://assets.claude.com/1e970e9b11b61773ce2b1f6fadcffebda63dfd14.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max\" referrerpolicy=\"no-referrer\"></div><div class=\"SjWC7W_media\" data-active=\"false\" role=\"figure\" aria-labelledby=\"_R_59mul55fiv9kcnnb_-1\"><img alt=\"Diagram titled “Mirrored cysteines may pair to hold one long β-hairpin”. A copepod protein has 18 cysteines whose spacing along one arm mirrors the other, around a 25-residue bend. Folded at the bend, the arms are proposed to pair through nine disulfides. A predicted AlphaFold structure shows the same long hairpin, with disulfides in yellow. For comparison, most proteins fold around a hydrophobic core, and antimicrobial β-hairpins have one to four disulfides.\" loading=\"lazy\" width=\"1600\" height=\"1086\" decoding=\"async\" data-nimg=\"1\" sizes=\"(min-width: 1280px) 720px, (min-width: 1080px) 56vw, 100vw\" src=\"https://assets.claude.com/9db80c5bcc65e035e82262c896457b0758062101.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max\" referrerpolicy=\"no-referrer\"></div><div class=\"SjWC7W_media\" data-active=\"false\" role=\"figure\" aria-labelledby=\"_R_59mul55fiv9kcnnb_-2\"><img alt=\"Diagram titled “Proteins from SRP-lacking bacteria may need SRP in other cells”. In typical bacteria, SRP docks on the ribosome and binds a membrane protein’s hydrophobic first helix for insertion. In SRP-lacking bacteria, the protein appears to insert without SRP. In a heterologous host, the same protein is proposed to insert with SRP, and poorly when SRP is removed.\" loading=\"lazy\" width=\"1600\" height=\"862\" decoding=\"async\" data-nimg=\"1\" sizes=\"(min-width: 1280px) 720px, (min-width: 1080px) 56vw, 100vw\" src=\"https://assets.claude.com/b41bedfef83067cb94afe5f461edce0d1e234c8a.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max\" referrerpolicy=\"no-referrer\"></div></div></div><div class=\"SjWC7W_stack\"><div id=\"_R_59mul55fiv9kcnnb_-0\" data-active=\"true\"><figcaption class=\"RMuY0W_root -LJkNq_container -LJkNq_container--default\" data-component=\"RichTextWrapper\"><div class=\"tOQyXa_caption-1 -LJkNq_text\" data-component=\"Caption\">In eukaryotes, CCT folds α- and β-tubulin, and five cofactors assemble them into dimers. The bacterium transcribes both tubulin genes. Solid lines mark observed components and steps, and dashed lines mark those proposed or not found.</div></figcaption></div><div id=\"_R_59mul55fiv9kcnnb_-1\" data-active=\"false\"><figcaption class=\"RMuY0W_root -LJkNq_container -LJkNq_container--default\" data-component=\"RichTextWrapper\"><div class=\"tOQyXa_caption-1 -LJkNq_text\" data-component=\"Caption\">In this 250-residue <em>Tigriopus californicus</em> protein, the intervals (in residues) between cysteines (C) along one half, or arm, recur in reverse along the other. Arcs join equal intervals, and chain ends are shortened. Folding the observed sequence (solid) in half into the proposed hairpin (dashed) would pair all 18 cysteines, as in its AlphaFold model (bottom, residues 40–250). Known folds appear at left.</div></figcaption></div><div id=\"_R_59mul55fiv9kcnnb_-2\" data-active=\"false\"><figcaption class=\"RMuY0W_root -LJkNq_container -LJkNq_container--default\" data-component=\"RichTextWrapper\"><div class=\"tOQyXa_caption-1 -LJkNq_text\" data-component=\"Caption\">SRP typically docks on ribosomal protein uL29 and recognizes a nascent protein’s hydrophobic first transmembrane helix for membrane insertion. In SRP-lacking bacteria, this helix is still hydrophobic, but slow translation or membrane-bound mRNA could make SRP dispensable, whereas in a heterologous host the same protein may insert poorly without SRP. Solid lines mark observations, and dashed lines mark proposals.</div></figcaption></div></div></div><div class=\"olUg_a_people\"><h4 class=\"olUg_a_people-heading\"><button type=\"button\" class=\"olUg_a_toggle\" aria-expanded=\"false\" aria-controls=\"_R_1pmul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1 tOQyXa_weight--semibold\" data-component=\"Caption\">Researchers</span><svg class=\"olUg_a_sign\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 2.625V13.375\"></path><path d=\"M2.625 8H13.375\"></path></svg></button></h4><ul id=\"_R_1pmul55fiv9kcnnb_\" class=\"olUg_a_names\" hidden=\"\"><li><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Stephen Fried, Associate Professor of chemistry and biophysics</span></li><li><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Jonathan Ouyang, JHU undergraduate majoring in biophysics</span></li></ul></div></div></div><div id=\"_R_2ul55fiv9kcnnb_-panel-1\" role=\"tabpanel\" aria-labelledby=\"_R_2ul55fiv9kcnnb_-tab-1\" hidden=\"\" class=\"kN30kq_panel\" data-panel=\"true\"><div class=\"olUg_a_entry\" data-has-slides=\"true\"><div class=\"olUg_a_words\"><h3 class=\"olUg_a_heading\"><span class=\"tOQyXa_body-3 tOQyXa_weight--semibold\" data-component=\"Body\">Institute of Evolutionary Biology (IBE) at CSIC-UPF, Spain</span></h3><figure class=\"olUg_a_figure\"><div class=\"tOQyXa_body-3--serif\" data-component=\"Body\"><blockquote class=\"olUg_a_quote\"><p class=\"body-2 serif\">Science is often driven by serendipity: noticing an unusual pattern, making an unexpected connection, or following a lead that takes our research in an entirely new direction. As scientists, we often experience these moments through conversations with colleagues, looking at the same data from different perspectives. I find it particularly exciting that Claude has the potential to become a powerful new contributor to this creative aspect of scientific discovery, encouraging us to explore questions that we might not have considered otherwise.</p></blockquote></div><figcaption class=\"olUg_a_author\"><div class=\"tOQyXa_caption-1\" data-component=\"Caption\">Rosa Fernández</div><div class=\"tOQyXa_caption-1\" data-component=\"Caption\">Institute of Evolutionary Biology (IBE) at CSIC-UPF, Spain</div></figcaption></figure></div><div class=\"olUg_a_list\"><h4 class=\"tOQyXa_caption-1 tOQyXa_weight--semibold olUg_a_label\" data-component=\"Caption\">Conjectures</h4><ul class=\"olUg_a_picks\"><li><button type=\"button\" class=\"olUg_a_pick\" aria-current=\"true\" aria-controls=\"_R_2mul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Widespread retrotransposition may have scattered conserved genes from ancestral linkage groups in several invertebrate lineages</span></button></li><li><button type=\"button\" class=\"olUg_a_pick\" aria-controls=\"_R_2mul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Spiders and horseshoe crabs may assemble BTB–zinc-finger mRNAs by trans-splicing exons from different chromosomes</span></button></li></ul></div><div role=\"group\" id=\"_R_2mul55fiv9kcnnb_\" aria-label=\"Conjectures\" class=\"SjWC7W_root olUg_a_slides\"><div class=\"SjWC7W_head\"><div class=\"SjWC7W_stack\"><h4 class=\"SjWC7W_title\" data-active=\"true\"><span class=\"tOQyXa_body-4 tOQyXa_weight--semibold\" data-component=\"Body\">Widespread retrotransposition may have scattered conserved genes from ancestral linkage groups in several invertebrate lineages</span></h4><h4 class=\"SjWC7W_title\" data-active=\"false\"><span class=\"tOQyXa_body-4 tOQyXa_weight--semibold\" data-component=\"Body\">Spiders and horseshoe crabs may assemble BTB–zinc-finger mRNAs by trans-splicing exons from different chromosomes</span></h4></div><div role=\"group\" class=\"n4MhcW_carousel-controls SjWC7W_controls\" aria-label=\"Carousel controls\"><button disabled=\"\" aria-label=\"Previous conjecture\" data-component=\"Button\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-icon-only\"><span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M8.14648 4.64648C8.34176 4.45136 8.6583 4.45127 8.85352 4.64648C9.04868 4.8417 9.04862 5.15826 8.85352 5.35352L4.70703 9.50001H16.5C16.7761 9.50001 17 9.72387 17 10C16.9999 10.2761 16.7761 10.5 16.5 10.5H4.70703L8.85352 14.6465C9.04863 14.8418 9.04873 15.1583 8.85352 15.3535C8.6583 15.5487 8.34174 15.5486 8.14648 15.3535L3.14648 10.3535C3.05274 10.2598 3.00003 10.1326 3 10C3 9.90061 3.02967 9.80418 3.08398 9.72267L3.14648 9.64649L8.14648 4.64648Z\"></path></svg></span></button><div class=\"n4MhcW_carousel-controls-pagination\" aria-live=\"polite\"><div class=\"n4MhcW_carousel-count\">01</div><div>/</div><div class=\"n4MhcW_carousel-count\">02</div></div><button aria-label=\"Next conjecture\" data-component=\"Button\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-icon-only\"><span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M11.1465 4.64648C11.3417 4.45127 11.6582 4.45136 11.8535 4.64648L16.8535 9.64649L16.916 9.72267C16.9703 9.80418 17 9.90061 17 10C17 10.1326 16.9473 10.2598 16.8535 10.3535L11.8535 15.3535C11.6583 15.5486 11.3417 15.5487 11.1465 15.3535C10.9513 15.1583 10.9514 14.8418 11.1465 14.6465L15.293 10.5H3.5C3.2239 10.5 3.00006 10.2761 3 10C3 9.72387 3.22386 9.50001 3.5 9.50001H15.293L11.1465 5.35352C10.9514 5.15826 10.9513 4.8417 11.1465 4.64648Z\"></path></svg></span></button></div></div><div class=\"SjWC7W_frame\"><div class=\"SjWC7W_links\"><a aria-label=\"Learn more: Widespread retrotransposition may have scattered conserved genes from ancestral linkage groups in several invertebrate lineages (opens in a new tab)\" data-component=\"AnchorButton\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-icon-only\" target=\"_blank\" rel=\"noopener\" href=\"https://conjectures.claude.com/genome-gazing/296\"><span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M9.5 3C9.77614 3 10 3.22386 10 3.5C10 3.77614 9.77614 4 9.5 4H4.5C4.22386 4 4 4.22386 4 4.5V15.5C4 15.7761 4.22386 16 4.5 16H15.5C15.7761 16 16 15.7761 16 15.5V10.5C16 10.2239 16.2239 10 16.5 10C16.7761 10 17 10.2239 17 10.5V15.5C17 16.3284 16.3284 17 15.5 17H4.5C3.67157 17 3 16.3284 3 15.5V4.5C3 3.67157 3.67157 3 4.5 3H9.5ZM16.5 3C16.5374 3 16.5747 3.00436 16.6113 3.0127C16.6347 3.01803 16.6574 3.02559 16.6797 3.03418C16.687 3.03701 16.6939 3.04076 16.7012 3.04395C16.7213 3.05283 16.7409 3.06272 16.7598 3.07422C16.7675 3.07892 16.7757 3.08274 16.7832 3.08789C16.8082 3.10508 16.8317 3.12471 16.8535 3.14648L16.918 3.22461C16.9289 3.24116 16.9356 3.25988 16.9443 3.27734C16.95 3.28857 16.9572 3.29894 16.9619 3.31055C16.9789 3.35212 16.9888 3.39547 16.9941 3.43945C16.9966 3.45953 17 3.47957 17 3.5V7.5C17 7.77614 16.7761 8 16.5 8C16.2239 8 16 7.77614 16 7.5V4.70703L11.8535 8.85352C11.6583 9.04878 11.3417 9.04878 11.1465 8.85352C10.9512 8.65825 10.9512 8.34175 11.1465 8.14648L15.293 4H12.5C12.2239 4 12 3.77614 12 3.5C12 3.22386 12.2239 3 12.5 3H16.5Z\"></path></svg></span></a></div><div class=\"SjWC7W_stack\"><div class=\"SjWC7W_media\" data-active=\"true\" role=\"figure\" aria-labelledby=\"_R_5amul55fiv9kcnnb_-0\"><img alt=\"Diagram titled “Retrotransposition may have helped scatter linked genes”. In starfish, three linked genes with ancient introns sit on one ancestral chromosome. In a glass sponge, gene 1 keeps its place and introns, while genes 2 and 3 are proposed to have been copied through spliced mRNA onto other chromosomes, without introns.\" loading=\"lazy\" width=\"1600\" height=\"694\" decoding=\"async\" data-nimg=\"1\" sizes=\"(min-width: 1280px) 720px, (min-width: 1080px) 56vw, 100vw\" src=\"https://assets.claude.com/9db24a76debfdc4996d431ebb8b4b907ded48ab1.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max\" referrerpolicy=\"no-referrer\"></div><div class=\"SjWC7W_media\" data-active=\"false\" role=\"figure\" aria-labelledby=\"_R_5amul55fiv9kcnnb_-1\"><img alt=\"Diagram titled “Exons from different chromosomes may be trans-spliced”. In the fly lola gene, first and last exons on the same chromosome are transcribed separately and joined by trans-splicing. In spiders and horseshoe crabs, BTB and zinc-finger exons, often on different chromosomes, are proposed to be joined the same way into a BTB–zinc-finger protein.\" loading=\"lazy\" width=\"1600\" height=\"748\" decoding=\"async\" data-nimg=\"1\" sizes=\"(min-width: 1280px) 720px, (min-width: 1080px) 56vw, 100vw\" src=\"https://assets.claude.com/55c104d59e5abd06d736ac08a00888a9f3ea94bb.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max\" referrerpolicy=\"no-referrer\"></div></div></div><div class=\"SjWC7W_stack\"><div id=\"_R_5amul55fiv9kcnnb_-0\" data-active=\"true\"><figcaption class=\"RMuY0W_root -LJkNq_container -LJkNq_container--default\" data-component=\"RichTextWrapper\"><div class=\"tOQyXa_caption-1 -LJkNq_text\" data-component=\"Caption\">Three example genes remain linked in starfish and many other animals and retain ancient introns, whose positions are shared among distantly related animals. In glass sponges, intronless copies on other chromosomes would have replaced many originals. Dashes mark proposed steps and lost originals.</div></figcaption></div><div id=\"_R_5amul55fiv9kcnnb_-1\" data-active=\"false\"><figcaption class=\"RMuY0W_root -LJkNq_container -LJkNq_container--default\" data-component=\"RichTextWrapper\"><div class=\"tOQyXa_caption-1 -LJkNq_text\" data-component=\"Caption\">Trans-splicing joins first exons (gold) to a nearby last exon (blue) in fly <em>lola</em>, whereas it would often join BTB (gold) and zinc-finger (orange) exons from different chromosomes in spiders and horseshoe crabs. Solid lines mark observations, and dashed lines mark proposals.</div></figcaption></div></div></div><div class=\"olUg_a_people\"><h4 class=\"olUg_a_people-heading\"><button type=\"button\" class=\"olUg_a_toggle\" aria-expanded=\"false\" aria-controls=\"_R_1qmul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1 tOQyXa_weight--semibold\" data-component=\"Caption\">Researchers</span><svg class=\"olUg_a_sign\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 2.625V13.375\"></path><path d=\"M2.625 8H13.375\"></path></svg></button></h4><ul id=\"_R_1qmul55fiv9kcnnb_\" class=\"olUg_a_names\" hidden=\"\"><li><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Members of the Metazoa Phylogenomics and Genome Evolution Lab, led by Rosa Fernández, CSIC Tenured Scientist</span></li></ul></div></div></div><div id=\"_R_2ul55fiv9kcnnb_-panel-2\" role=\"tabpanel\" aria-labelledby=\"_R_2ul55fiv9kcnnb_-tab-2\" hidden=\"\" class=\"kN30kq_panel\" data-panel=\"true\"><div class=\"olUg_a_entry\" data-has-slides=\"true\"><div class=\"olUg_a_words\"><h3 class=\"olUg_a_heading\"><span class=\"tOQyXa_body-3 tOQyXa_weight--semibold\" data-component=\"Body\">Indiana University Bloomington</span></h3><figure class=\"olUg_a_figure\"><div class=\"tOQyXa_body-3--serif\" data-component=\"Body\"><blockquote class=\"olUg_a_quote\"><p class=\"body-2 serif\">Although the mechanism remains to be established experimentally, this provides a strong starting point for investigating fundamental questions about how these novel RNA elements replicate and are maintained. We see this project as an excellent opportunity to evaluate and inform AI-generated hypotheses with biochemical and structural experiments.</p></blockquote></div><figcaption class=\"olUg_a_author\"><div class=\"tOQyXa_caption-1\" data-component=\"Caption\">Keerthi Gottipati</div><div class=\"tOQyXa_caption-1\" data-component=\"Caption\">Indiana University Bloomington</div></figcaption></figure></div><div class=\"olUg_a_list\"><h4 class=\"tOQyXa_caption-1 tOQyXa_weight--semibold olUg_a_label\" data-component=\"Caption\">Conjecture</h4><ul class=\"olUg_a_picks\"><li><button type=\"button\" class=\"olUg_a_pick\" aria-current=\"true\" aria-controls=\"_R_3mul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Many obelisks, viroid-like RNAs of bacteria, may have a stem-loop promoter within their Oblin-1 gene</span></button></li></ul></div><div role=\"group\" id=\"_R_3mul55fiv9kcnnb_\" aria-label=\"Conjectures\" class=\"SjWC7W_root olUg_a_slides\"><div class=\"SjWC7W_head\"><div class=\"SjWC7W_stack\"><h4 class=\"SjWC7W_title\" data-active=\"true\"><span class=\"tOQyXa_body-4 tOQyXa_weight--semibold\" data-component=\"Body\">Many obelisks, viroid-like RNAs of bacteria, may have a stem-loop promoter within their Oblin-1 gene</span></h4></div></div><div class=\"SjWC7W_frame\"><div class=\"SjWC7W_links\"><a aria-label=\"Learn more: Many obelisks, viroid-like RNAs of bacteria, may have a stem-loop promoter within their Oblin-1 gene (opens in a new tab)\" data-component=\"AnchorButton\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-icon-only\" target=\"_blank\" rel=\"noopener\" href=\"https://conjectures.claude.com/genome-gazing/298\"><span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M9.5 3C9.77614 3 10 3.22386 10 3.5C10 3.77614 9.77614 4 9.5 4H4.5C4.22386 4 4 4.22386 4 4.5V15.5C4 15.7761 4.22386 16 4.5 16H15.5C15.7761 16 16 15.7761 16 15.5V10.5C16 10.2239 16.2239 10 16.5 10C16.7761 10 17 10.2239 17 10.5V15.5C17 16.3284 16.3284 17 15.5 17H4.5C3.67157 17 3 16.3284 3 15.5V4.5C3 3.67157 3.67157 3 4.5 3H9.5ZM16.5 3C16.5374 3 16.5747 3.00436 16.6113 3.0127C16.6347 3.01803 16.6574 3.02559 16.6797 3.03418C16.687 3.03701 16.6939 3.04076 16.7012 3.04395C16.7213 3.05283 16.7409 3.06272 16.7598 3.07422C16.7675 3.07892 16.7757 3.08274 16.7832 3.08789C16.8082 3.10508 16.8317 3.12471 16.8535 3.14648L16.918 3.22461C16.9289 3.24116 16.9356 3.25988 16.9443 3.27734C16.95 3.28857 16.9572 3.29894 16.9619 3.31055C16.9789 3.35212 16.9888 3.39547 16.9941 3.43945C16.9966 3.45953 17 3.47957 17 3.5V7.5C17 7.77614 16.7761 8 16.5 8C16.2239 8 16 7.77614 16 7.5V4.70703L11.8535 8.85352C11.6583 9.04878 11.3417 9.04878 11.1465 8.85352C10.9512 8.65825 10.9512 8.34175 11.1465 8.14648L15.293 4H12.5C12.2239 4 12 3.77614 12 3.5C12 3.22386 12.2239 3 12.5 3H16.5Z\"></path></svg></span></a></div><div class=\"SjWC7W_stack\"><div class=\"SjWC7W_media\" data-active=\"true\" role=\"figure\" aria-labelledby=\"_R_5bmul55fiv9kcnnb_-0\"><img alt=\"Diagram titled “Obelisks may use a stem-loop as an RNA promoter”. In bacterial DNA, RNA polymerase binds a DNA promoter and transcribes a gene into mRNA. In an obelisk in Streptococcus, the host polymerase is proposed to bind a stem-loop in the Oblin-1 gene of the circular RNA genome; the minus strand begins and ends at one site beside it.\" loading=\"lazy\" width=\"1600\" height=\"840\" decoding=\"async\" data-nimg=\"1\" sizes=\"(min-width: 1280px) 720px, (min-width: 1080px) 56vw, 100vw\" src=\"https://assets.claude.com/8c4905d7e0993abceecd915be4049fa0d67a5293.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max\" referrerpolicy=\"no-referrer\"></div></div></div><div class=\"SjWC7W_stack\"><div id=\"_R_5bmul55fiv9kcnnb_-0\" data-active=\"true\"><figcaption class=\"RMuY0W_root -LJkNq_container -LJkNq_container--default\" data-component=\"RichTextWrapper\"><div class=\"tOQyXa_caption-1 -LJkNq_text\" data-component=\"Caption\">Bacterial RNA polymerase normally initiates transcription at DNA promoters (top). In <em>Streptococcus sanguinis</em> (bottom), most long, linear minus (noncoding) strands begin and end beside a predicted stem-loop in the obelisk’s Oblin-1 gene. The rod-shaped circular genome (plus strand) is shown open, and dashes mark proposed features, including copying by host RNA polymerase.</div></figcaption></div></div></div><div class=\"olUg_a_people\"><h4 class=\"olUg_a_people-heading\"><button type=\"button\" class=\"olUg_a_toggle\" aria-expanded=\"false\" aria-controls=\"_R_1rmul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1 tOQyXa_weight--semibold\" data-component=\"Caption\">Researchers</span><svg class=\"olUg_a_sign\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 2.625V13.375\"></path><path d=\"M2.625 8H13.375\"></path></svg></button></h4><ul id=\"_R_1rmul55fiv9kcnnb_\" class=\"olUg_a_names\" hidden=\"\"><li><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Kay Choi, PhD, Principal Investigator of the Choi Lab, focused on structure and function of viral RNA</span></li><li><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Keerthi Gottipati, PhD, Co-investigator of the Choi Lab</span></li></ul></div></div></div><div id=\"_R_2ul55fiv9kcnnb_-panel-3\" role=\"tabpanel\" aria-labelledby=\"_R_2ul55fiv9kcnnb_-tab-3\" hidden=\"\" class=\"kN30kq_panel\" data-panel=\"true\"><div class=\"olUg_a_entry\" data-has-slides=\"true\"><div class=\"olUg_a_words\"><h3 class=\"olUg_a_heading\"><span class=\"tOQyXa_body-3 tOQyXa_weight--semibold\" data-component=\"Body\">University of Chicago</span></h3><figure class=\"olUg_a_figure\"><div class=\"tOQyXa_body-3--serif\" data-component=\"Body\"><blockquote class=\"olUg_a_quote\"><p class=\"body-2 serif\">One of the powers of Claude and AI in general is that it’s possible to go through mountains of papers and datasets and rapidly identify patterns that may have otherwise been overlooked. We have been working with Anthropic researcher Chew Chai, an excellent scientist we have collaborated with previously, and this contributed to our enthusiasm for the project. It’s encouraging that Anthropic is interested in working with researchers and we are hopeful that a strong collaboration could lead to exciting scientific discoveries.</p></blockquote></div><figcaption class=\"olUg_a_author\"><div class=\"tOQyXa_caption-1\" data-component=\"Caption\">Amy Herbert</div><div class=\"tOQyXa_caption-1\" data-component=\"Caption\">University of Chicago</div></figcaption></figure></div><div class=\"olUg_a_list\"><h4 class=\"tOQyXa_caption-1 tOQyXa_weight--semibold olUg_a_label\" data-component=\"Caption\">Conjecture</h4><ul class=\"olUg_a_picks\"><li><button type=\"button\" class=\"olUg_a_pick\" aria-current=\"true\" aria-controls=\"_R_4mul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family</span></button></li></ul></div><div role=\"group\" id=\"_R_4mul55fiv9kcnnb_\" aria-label=\"Conjectures\" class=\"SjWC7W_root olUg_a_slides\"><div class=\"SjWC7W_head\"><div class=\"SjWC7W_stack\"><h4 class=\"SjWC7W_title\" data-active=\"true\"><span class=\"tOQyXa_body-4 tOQyXa_weight--semibold\" data-component=\"Body\">Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family</span></h4></div></div><div class=\"SjWC7W_frame\"><div class=\"SjWC7W_links\"><a aria-label=\"Learn more: Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family (opens in a new tab)\" data-component=\"AnchorButton\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-icon-only\" target=\"_blank\" rel=\"noopener\" href=\"https://conjectures.claude.com/genome-gazing/22\"><span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M9.5 3C9.77614 3 10 3.22386 10 3.5C10 3.77614 9.77614 4 9.5 4H4.5C4.22386 4 4 4.22386 4 4.5V15.5C4 15.7761 4.22386 16 4.5 16H15.5C15.7761 16 16 15.7761 16 15.5V10.5C16 10.2239 16.2239 10 16.5 10C16.7761 10 17 10.2239 17 10.5V15.5C17 16.3284 16.3284 17 15.5 17H4.5C3.67157 17 3 16.3284 3 15.5V4.5C3 3.67157 3.67157 3 4.5 3H9.5ZM16.5 3C16.5374 3 16.5747 3.00436 16.6113 3.0127C16.6347 3.01803 16.6574 3.02559 16.6797 3.03418C16.687 3.03701 16.6939 3.04076 16.7012 3.04395C16.7213 3.05283 16.7409 3.06272 16.7598 3.07422C16.7675 3.07892 16.7757 3.08274 16.7832 3.08789C16.8082 3.10508 16.8317 3.12471 16.8535 3.14648L16.918 3.22461C16.9289 3.24116 16.9356 3.25988 16.9443 3.27734C16.95 3.28857 16.9572 3.29894 16.9619 3.31055C16.9789 3.35212 16.9888 3.39547 16.9941 3.43945C16.9966 3.45953 17 3.47957 17 3.5V7.5C17 7.77614 16.7761 8 16.5 8C16.2239 8 16 7.77614 16 7.5V4.70703L11.8535 8.85352C11.6583 9.04878 11.3417 9.04878 11.1465 8.85352C10.9512 8.65825 10.9512 8.34175 11.1465 8.14648L15.293 4H12.5C12.2239 4 12 3.77614 12 3.5C12 3.22386 12.2239 3 12.5 3H16.5Z\"></path></svg></span></a></div><div class=\"SjWC7W_stack\"><div class=\"SjWC7W_media\" data-active=\"true\" role=\"figure\" aria-labelledby=\"_R_5cmul55fiv9kcnnb_-0\"><img alt=\"Diagram titled “Most shark olfactory receptors may be GPR139-like”. Classical receptors: at most about 138 genes and scarce RNA in the shark’s nose. The GPR139-like family: usually hundreds to thousands of genes and abundant nose RNA, proposed to make odor receptors.\" loading=\"lazy\" width=\"1600\" height=\"824\" decoding=\"async\" data-nimg=\"1\" sizes=\"(min-width: 1280px) 720px, (min-width: 1080px) 56vw, 100vw\" src=\"https://assets.claude.com/4af54503b5b3ab3a3c7e98aadebae430abc4804d.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max\" referrerpolicy=\"no-referrer\"></div></div></div><div class=\"SjWC7W_stack\"><div id=\"_R_5cmul55fiv9kcnnb_-0\" data-active=\"true\"><figcaption class=\"RMuY0W_root -LJkNq_container -LJkNq_container--default\" data-component=\"RichTextWrapper\"><div class=\"tOQyXa_caption-1 -LJkNq_text\" data-component=\"Caption\">This family may encode odor receptors, and it exceeds the classical odor-detecting receptors on olfactory neurons in gene number per genome (usually, across sharks, rays, and chimaeras) and in shark nose expression. The classical receptors comprise vomeronasal type 2 receptors (V2Rs) and three other families. Solid lines mark observations, dashed lines mark proposals, and symbols do not represent counts.</div></figcaption></div></div></div><div class=\"olUg_a_people\"><h4 class=\"olUg_a_people-heading\"><button type=\"button\" class=\"olUg_a_toggle\" aria-expanded=\"false\" aria-controls=\"_R_1smul55fiv9kcnnb_\"><span class=\"tOQyXa_caption-1 tOQyXa_weight--semibold\" data-component=\"Caption\">Researchers</span><svg class=\"olUg_a_sign\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 2.625V13.375\"></path><path d=\"M2.625 8H13.375\"></path></svg></button></h4><ul id=\"_R_1smul55fiv9kcnnb_\" class=\"olUg_a_names\" hidden=\"\"><li><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Amy Herbert, PhD, Assistant Professor in the Department of Organismal Biology and Anatomy</span></li><li><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Matthew McCoy, PhD, Director of Computational Biology at Phinomics Inc. and Pathways to Independence Instructor in the Department of Organismal Biology and Anatomy</span></li><li><span class=\"tOQyXa_caption-1\" data-component=\"Caption\">Sophia Kelly, PhD candidate in the Integrative Biology Program</span></li></ul></div></div></div></div></section></div></div></div></div></div></div></section><section class=\"ZSMdoa_root\" data-theme=\"ivory\"><div class=\"HESnMa_content\"><div class=\"d6CHUa_rail HESnMa_rail\"><div class=\"f4L05W_List d6CHUa_railColumn\" data-pinned=\"true\"><nav aria-label=\"Table of contents, section 2\" class=\"F4VsqW_TableOfContentsDesktop F4VsqW_MarksReading\"><ul class=\"F4VsqW_List\"><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#introduction\" class=\"F4VsqW_Active\" aria-current=\"location\"><span class=\"F4VsqW_Number\">01</span><span class=\"F4VsqW_Text\">Introduction</span></a></li><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#making-conjectures-with-claude\" class=\"\"><span class=\"F4VsqW_Number\">02</span><span class=\"F4VsqW_Text\">Making conjectures with Claude</span></a></li><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#conjectures-across-the-tree-of-life\" class=\"\"><span class=\"F4VsqW_Number\">03</span><span class=\"F4VsqW_Text\">Conjectures across the tree of life</span></a></li><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#working-with-the-scientific-community\" class=\"\"><span class=\"F4VsqW_Number\">04</span><span class=\"F4VsqW_Text\">Working with the scientific community</span></a></li><li class=\"F4VsqW_Item\"><a href=\"https://www.anthropic.com/conjectures#how-to-apply\" class=\"\"><span class=\"F4VsqW_Number\">05</span><span class=\"F4VsqW_Text\">How to apply</span></a></li></ul></nav></div></div><div class=\"TxMZxG_content HESnMa_body\"><div class=\"TxMZxG_grid\"><div class=\"PA4F1q_body\" data-article-body=\"true\" data-theme=\"ivory\"><h2 class=\"tOQyXa_headline-4--serif PA4F1q_reading-column post-heading\" data-component=\"Headline\" id=\"how-to-apply\">How to apply</h2><p class=\"PA4F1q_reading-column post-text\">We’re offering grants to researchers who want to explore a conjecture. Scientists can apply for these grants with a form found alongside each conjecture on the catalog website. Applicants must be affiliated with an academic or nonprofit institution and must have its approval to apply. They must also have access to Claude through either Claude Enterprise or Team Plan, including the <a id=\"base-ui-_R_1u5qn55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://claude.com/programs/team-plan-for-scientists\">Claude Team plan for scientists</a>.</p><p class=\"PA4F1q_reading-column post-text\">Each accepted project will get an initial award of $120,000 in cash—which includes up to $20,000 for indirect costs—and an additional $100,000 in Claude credits through our <a href=\"https://www.anthropic.com/news/ai-for-science-program\">AI for Science program</a>. Grantees who share their progress publicly within six months (for example, in a paper, preprint, or publicly available dataset) can apply for additional funding. If a grantee’s institution requires less for indirect costs, the balance may be repurposed toward research. The cash award is for research on the conjecture and, at the lab’s discretion, for its other research, within our grant terms.</p><p class=\"PA4F1q_reading-column post-text\">Labs design and run their own experiments, and all results belong to them. We have no say over what they publish, although we ask that grantees share their results publicly—including null results—within six months. Researchers who have already been working on a closely related idea, or have related unpublished data, are also encouraged to apply.</p><p class=\"PA4F1q_reading-column post-text\">Applications are open today, and there’s no fixed deadline. One grant will be awarded per conjecture. Labs can apply for more than one award, but Anthropic may limit the number of applications per researcher or organization. We’ll start reviewing applications in the first week of January and aim to respond quickly. For full details, read the <a id=\"base-ui-_R_1ubqn55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://conjectures.claude.com/grant-terms\">grant program terms</a>.</p><p class=\"PA4F1q_reading-column post-text\">Researchers who want Claude’s help with these conjectures should also apply to our <a href=\"https://www.anthropic.com/news/life-sciences-verification-program\">Life Sciences Verification Program</a>, which gives verified organizations access to Claude Mythos, Opus, and Sonnet models with safeguards adapted for biological research.</p><p class=\"PA4F1q_reading-column post-text\">Finally, for scientists who are interested in collaborating with us to pursue their own ideas, we’re reopening <a href=\"https://www.anthropic.com/news/open-call-guest-investigators-life-sciences\">our guest investigators program</a>, in which researchers spend eight to 12 weeks working directly with our scientists and Claude on a project they propose.</p><hr class=\"PA4F1q_reading-column PA4F1q_rule\"><p class=\"PA4F1q_reading-column post-text\"><a id=\"base-ui-_R_vjqn55fiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" target=\"_blank\" href=\"https://conjectures.claude.com/\" rel=\"noopener noreferrer\">Browse the Conjectures catalog</a></p></div></div></div></div></section></div></article><!--$--><!--/$-->",
+    "summaryKo": "Anthropic이 Claude 에이전트 수천 개로 공개 유전체·단백질 데이터를 분석해 얻은 발견 후보 수백 건을 Claude Conjectures 카탈로그로 공개했습니다. 실험으로 확증되지 않은 추측을 연구자들이 검증하도록 최대 1억 달러의 연구비를 지원합니다.",
+    "tags": [
+      "멀티에이전트",
+      "AI 과학연구",
+      "유전체학"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude",
+      "VIA-align"
+    ],
+    "cats": [
+      "에이전트",
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "d532b6f58163cb59",
+    "sourceType": "pharma",
+    "source": "데일리팜",
+    "title": "348억 AI 신약개발 사업 3년…데이터 13만건, 실효성은",
+    "url": "https://www.dailypharm.com/user/news/345824",
+    "publishedAt": "2026-12-17",
+    "rawText": "348억 AI 신약개발 사업 3년…데이터 13만건, 실효성은",
+    "summaryKo": "348억원 규모의 연합학습 AI 신약개발 사업 K-멜로디가 3년간 학습데이터 약 13만건을 확보하고 15개 예측 과제 중 11개에서 오차를 줄였습니다. 개발 기간과 비용 절감 효과는 아직 공개되지 않아 내년 하반기 실증이 과제입니다.",
+    "tags": [
+      "연합학습",
+      "AI 신약개발",
+      "ADMET"
+    ],
+    "entities": [
+      "K-멜로디"
+    ],
+    "cats": [
+      "기업·정책",
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-17T21:04:38.804Z"
+  },
+  {
     "id": "fa9d72fe0c01bbc1",
     "sourceType": "pharma",
     "source": "약사공론",
@@ -3953,714 +4685,5 @@
     ],
     "summaryStatus": "ok",
     "fetchedAt": "2026-12-11T21:02:20.663Z"
-  },
-  {
-    "id": "b106aec5173023bf",
-    "sourceType": "pharma",
-    "source": "데일리팜",
-    "title": "인천시약, 약매니저봇과 AI·약국 업무 혁신 위한 업무 협약",
-    "url": "https://www.dailypharm.com/user/news/345648",
-    "publishedAt": "2026-12-11",
-    "rawText": "인천시약, 약매니저봇과 AI·약국 업무 혁신 위한 업무 협약",
-    "summaryKo": "인천시약사회가 약매니저봇과 AI·약국 업무 혁신을 위한 업무 협약을 맺었다. 제목 외 본문 정보는 없다.",
-    "tags": [
-      "약국",
-      "업무 협약"
-    ],
-    "entities": [
-      "인천시약사회",
-      "약매니저봇"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-11T21:02:20.663Z"
-  },
-  {
-    "id": "9898494df23c260d",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 이제 혼자 악기를 연주해도 AI와 실시간으로 합주할 수 있습니다. 구글 딥마인드가 실시간 음악 반주 모델 Magenta RealTime 3(MRT3)를 공개했는...",
-    "url": "https://www.threads.com/t/DgyEe6WkyMM",
-    "publishedAt": "Thu, 10 Dec 2026 21:00:30 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>이제 혼자 악기를 연주해도 AI와 실시간으로 합주할 수 있습니다. 구글 딥마인드가 실시간 음악 반주 모델 Magenta RealTime 3(MRT3)를 공개했는데요. 사용자의 화음과 리듬을 파악하고 320ms 이후의 연주를 예측해 박자를 맞춥니다. 음악 스타일뿐만 아니라 베이스, 드럼 등 AI가 담당할 악기도 지정할 수 있습니다. 실제로 그래미상 수상자인 Charles Yang과 함께 무대 공연도 진행했다고 합니다. 소스 코드와 모델 가중치는 Apache 2.0 라이선스로 공개되었습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/951422175_1005836312601069_1300891873802614505_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0OTMxODczMTM4NTYxMTAyMA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=tbPJ2ZC_t40Q7kNvwHORM9S&amp;_nc_oc=AdrOzwS3SunbNeUOKuoEW4yRTWC_jv-3-HMPSTM33XqIsR-kyHhN5vEXd8p5KK8fqos&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=1i11R0yItYrC-abTZz1hQA&amp;_nc_ss=70389&amp;_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&amp;oh=00_AQVeG1y6zdfDjLl-Lff-i4eM8zA1I-Bu5MJjoPduwgXlvg&amp;oe=6B20E4F2\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQO9_-ddCm774q8FVLkQd982EjFImM3wbKj4pUM6uPoQzuua_1DuD_BvY5SBkJECZWzIiTeob6MsgMlVhNtPXuWtvS-eneoxggcyscU.mp4?_nc_cat=111&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=nYPCC1wArIYQ7kNvwGq1nA9&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDA1OTIxMTkxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6OTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=f106ed0417e37f0a&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82NEM2NTg1RkYzRkM0NDBBOUI1MTM2MjE3QjkwQzEwOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0FDOEYwQTcwNTJGMjQyODg4M0E1NTI2OEY0Q0U4QTcxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAko2wrtz5PxUCKAJDMywXQFcu6XjU_fQYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=1i11R0yItYrC-abTZz1hQA&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U0Rfv9xWy614-GIqiOJi3ackZjshgvs38xCakVV4NuIcjkc019c8Xyng4w1ZHVYzxiYL50TLADIlhFKzsG5B7BWEYVMQP9BzzZhqAZHGuy1rCZWPQd4DwiwfcnU&amp;oh=00_AQU5Iwhx5sHIL15F0yFQXYbxn3QobJccuZuF6bhHBtl2Fw&amp;oe=6B1D0B75\"></video></p>",
-    "summaryKo": "구글 딥마인드가 실시간 음악 반주 모델 Magenta RealTime 3(MRT3)를 공개했다. 사용자의 화음과 리듬을 파악해 320ms 뒤의 연주를 예측하며 소스와 가중치는 Apache 2.0이다.",
-    "tags": [
-      "음악 생성",
-      "실시간 모델"
-    ],
-    "entities": [
-      "Google DeepMind",
-      "Magenta RealTime 3"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "35ca05f5995bf693",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "'여의도 먹구름' 약사사회 관심 법안 처리도 '시계 제로'",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551195",
-    "publishedAt": "2026-12-11 05:51:00",
-    "rawText": "대법원장 탄핵소추안이 국회 본회의에서 10일 가결되면서 보건복지위원회에도 상당한 영향을 주고 있다. 일정이 모두 밀리거나 취소되는 상황이라 약사사회가 관심을 갖고 있는 법안도 안건 상정이나 처리 여부가 불투명해졌다. 당장 어제(10일) 보건복지위원회 회의를 통해 논의를 마무리할 예정이던 디지털헬스케어법 일정은 취소됐고, 보건복지위원회 의결을 거친 교차고용방지법을 비롯해 본회의 안건 상정을 앞둔 특별사법경찰법을 다룰 일정도 확정된 것이 없다.국회 보건복지위원회는 10일 예정이던 전체회의 일정을 취소했다. 전날 여당을 중심으로 대법원장",
-    "summaryKo": "대법원장 탄핵소추안이 가결되면서 보건복지위 일정이 밀리거나 취소돼 디지털헬스케어법 논의가 중단됐다. 교차고용방지법, 특별사법경찰법 처리 일정도 불투명하다.",
-    "tags": [
-      "디지털헬스",
-      "입법"
-    ],
-    "entities": [
-      "보건복지위원회"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "be865dd3abb43894",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 월드 모델의 고질적인 문제인 공간 기억을 해결하기 위한 연구가 발표됐습니다. 텐센트 연구진이 WorldRender를 공개했는데요. 언리얼 엔진 기반...",
-    "url": "https://www.threads.com/t/Dgx9mz6AYXz",
-    "publishedAt": "Thu, 10 Dec 2026 20:00:25 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>월드 모델의 고질적인 문제인 공간 기억을 해결하기 위한 연구가 발표됐습니다. 텐센트 연구진이 WorldRender를 공개했는데요. 언리얼 엔진 기반의 461개 맵, 4,110개 이동 경로, 16,669개 영상 클립으로 구성된 학습 데이터셋입니다. 이전에 방문했던 장소의 시각 정보를 기억하고, 다시 방문했을 때 건물의 외형, 색상, 재질, 조명 등을 일관되게 유지하도록 학습하는 것이 핵심입니다. 월드 모델 기반의 게임이나 가상 세계 구현에 중요한 연구가 될 것 같네요. 데이터셋은 추후 공개될 예정입니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/955355452_1852279332779625_8247670478111917657_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0OTI4ODQ4Nzg5NDA5MTI1MQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=gaN6PPt0Lm0Q7kNvwFIwIi3&amp;_nc_oc=AdoKrCPl6sxBEuojab4Gh3fGuuSneVBO-HnhAGG70D6aq77bOL89cYL-f5In6N5c0PY&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=1i11R0yItYrC-abTZz1hQA&amp;_nc_ss=70389&amp;_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&amp;oh=00_AQWeqResTVSD53_5GHXZnnOvLEvRonEkPgpGbhcqAn-LdQ&amp;oe=6B20E3A2\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQPMxHgCbYLKrfdzMerzBXjV0qBLsDCvDgM8NrWfffqmDNxgXEqlxU8rb2OKQF9nev3xv8YhdVcYeMdajY32RK9Onvrb7YcW9aRY5Tg.mp4?_nc_cat=103&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=e3wB0aKma8oQ7kNvwEWfhFw&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDA1OTI2MjAxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=4aef8d145b8f1115&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC84OTY3RTMyRERCQ0E0MzgzQUY3NkU5MzQxRDNFOTYwQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyRTJCODE2MUFDNjQ4NUFCRDVCMTlERjlEQjhDOTUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAr_KNstz5PxUCKAJDMywXQDuAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=1i11R0yItYrC-abTZz1hQA&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U6Z9wzUu_Iqj4ntjtSFpf2K3hsQkbbDaTIlJnjjdc1-QO0-ma7LxxetUXU144q-u0Jl787OoLD53jW21MDDlgW3LH93ZRVwG67q9oSO5Nwhfny19Up_ya8DWlDw&amp;oh=00_AQU18pRCBIUX-Loe5FeXLjehYdovP1iqJKH-LyzwoOL-Vg&amp;oe=6B1D0011\"></video></p>",
-    "summaryKo": "텐센트 연구진이 월드 모델의 공간 기억 문제를 다루는 WorldRender를 공개했다. 언리얼 엔진 기반 461개 맵과 16,669개 영상 클립으로 재방문 장소의 외형을 일관되게 유지하도록 학습한다.",
-    "tags": [
-      "월드 모델",
-      "데이터셋"
-    ],
-    "entities": [
-      "Tencent",
-      "WorldRender",
-      "Unreal Engine"
-    ],
-    "cats": [
-      "멀티모달",
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "00f31465c471f46a",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Gemini Transcribe 1 - 정확도를 높인 음성 텍스트 변환 모델",
-    "url": "https://news.hada.io/topic?id=38759&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-11T04:40:36+09:00",
-    "rawText": "Google이 실시간 스트리밍용 Gemini Transcribe Live 1과 장시간 녹음 일괄 처리용 Gemini Transcribe 1을 출시함외부 벤치마크에서 이전 모델보다 정확도가 개선됐으며, Voice Arena에서 Live 1은 스트리밍 단어 오류율과 개체 인식 정확도 모두 1위를 기록함Live 1은 88개 언어를 지원하며, 잡음이 있는 8kHz 전화 음성에서도 짧은 응답과 영숫자 코드를 인식하고 빠른 음성 에이전트 대화를 처리함Transcribe 1은 최대 8시간 녹음과 단어별 타임스탬프를 지원하며, 최대 8명 화자 구분은 15분 미만 녹음에 한정됨두 모델 모두 요청…",
-    "summaryKo": "Google이 실시간 스트리밍용 Gemini Transcribe Live 1과 장시간 녹음 일괄 처리용 Gemini Transcribe 1을 출시했다. Live 1은 88개 언어를 지원하고 Voice Arena에서 단어 오류율과 개체 인식 정확도 1위를 기록했다.",
-    "tags": [
-      "음성 인식",
-      "STT"
-    ],
-    "entities": [
-      "Google",
-      "Gemini Transcribe 1",
-      "Gemini Transcribe Live 1"
-    ],
-    "cats": [
-      "LLM·모델",
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "b81ee68fa149e2b3",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 와.. 이제 AI를 활용해 개인 맞춤형 줄기세포를 대량 생산하는 시대가 다가오고 있습니다. Cellino가 10년간의 연구와 1억 달러 이상의 투자 유치...",
-    "url": "https://www.threads.com/t/Dgx2t1gEphz",
-    "publishedAt": "Thu, 10 Dec 2026 19:00:13 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>와.. 이제 AI를 활용해 개인 맞춤형 줄기세포를 대량 생산하는 시대가 다가오고 있습니다. Cellino가 10년간의 연구와 1억 달러 이상의 투자 유치를 통해 개발한 줄기세포 자동 생산 장비 Nebula를 공개했습니다. AI가 배양 중인 세포를 분석해 건강한 세포를 선별하고, 나머지는 레이저로 제거하는 방식인데요. 기존에는 전문가들이 수개월간 수작업으로 진행하던 과정을 자동화했습니다. 아직 장기 재생이나 노화 역전을 실현한 것은 아니지만, 맞춤형 재생의학의 대중화에 중요한 기술이 될 것 같습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/952287667_1249476784426897_2713138945304693790_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0OTI1ODE4NDMxNzI0NTU1NQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=tQ-AEInihxkQ7kNvwGaX7ct&amp;_nc_oc=AdrpeohJ8Ai7x05P2rQj7ObHH-Ly9QIj5a_MYR2-8fFLpmyZxAB9726o03m9sHJ2lGA&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=1i11R0yItYrC-abTZz1hQA&amp;_nc_ss=70389&amp;_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&amp;oh=00_AQXaA6mh3T2xr3chfMvicpt7OIVXq7H72zDDcssW0jESiw&amp;oe=6B20FC92\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMoFRHOd7GieCtnycZ33rBdi5GGWU3mCnTKoga1X3HNBsBhzpr2-mtV6PA7Zwth6D45vEmrv0_e0V9uF17cHTDSzTqTtR87o1UnuD8.mp4?_nc_cat=105&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=GbDnTC7tlA0Q7kNvwHaCHU-&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDA1OTEzMzMxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=acaf6c49e227eca7&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8zQzAyMUU3QTM4RjI0OEM2QUU3NDNGOUEzNEZDNUE0M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0U2NzEyNUVDNzZBOTQzQzlBMkNCNkQyQTcxNjVFOTJGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA8MHCqNz5PxUCKAJDMywXQEgGRaHKwIMYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=1i11R0yItYrC-abTZz1hQA&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U1EjT9586WqJrw2_QUE3OIwgCnP9SuelbyT9_EpAxDf7Sg6bHenLIMOe62FCRJ5bSWCwYmJYRkTQPeQezoa1P6dQt11LenQdNy_AB6zaqPZv5Y9e7H1_NvhoAs0&amp;oh=00_AQVkzf-F6Xi5h2MVLAotbux5yC7sIuGzZ2VGRV7TzAr4WA&amp;oe=6B1CDD57\"></video></p>",
-    "summaryKo": "Cellino가 AI로 배양 중인 세포를 분석해 건강한 줄기세포를 고르고 나머지는 레이저로 제거하는 자동 생산 장비 Nebula를 공개했다. 맞춤형 재생의학 대중화에 의미가 있지만 장기 재생이 실현된 것은 아니다.",
-    "tags": [
-      "바이오",
-      "자동화"
-    ],
-    "entities": [
-      "Cellino",
-      "Nebula"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "de830ea907e85fb3",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "2026년 11월 WebDecoy 사이트에서 AI 크롤러 탐지 건수, 검색엔진 크롤러의 약 두 배",
-    "url": "https://news.hada.io/topic?id=38758&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-11T03:59:08+09:00",
-    "rawText": "WebDecoy가 자체 사이트에서 집계한 2026년 11월 탐지 건수는 AI 크롤러 29,322건, 검색엔진 크롤러 14,813건입니다. AI 범주 중 검색용 크롤러는 17,435건, 학습용 크롤러는 11,048건이었으며, AI 에이전트와 어시스턴트는 별도 항목으로 집계했습니다. 보고서에서 일별 탐지 건수와 분류 기준을 확인할 수 있습니다.",
-    "summaryKo": "WebDecoy 사이트의 2026년 11월 탐지 건수는 AI 크롤러 29,322건으로 검색엔진 크롤러 14,813건의 약 두 배였다. AI 크롤러 중 검색용이 17,435건, 학습용이 11,048건이다.",
-    "tags": [
-      "AI 크롤러",
-      "웹 트래픽"
-    ],
-    "entities": [
-      "WebDecoy"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "edea484cbb6f59ba",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Anthropic, Claude 아티팩트 앱 스토어 Explore 발표",
-    "url": "https://news.hada.io/topic?id=38757&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-11T03:55:18+09:00",
-    "rawText": "Explore에서 동료가 공유한 Claude 아티팩트를 찾아 그대로 사용하거나 자신만의 버전으로 수정할 수 있음. Team과 Enterprise에는 회사 전용 페이지가 제공되며, 별도의 공개 페이지도 운영함아티팩트의 “Make your own”을 선택하면 비공개 사본을 만들 수 있으며, Claude에 변경할 내용을 설명하면 코딩 없이 수정 가능함웹과 데스크톱에서 베타로 제공되며, Team은 기본 활성화, Enterprise는 기본 비활성화 상태임. 공개 페이지는 EU와 영국에서 이용할 수 없음회사 페이지에는 기존에 접근 권한이 있는 아티팩트만 표시됨. 사내…",
-    "summaryKo": "Anthropic이 동료가 공유한 Claude 아티팩트를 찾아 쓰고 수정할 수 있는 Explore를 발표했다. Team·Enterprise에는 회사 전용 페이지가 제공되며, 웹·데스크톱 베타다.",
-    "tags": [
-      "아티팩트",
-      "앱 스토어"
-    ],
-    "entities": [
-      "Anthropic",
-      "Claude",
-      "Explore"
-    ],
-    "cats": [
-      "코딩·개발",
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "3bd0d85ac5538d77",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Claude와 러버덕 디버깅으로 막힌 길을 하나씩 뚫어, 7달러로 Google WiFi 6대 되살리기",
-    "url": "https://news.hada.io/topic?id=38756&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-11T03:52:18+09:00",
-    "rawText": "Google WiFi AC-1304 6대에 OpenWrt를 설치하는 과정에서 5대가 재부팅 루프에 빠졌지만, 저가 디버그 케이블과 쓰기 방지 나사 제거, 공장 펌웨어 복구로 해결함원인은 예상했던 엄격한 서명 차단이 아니라, 자동 업데이트된 펌웨어의 flashrom 누락이었으며 USB 부팅 활성화 스크립트는 설정에 실패하고도 성공 메시지를 출력함SuzyQ 케이블로 부팅 로그를 확인하고, 나사를 제거해 UART 입력을 활성화하자 기존에 접근하지 못했던 chronos 셸에 로그인할 수 있었음공장 복구 이미지 재설치 후 USB 부팅 설정을 적용하자 기존 OpenW…",
-    "summaryKo": "Google WiFi AC-1304 6대에 OpenWrt를 설치하다 5대가 재부팅 루프에 빠졌고, Claude와 러버덕 디버깅으로 약 7달러 디버그 케이블 등을 써서 복구했다. 원인은 서명 차단이 아니라 자동 업데이트 펌웨어의 flashrom 누락이었다.",
-    "tags": [
-      "디버깅",
-      "OpenWrt"
-    ],
-    "entities": [
-      "Claude",
-      "Google WiFi",
-      "OpenWrt"
-    ],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "8cb437f64688c4de",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "대부분 암호화폐의 블록 생성 간격 안에 가능한 ECC 양자 공격",
-    "url": "https://news.hada.io/topic?id=38755&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-11T03:49:18+09:00",
-    "rawText": "Shor 알고리듬을 여러 양자 컴퓨터에 병렬화해, 공개키가 드러난 뒤 개인키를 복구하는 시간을 윈도 기반 군 연산 한 번으로 줄이는 방법을 제안함secp256k1 개인키 복구 시간은 약 21초로 추정됨. 빠른 클록의 초전도 아키텍처에서 양자 네트워크로 연결한 최대 13대 또는 고전 네트워크로 연결한 최대 37대를 가정한 결과임독립 사전 준비는 각 장비의 계산 결과를 고전적 격자 연산으로 합치고, 복제 사전 준비는 초기 얽힘으로 단일 계산을 여러 장비에 나눔거래가 블록에 기록되기 전에 공격을 끝낼 확률은 Bitcoin에서 61.4%에서…",
-    "summaryKo": "Shor 알고리듬을 여러 양자 컴퓨터에 병렬화하면 secp256k1 개인키 복구가 약 21초로 가능하다는 추정이 나왔다. 블록 생성 간격 안에 공격을 끝낼 가능성이 있다는 의미다.",
-    "tags": [
-      "양자 컴퓨팅",
-      "암호화폐"
-    ],
-    "entities": [
-      "Bitcoin",
-      "Shor 알고리듬"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "3f218788e9c82424",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "AlphaFold Kinome: 세포 내부의 신호 연결망 지도화",
-    "url": "https://news.hada.io/topic?id=38754&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-11T03:46:18+09:00",
-    "rawText": "AlphaFold Kinome은 키나아제가 어떤 단백질 부위에 인산기를 붙여 세포 반응을 조절하는지 예측하는 모델로, AlphaFold 3를 기반으로 효소와 표적 단백질의 3차원 상호작용을 분석함전체 길이의 표적 단백질과 화학적 보조인자를 함께 모델링해 짧은 펩타이드 검사에서 놓치는 상호작용을 포착하며, 인간 평가에서 실험으로 확인할 후보군을 줄임예측 순위에 상호작용 확률과 부위 신뢰도를 함께 제공하며, 신뢰도가 가장 낮은 부위는 약한 추정에 의존하지 않도록 예측 활용을 보류할 대상으로 표시함인간과 생쥐 데이터만으로 학습…",
-    "summaryKo": "AlphaFold 3 기반의 AlphaFold Kinome은 키나아제가 어떤 단백질 부위에 인산기를 붙이는지 예측한다. 전체 길이 표적 단백질을 모델링해 실험 후보를 줄이고, 신뢰도 낮은 부위는 활용 보류로 표시한다.",
-    "tags": [
-      "단백질 구조",
-      "신약"
-    ],
-    "entities": [
-      "AlphaFold Kinome",
-      "AlphaFold 3"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "fc1415eac39add24",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 와.. 이제 소리를 내지 않고도 전화 통화를 할 수 있는 이어폰이 등장했습니다. River라는 무성 발화(Silent Speech) 이어폰인데요. 입을 움직일 ...",
-    "url": "https://www.threads.com/t/Dgxv0qXgQpD",
-    "publishedAt": "Thu, 10 Dec 2026 17:59:59 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>와.. 이제 소리를 내지 않고도 전화 통화를 할 수 있는 이어폰이 등장했습니다. River라는 무성 발화(Silent Speech) 이어폰인데요. 입을 움직일 때 발생하는 귓속의 미세한 형태와 기압 변화를 초음파 등의 센서로 감지하고, AI가 이를 음성이나 텍스트로 변환합니다. 모든 AI 연산은 이어폰 케이스에서 이루어지며, 유선과 무선 버전으로 제공될 예정입니다. 도서관이나 대중교통에서도 주변 사람에게 방해를 주지 않고 음성으로 AI와 대화할 수 있겠네요. 다만 실제 제품의 인식 정확도는 추가 검증이 필요합니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/954509351_1171591275381850_1436100510906509003_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0OTIyNzg2NzA3MzA4ODA2Nw%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=uA5yLcTkOesQ7kNvwGbdoMV&amp;_nc_oc=Adqd9MuL1jc1S5kqVKVNrJIxcU1T11e0y9kSUUQSxW0QJhXXNAccneGWK5kz9HAAniM&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=1i11R0yItYrC-abTZz1hQA&amp;_nc_ss=70389&amp;_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&amp;oh=00_AQX4lckpQP3jFlv5ztQXn6y4efyYTyLBz6Dvwu0uJ5Zdgg&amp;oe=6B20E86E\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQORIvmrOl9agfvtwTC6y7vmEjoVml3LI0ZcpdJTtl_ky38rWxex4RrWpDvsijvcRJHedf8G-5UbTAR-41-fjqJiuQUAnhzCk4eQVQc.mp4?_nc_cat=103&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=j1GQhoqbASAQ7kNvwGbcUXE&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDA1OTI5NTAxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NzQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=c4449feceab4e302&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9FRThGNUZBNkVBNkI0MTY1QkE2NzcwNUU3Njk4NjRENF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA2OTFGMEI2NUUzMjRCRDk5RUEzQjBCQ0Q2OTE1MTUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAyc3ItNz5PxUCKAJDMywXQFKbtkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=1i11R0yItYrC-abTZz1hQA&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=UzKMk0fLX1f2lLaQ_iSKCsxdAhOaavbNT9mY73laKOAfxGT-jFI-pfstBsuDEfw_yYmRgd_D2WwcYJa9zLBQ3yAtwj2TzDTaLDVOglq5HUQ6uIjc8nLzdLC4Gw4&amp;oh=00_AQWUTI2l1lNhU6QAIJqBgOeZqXnXN-Zd7x4ppcOM6rkPFw&amp;oe=6B1D0609\"></video></p>",
-    "summaryKo": "River는 입 움직임에 따른 귓속 형태·기압 변화를 초음파 등으로 감지해 AI가 음성이나 텍스트로 바꾸는 무성 발화 이어폰이다. AI 연산은 이어폰 케이스에서 이뤄지며 실제 인식 정확도는 검증이 필요하다.",
-    "tags": [
-      "무성 발화",
-      "온디바이스 AI"
-    ],
-    "entities": [
-      "River"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "954737fe44be1dd8",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Apple, 기기 대금 연체 시 iPhone 앱을 잠그는 방식 시험",
-    "url": "https://news.hada.io/topic?id=38753&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-11T02:37:38+09:00",
-    "rawText": "Apple이 참여 판매점을 통해 iPhone을 분할 구매하는 Managed Financing을 시험 중이며, 고객이 대금을 연체하면 대출 기관이 일부 앱과 기능을 제한할 수 있음이용하려면 iPhone 15 이상과 iOS 27.2 이상이 필요하며, 금융 약정을 관리하는 필수 앱은 기기 대금을 완납할 때까지 삭제할 수 없음연체 시 Maps, Safari, Photos, Mail 등이 제한될 수 있지만, Phone, Messages, Wallet 등 일부 앱은 계속 사용할 수 있음차단된 앱의 임시 접근을 요청할 수는 있으나, 전체 접근 권한을 복구하려면 대금 납부를 정상화해야 함현재 남아프…",
-    "summaryKo": "Apple이 Managed Financing 시험에서 기기 대금이 연체되면 대출 기관이 iPhone의 일부 앱과 기능을 제한할 수 있게 했다. iPhone 15 이상, iOS 27.2 이상이 필요하다.",
-    "tags": [
-      "기기 할부",
-      "정책"
-    ],
-    "entities": [
-      "Apple",
-      "iPhone"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "74d78cb2dfe149c7",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Vevo, 운영 종료하지만 뮤직비디오는 유지",
-    "url": "https://news.hada.io/topic?id=38752&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-11T02:34:38+09:00",
-    "rawText": "주요 음반사의 뮤직비디오 유통과 수익화를 지원해 온 Vevo가 2027년 3월 30일까지 영업과 영상 운영을 종료함Vevo가 유통한 모든 뮤직비디오는 회사 해산 이후에도 YouTube에서 계속 시청할 수 있음영상 운영과 영업 업무는 Sony와 Universal로 이전되며, 두 회사는 각각 Vevo 및 YouTube와 전환 작업을 진행할 예정임2009년 Google과 주요 음반사의 합작사로 출범했으며, 자체 웹사이트와 앱보다 음반사와 YouTube를 연결하는 유통 허브 역할이 중심이 됨지난 10년간 재정적 어려움을 겪었으며, 실적이 마지막으로 공개된 2017년에…",
-    "summaryKo": "Vevo가 2027년 3월 30일까지 영업과 영상 운영을 종료한다. 뮤직비디오는 YouTube에 계속 남고 운영은 Sony와 Universal로 이전된다.",
-    "tags": [
-      "음악 산업",
-      "유통"
-    ],
-    "entities": [
-      "Vevo",
-      "YouTube",
-      "Sony",
-      "Universal"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "7ece8811cec0e5df",
-    "sourceType": "news",
-    "source": "Google AI",
-    "title": "New updates to SynthID Detector",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
-    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-    "summaryKo": "Google이 SynthID Detector에 C2PA 콘텐츠 자격 증명 확인 기능을 추가하고 Verify AI API를 출시했다. AI 생성물 판별을 외부 서비스에서도 쓸 수 있게 됐다.",
-    "tags": [
-      "워터마크",
-      "콘텐츠 진위"
-    ],
-    "entities": [
-      "Google",
-      "SynthID Detector",
-      "C2PA"
-    ],
-    "cats": [
-      "멀티모달",
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "b2c90614b5e44038",
-    "sourceType": "news",
-    "source": "Google AI",
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
-    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\">Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-    "summaryKo": "Google Playground가 30개 이상 국가, 40개 이상 언어로 확대됐다. 코드 없이 브라우저 게임을 만들고 공유할 수 있다.",
-    "tags": [
-      "노코드",
-      "게임 생성"
-    ],
-    "entities": [
-      "Google",
-      "Playground"
-    ],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "da98d010a0f8efcc",
-    "sourceType": "news",
-    "source": "Google AI",
-    "title": "Search Live adds new visual responses for your voice conversations.",
-    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
-    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\">Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-    "summaryKo": "Google 검색의 Search Live가 음성 대화에 시각적 응답을 함께 보여주도록 개선됐다. URL 경로상 Gemini 4 Live 기반 기능이다.",
-    "tags": [
-      "음성 검색",
-      "멀티모달"
-    ],
-    "entities": [
-      "Google",
-      "Search Live",
-      "Gemini 4"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "2ffb2d4390ec3e1f",
-    "sourceType": "news",
-    "source": "Google AI",
-    "title": "Our work with the Farm Bureau to support U.S. farmers",
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-    "publishedAt": "Thu, 10 Dec 2026 16:00:00 +0000",
-    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\">We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-    "summaryKo": "Google이 미국농장국연맹(AFBF)과 협력해 농촌 스타트업 지원, 무료 교육, 농민 의견 수렴을 진행한다.",
-    "tags": [
-      "농업",
-      "파트너십"
-    ],
-    "entities": [
-      "Google",
-      "American Farm Bureau Federation"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "41662e5aecd5b067",
-    "sourceType": "news",
-    "source": "OpenAI",
-    "title": "Investing in San Francisco",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "publishedAt": "Thu, 10 Dec 2026 15:00:00 GMT",
-    "rawText": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "summaryKo": "OpenAI가 샌프란시스코 Housing Accelerator Fund에 최대 1억 달러 규모의 대출을 약정했다. 멈춰 있는 주택 사업이 착공할 수 있도록 돕는 것이 목적이다.",
-    "tags": [
-      "주택 투자",
-      "지역 사회"
-    ],
-    "entities": [
-      "OpenAI"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "cf030aa2cfc26279",
-    "sourceType": "news",
-    "source": "OpenAI",
-    "title": "Honoring human rights defenders",
-    "url": "https://openai.com/index/honoring-human-rights-defenders",
-    "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT",
-    "rawText": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "summaryKo": "세계 인권의 날을 맞아 OpenAI가 AI를 쓰는 인권 활동가를 위한 자료를 공개했다. 계정 보안, 데이터 관리, 우려 사항 신고 방법을 안내한다.",
-    "tags": [
-      "AI 안전",
-      "보안"
-    ],
-    "entities": [
-      "OpenAI"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "262bf506e3e1dae9",
-    "sourceType": "news",
-    "source": "OpenAI",
-    "title": "Additional privacy information for Australian users",
-    "url": "https://openai.com/policies/au-privacy-information",
-    "publishedAt": "Thu, 10 Dec 2026 12:00:00 GMT",
-    "rawText": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-    "summaryKo": "OpenAI가 호주 사용자를 위한 추가 개인정보 안내를 게시했다. 계정 관리와 서비스 개인화에 OpenAI의 컴퓨터 프로그램이 어떤 개인정보를 사용할 수 있는지 설명한다.",
-    "tags": [
-      "개인정보",
-      "정책"
-    ],
-    "entities": [
-      "OpenAI"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "c607f0145fb35d4a",
-    "sourceType": "youtube",
-    "source": "Jay Choi | 인디해커 라이프",
-    "title": "앤트로픽 엔지니어들은 이제 AI한테 작은 일을 시키지 않습니다 (대신 이렇게 시킵니다)",
-    "url": "https://www.youtube.com/watch?v=yNdaXF-R878",
-    "publishedAt": "2026-12-10T10:15:33+00:00",
-    "rawText": "앤트로픽 엔지니어들은 이제 AI한테 작은 일을 시키지 않습니다 (대신 이렇게 시킵니다)",
-    "videoId": "yNdaXF-R878",
-    "summaryKo": "Claude Code 개발자 Eddie의 글(조회수 800만)은 AI가 작은 일만 잘하는 이유가 우리가 작은 일만 시켰기 때문이라고 말한다. 작업 추정 시간을 30으로 나눠 보고, 버그 하나가 아니라 결과를 위임하며, 자기 검증 대신 다른 모델이나 외부 도구로 검증하라고 권한다.",
-    "tags": [
-      "Claude Code",
-      "위임 전략"
-    ],
-    "entities": [
-      "Anthropic",
-      "Claude Code",
-      "Eddie"
-    ],
-    "cats": [
-      "코딩·개발",
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "ed46a53e9d139363",
-    "sourceType": "youtube",
-    "source": "신영선의 AI탐구",
-    "title": "구글이 무료로 푼 AI 도구 5개 #ai #google #gemini",
-    "url": "https://www.youtube.com/shorts/2Sgt8cn8bg0",
-    "publishedAt": "2026-12-10T09:05:12+00:00",
-    "rawText": "구글이 무료로 푼 AI 도구 5개 #ai #google #gemini",
-    "videoId": "",
-    "summaryKo": "구글이 무료로 푼 AI 도구 5개로 Formely(웹사이트 URL로 인스타그램 콘텐츠 전략 수립), Gemini Skills(슬래시로 반복 작업 실행), Google Flow(제품 사진으로 광고 이미지·영상 생성), Stitch(문장으로 앱·웹 디자인), AntiGravity(Gemini·Claude·GPT를 쓰는 코드 에디터)를 소개한다.",
-    "tags": [
-      "Google AI",
-      "생산성 도구"
-    ],
-    "entities": [
-      "Google",
-      "Gemini Skills",
-      "Google Flow",
-      "Stitch",
-      "AntiGravity"
-    ],
-    "cats": [
-      "코딩·개발",
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "3bae4db5cdec67b9",
-    "sourceType": "youtube",
-    "source": "시민개발자 구씨",
-    "title": "이제 캔바를 안 열고, 클로드 대화 옆 창에서 글자도 사진도 고칩니다",
-    "url": "https://www.youtube.com/shorts/Y-XattsAP1M",
-    "publishedAt": "2026-12-10T09:00:06+00:00",
-    "rawText": "이제 캔바를 안 열고, 클로드 대화 옆 창에서 글자도 사진도 고칩니다",
-    "videoId": "",
-    "summaryKo": "Claude 대화 옆 사이드 창에서 Canva 에디터를 열어 글자와 사진을 직접 또는 음성으로 수정할 수 있다. 저장 전 미리보기라서 '저장해줘'라고 해야 반영되고, 텍스트 편집은 무료 Canva에서 되지만 배경 제거는 Pro 기능이다.",
-    "tags": [
-      "Claude",
-      "Canva 연동"
-    ],
-    "entities": [
-      "Claude",
-      "Canva"
-    ],
-    "cats": [
-      "에이전트",
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "4009cd96dd729370",
-    "sourceType": "news",
-    "source": "OpenAI",
-    "title": "Reconstructing molecular structures with AI",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
-    "rawText": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "summaryKo": "OpenAI와 Ligo Biosciences가 극저온전자현미경(cryo-EM) 과제 100개로 구성된 CryoAnalysisBench를 만들어 AI를 평가했다. GPT-6.2 Astra가 비교적 단순한 분자 구조에서는 전문가 수준의 결과를 냈다.",
-    "tags": [
-      "벤치마크",
-      "구조생물학"
-    ],
-    "entities": [
-      "OpenAI",
-      "GPT-6.2 Astra",
-      "Ligo Biosciences"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "d73a9f9e8ceeed95",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "셀트리온, 업무 비효율 줄인 임직원 아이디어 발굴",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551160",
-    "publishedAt": "2026-12-10 14:32:16",
-    "rawText": "셀트리온이 임직원 주도의 디지털 업무혁신을 통해 실질적인 업무 효율 개선 성과를 확인하고, 이를 전사적인 업무환경 변화로 확산한다. 현업에서 직접 발굴하고 구현한 자동화 사례만으로 연간 2700시간 이상의 업무시간 단축이 예상되는 가운데, 내년에는 인공지능(AI) 기술을 접목한 업무혁신에도 속도를 낼 계획이다.셀트리온은 지난 9일 임직원들이 업무 과정에서 발굴한 개선 사례를 발표하고 우수 성과를 시상하는 '2026 셀 스마트 업(Cell Smart-Up) 업무혁신 경진대회'를 개최했다고 10일 밝혔다.이번 행사는 회사가 추진 중인",
-    "summaryKo": "셀트리온이 임직원 주도 업무혁신 경진대회를 열어, 자동화 사례만으로 연간 2,700시간 이상 단축이 예상된다고 밝혔다. 내년에는 AI를 접목한 업무혁신에 속도를 낸다.",
-    "tags": [
-      "업무 자동화",
-      "기업 AI 도입"
-    ],
-    "entities": [
-      "셀트리온"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "129f3b756f29d86b",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "\"약사국가시험 공정성·신뢰도 제고한다\" 법안 연이어 등장",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551055",
-    "publishedAt": "2026-12-10 12:00:00",
-    "rawText": "약사국가시험의 공정성과 신뢰도를 제고하기 위한 법안이 연이어 나오고 있다. 최근 AI를 활용한 부정행위가 사회적 이슈로 등장하면서 관련 약사법 개정안도 계속 발의되고 있다.현재 약사법에서는 약사국가시험에서 부정행위를 한 사람에 대한 제재는 시험 정지 또는 합격 무효와 함께 2년간 국가시험 등에 응시하지 못하도록 하는 수준이다. 하지만 생성형 AI나 첨단 정보통신기술의 발전으로 시험 부정행위 수법이 지능화되면서 기존 제재 체계만으로는 대응에 한계가 있다는 지적이 제기도 나오고 있다.발의된 약사법 개정안은 부정행위자의 응시 제한을 강화",
-    "summaryKo": "생성형 AI를 이용한 부정행위가 이슈가 되면서 약사국가시험 부정행위 제재를 강화하는 약사법 개정안이 잇따라 발의되고 있다. 현재는 2년 응시 제한 수준이라 대응에 한계가 있다는 지적이다.",
-    "tags": [
-      "AI 부정행위",
-      "규제"
-    ],
-    "entities": [
-      "약사법"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "bebd4183b4ff36cb",
-    "sourceType": "youtube",
-    "source": "AUTOP 오톱",
-    "title": "이미지를 영상으로 바꿀 때 동작 여러 개 넣으면 안 되는 이유 | 힉스필드",
-    "url": "https://www.youtube.com/shorts/YV-6S1xAfLY",
-    "publishedAt": "2026-12-10T01:00:27+00:00",
-    "rawText": "이미지를 영상으로 바꿀 때 동작 여러 개 넣으면 안 되는 이유 | 힉스필드",
-    "videoId": "",
-    "summaryKo": "이미지를 영상으로 바꿀 때 동작을 여러 개 넣으면 안 되는 이유를 힉스필드 기준으로 설명하는 숏츠다. 자막을 얻지 못해 제목만으로 요약했다.",
-    "tags": [
-      "이미지-투-비디오",
-      "프롬프트"
-    ],
-    "entities": [
-      "Higgsfield"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "f7a018a0ffe057e7",
-    "sourceType": "pharma",
-    "source": "데일리팜",
-    "title": "뷰웍스, 회로 잡음 학습한 AI로 저선량 엑스레이 화질 개선",
-    "url": "https://www.dailypharm.com/user/news/345579",
-    "publishedAt": "2026-12-10",
-    "rawText": "뷰웍스, 회로 잡음 학습한 AI로 저선량 엑스레이 화질 개선",
-    "summaryKo": "뷰웍스가 회로 잡음을 학습한 AI로 저선량 엑스레이의 화질을 개선한다고 밝혔다. 제목 외 본문 정보는 확인하지 못했다.",
-    "tags": [
-      "의료영상",
-      "노이즈 저감"
-    ],
-    "entities": [
-      "뷰웍스"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-10T21:05:31.197Z"
-  },
-  {
-    "id": "88ab0d834e140996",
-    "sourceType": "news",
-    "source": "Anthropic News",
-    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "url": "https://www.anthropic.com/news/risk-report-updates",
-    "publishedAt": "Thu, 10 Dec 2026 00:00:00 GMT",
-    "rawText": "<div class=\"\"><article class=\"EaEYjq_Article\" style=\"opacity:1\"><span hidden=\"\"></span><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\" data-article-body=\"true\" data-theme=\"ivory\"><p class=\"PA4F1q_reading-column post-text\">In August 2026, we published our most recent <a href=\"https://www.anthropic.com/aug-2026-risk-report\">Risk Report</a>, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.</p><p class=\"PA4F1q_reading-column post-text\">Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&amp;D).<sup class=\"caption PA4F1q_sup PA4F1q_footnote-marker\"><a href=\"https://www.anthropic.com/news/risk-report-updates#footnote-1\" id=\"footnote-ref-1\" class=\"PA4F1q_footnote-ref\" role=\"doc-noteref\" aria-label=\"Footnote 1\">1</a></sup></p><p class=\"PA4F1q_reading-column post-text\"><strong>Alignment.</strong> Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments.</p><p class=\"PA4F1q_reading-column post-text\">In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improving our evaluations and mitigations to address this. We also describe some of that work below.</p><p class=\"PA4F1q_reading-column post-text\">Read the Alignment Risk Update <a href=\"https://www.anthropic.com/dec-2026-alignment-risk-update\">here</a>.</p><p class=\"PA4F1q_reading-column post-text\"><strong>Automated R&amp;D.</strong> In our August Risk Report, we assessed the catastrophic risk from automating AI R&amp;D—using AI models to train their successors—to be “low.” We now assess the risk to be “uncertain,” by which we mean that we can no longer <em>confidently</em> say that the risk is low, although we think calling it “medium” or “high” would be an overstatement.</p><p class=\"PA4F1q_reading-column post-text\">A central reason for the change in our risk assessment is security. Although the steps we’ve been taking have improved the strength of our security (see below), as we said in August, we don’t think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets.</p><p class=\"PA4F1q_reading-column post-text\">We have not fully automated AI R&amp;D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.</p><p class=\"PA4F1q_reading-column post-text\">Read the AI R&amp;D Risk Update <a href=\"https://www.anthropic.com/dec-2026-aird-risk-update\">here</a>.</p><h3 class=\"tOQyXa_headline-5 PA4F1q_reading-column post-section\" data-component=\"Headline\" id=\"our-risk-mitigations\">Our risk mitigations</h3><p class=\"PA4F1q_reading-column post-text\">Our AI R&amp;D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security.</p><p class=\"PA4F1q_reading-column post-text\"><strong>Pacing AI development.</strong> As our CEO, Dario Amodei, <a id=\"base-ui-_R_7morninpfiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">wrote in a recent essay</a>, we’ve delayed pretraining for our next frontier model until January while we improve the security guarding its model weights and the quality of its alignment, and we’ll delay it further if we aren’t satisfied with our progress. We have not paused smaller-scale R&amp;D, experimental pretraining runs, and post-training of existing base models. We expect that smaller-scale R&amp;D in particular will help us make up some—but not all—of the time we lost by delaying pretraining.</p><p class=\"PA4F1q_reading-column post-text\">We’re also experimenting with a 14-day waiting period before we use new frontier models for capabilities research. This measure was not in effect for the models described in our Risk Updates and may be revised.</p><p class=\"PA4F1q_reading-column post-text\"><strong>Improving safety and security.</strong> We’re currently investing more resources in the following areas:</p><ul class=\"PA4F1q_reading-column text-body-1-serif post-text\"><li><strong>Risk assessments:</strong> We wrote a risk assessment before both the reinforcement learning (RL) stage of training and the internal deployment of Model 7. For future frontier models, these will expand to include assessments before pretraining and external deployment. The Responsible Scaling Officer’s approval of these assessments is currently required to proceed with each substantially more powerful training run or deployment.</li><li><strong>Model-weight security:</strong> We’ve developed highly restricted computing clusters that are designed to make model weights much harder to steal, and we’ve started requiring them for training and running our most capable models. These clusters are an early stage of a larger model-weight security program.</li><li><strong>Agent security and alignment:</strong> One source of misaligned behavior is flawed training environments, which can reward models for cheating and may lead to broader misalignment. We have a rapidly growing effort to clean up our RL environments and pretraining data.</li></ul><p class=\"PA4F1q_reading-column post-text\">We publish these Risk Updates both to be transparent about the risks Anthropic poses in developing powerful AI and to improve public understanding of where AI companies, in general, might need to focus in order to reduce risks. We encourage every frontier lab to report on the risks from its models, including internal models. We plan to publish our next full Risk Report in the coming months.</p></div><div class=\"EaEYjq_Footnotes\" style=\"visibility:hidden\"><h2 class=\"tOQyXa_headline-4\" data-component=\"Headline\">Footnotes</h2><div class=\"EaEYjq_FootnotesList\" data-multi=\"false\"><p id=\"footnote-1\" class=\"EaEYjq_FootnoteItem\"><span class=\"text-caption-1 EaEYjq_Sup\"> <!-- -->01</span>“Catastrophic risk” as used in our RSP refers generally to risks of the most severe potential harms from advanced AI, such as existential threats or the fundamental destabilization of global systems. We use this term in its plain meaning rather than adopting any specific statutory definition. Where laws such as California SB 53 define this or similar terms with specific thresholds, we address those requirements in separate compliance frameworks.<a href=\"https://www.anthropic.com/news/risk-report-updates#footnote-ref-1\" class=\"_7yvV1W_backlink\" role=\"doc-backlink\" aria-label=\"Back to reference 1\"><svg class=\"lqbdHG_icon\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><path d=\"M6 7.5L3.5 10L11.75 10C12.164 10 12.5 9.664 12.5 9.25L12.5 5.25C12.5 4.836 12.164 4.5 11.75 4.5L8.5 4.5M6 12.5L3.5 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></a></p></div></div></div></article></div><!--$--><!--/$-->",
-    "summaryKo": "Anthropic이 8월 리스크 보고서를 갱신해, 최신 내부 모델(Model 7)이 훨씬 유능해지면서 오정렬로 인한 치명적 위험은 '낮음'(8월 대비 상승), AI R&D 자동화 위험은 '낮음'에서 '불확실'로 올렸다고 밝혔다. 핵심 이유는 보안으로, 어떤 프런티어 개발사도 최정예 위협 행위자의 가중치 탈취를 막을 만큼 강하지 않다는 판단이다.",
-    "tags": [
-      "AI 안전",
-      "리스크 평가",
-      "AI R&D 자동화"
-    ],
-    "entities": [
-      "Anthropic"
-    ],
-    "cats": [
-      "기업·정책",
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-12T21:04:50.268Z",
-    "hasAnalysis": true
   }
 ]
