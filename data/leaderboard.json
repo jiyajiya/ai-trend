@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-18",
-  "windowLabel": "2026년 10월 19일~12월 18일 기준",
-  "updatedAt": "2026-12-17T21:04:31Z",
+  "asOf": "2026-12-19",
+  "windowLabel": "2026년 10월 19일~12월 19일 기준",
+  "updatedAt": "2026-12-18T21:03:41Z",
   "intro": "LMSYS Chatbot Arena · Artificial Analysis · Hugging Face · LLM Stats · Vellum 등 주요 리더보드를 종합한 영역별 추천 모델입니다.\n약사·전문 업무(💊)와 개발 업무(⚙️)에 유용한 순서로 정리했습니다.",
   "categories": [
     {
@@ -15,36 +15,36 @@
         {
           "rank": 1,
           "model": "Claude Fable 5.2 (Max)",
-          "score": "Index 65",
-          "basis": "Intelligence Index 65점 1위",
+          "score": "Index 62",
+          "basis": "Intelligence Index 62점 1위",
           "source": "artificialanalysis"
         },
         {
           "rank": 2,
           "model": "GPT-6.3 Astra (Max)",
-          "score": "Index 64",
-          "basis": "Intelligence Index 64점",
+          "score": "Index 61",
+          "basis": "Intelligence Index 61점",
           "source": "artificialanalysis"
         },
         {
           "rank": 3,
           "model": "Gemini 4 Neon (xhigh)",
-          "score": "Index 62",
-          "basis": "Intelligence Index 62점",
+          "score": "Index 59",
+          "basis": "Intelligence Index 59점",
           "source": "artificialanalysis"
         },
         {
           "rank": 4,
-          "model": "Gemini 4 Carbon (high)",
-          "score": "Index 60",
-          "basis": "Intelligence Index 60점",
+          "model": "Claude Opus 5.5 (Max)",
+          "score": "Index 55",
+          "basis": "Intelligence Index 55점",
           "source": "artificialanalysis"
         },
         {
           "rank": 5,
-          "model": "Claude Opus 5.5 (Max)",
-          "score": "Index 59",
-          "basis": "Intelligence Index 59점",
+          "model": "Gemini 4 Carbon (high)",
+          "score": "Index 55",
+          "basis": "Intelligence Index 55점",
           "source": "artificialanalysis"
         }
       ]
@@ -233,8 +233,8 @@
         {
           "rank": 1,
           "model": "GPT Image 2.6 Sunburst (max)",
-          "score": "Elo 1264",
-          "basis": "Elo 1264, Arena 1위",
+          "score": "Elo 1266",
+          "basis": "Elo 1266 1위",
           "source": "artificialanalysis"
         },
         {
@@ -253,16 +253,16 @@
         },
         {
           "rank": 4,
-          "model": "Nano Banana 3",
-          "score": "Elo 1212",
-          "basis": "Elo 1212",
+          "model": "GPT Image 2.5 Flare (max)",
+          "score": "Elo 1213",
+          "basis": "Elo 1213",
           "source": "artificialanalysis"
         },
         {
           "rank": 5,
-          "model": "GPT Image 2.5 Flare (max)",
-          "score": "Elo 1212",
-          "basis": "Elo 1212",
+          "model": "Nano Banana 3",
+          "score": "Elo 1213",
+          "basis": "Elo 1213",
           "source": "artificialanalysis"
         },
         {
@@ -289,8 +289,8 @@
         {
           "rank": 9,
           "model": "FLUX 3.1 Image (Quality)",
-          "score": "Elo 1183",
-          "basis": "Elo 1183",
+          "score": "Elo 1182",
+          "basis": "Elo 1182",
           "source": "artificialanalysis"
         },
         {
@@ -313,36 +313,36 @@
         {
           "rank": 1,
           "model": "Kimi K3.1 Pro",
-          "score": "Index 47",
-          "basis": "Intelligence Index 47, 오픈웨이트 1위",
+          "score": "Index 43",
+          "basis": "Intelligence Index 43 1위",
           "source": "artificialanalysis"
         },
         {
           "rank": 2,
           "model": "DeepSeek V4.1 Flash 1214 (Max)",
-          "score": "Index 41",
-          "basis": "Intelligence Index 41",
-          "source": "artificialanalysis"
-        },
-        {
-          "rank": 3,
-          "model": "Mistral 5 Flash (Max)",
-          "score": "Index 40",
-          "basis": "Intelligence Index 40",
-          "source": "artificialanalysis"
-        },
-        {
-          "rank": 4,
-          "model": "Amazon Ergo",
           "score": "Index 38",
           "basis": "Intelligence Index 38",
           "source": "artificialanalysis"
         },
         {
-          "rank": 5,
-          "model": "Tencent Hy4",
+          "rank": 3,
+          "model": "Mistral 5 Flash (Max)",
+          "score": "Index 37",
+          "basis": "Intelligence Index 37",
+          "source": "artificialanalysis"
+        },
+        {
+          "rank": 4,
+          "model": "Amazon Ergo",
           "score": "Index 35",
           "basis": "Intelligence Index 35",
+          "source": "artificialanalysis"
+        },
+        {
+          "rank": 5,
+          "model": "Tencent Hy4",
+          "score": "Index 32",
+          "basis": "Intelligence Index 32",
           "source": "artificialanalysis"
         }
       ]
@@ -378,16 +378,16 @@
         },
         {
           "rank": 4,
-          "model": "Ministral 3 3B",
-          "score": "$0.10/M",
-          "basis": "입력 $0.10 / 출력 $0.10 per 1M",
+          "model": "GPT-5 nano",
+          "score": "$0.05/M",
+          "basis": "입력 $0.05 / 출력 $0.40 per 1M (추정가 표기)",
           "source": "benchlm"
         },
         {
           "rank": 5,
-          "model": "Laguna S 2.1",
-          "score": "$0.10/M",
-          "basis": "입력 $0.10 / 출력 $0.20 per 1M",
+          "model": "Hy4 flash",
+          "score": "$0.07/M",
+          "basis": "입력 $0.07 / 출력 $0.28 per 1M (추정가 표기)",
           "source": "benchlm"
         }
       ]
@@ -485,17 +485,17 @@
     {
       "name": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "updated": "2026년 12월 18일 (조회일)"
+      "updated": "2026년 12월 19일 (조회일)"
     },
     {
       "name": "Text-to-Image Arena",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updated": "2026년 12월 18일 (조회일)"
+      "updated": "2026년 12월 19일 (조회일)"
     },
     {
       "name": "BenchLM.ai",
       "url": "https://benchlm.ai/benchmarks/aime2026",
-      "updated": "2026년 12월 16일"
+      "updated": "2026년 12월 18일"
     },
     {
       "name": "LLM Leaderboard (구 Vellum)",
