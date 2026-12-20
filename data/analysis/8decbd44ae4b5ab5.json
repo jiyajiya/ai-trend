@@ -1,0 +1,30 @@
+{
+  "points": [
+    "Dreamina와 Aside를 Slack에 연결하면 이동 중에도 AI 인플루언서 영상을 제작할 수 있다.",
+    "Aside가 Dreamina 웹사이트에서 프롬프트 작성, 영상 첨부, 생성까지 마우스로 자동 수행한다.",
+    "AI 캐릭터 영상을 만들려면 원본 촬영 영상이 반드시 필요하다.",
+    "목소리 자연스러움은 Dreamina의 Seed Audio 1.5가 가장 좋다.",
+    "크레딧 낭비를 막으려면 480p로 먼저 생성한 뒤 업스케일한다."
+  ],
+  "sections": [
+    {
+      "heading": "Aside + Slack 워크플로",
+      "body": "Mac의 Aside 브라우저로 Dreamina에 접속해 본인 영상을 기반으로 AI 인플루언서 영상을 만들게 한다. Slack과 연결하면 PC 앞이 아니어도 지시하고 과거 작업 세션도 찾아볼 수 있다."
+    },
+    {
+      "heading": "AI 캐릭터 영상 제작 방식",
+      "body": "배경과 옷은 원본 영상을 유지하고 인물만 바꿔 캐릭터 영상을 만든다. 프롬프트와 이미지 생성을 Aside가 한 번에 처리해 GPT·Claude를 오가며 프롬프트를 다듬을 필요가 없다."
+    },
+    {
+      "heading": "음성 모델 비교",
+      "body": "Dreamina는 Seed Audio 1.5, Seed Audio 1.0, Seed TTS 3.0을 제공한다. 가장 최근 모델인 Seed Audio 1.5가 인간다운 억양과 톤을 낸다."
+    },
+    {
+      "heading": "비용과 팁",
+      "body": "Dreamina CLI를 Claude Code와 연결해 쓸 수도 있고, 크레딧 효율이 좋은 점을 장점으로 꼽는다. 저해상도 먼저 생성하는 습관이 낭비를 줄인다."
+    }
+  ],
+  "quotes": [
+    "시청자도 눈치채지 못할 만큼 옷과 배경이 원본과 같다"
+  ]
+}
