@@ -1,5 +1,580 @@
 [
   {
+    "id": "ec35441d344226a9",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기",
+    "url": "https://news.hada.io/topic?id=39579&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-24T05:33:21+09:00",
+    "rawText": "MesmerTools의 무료 TTS 생성기는 브라우저에서 10가지 영어 목소리로 음성을 합성하며, 가입이 필요 없고 입력한 텍스트가 기기 밖으로 나가지 않음Kokoro-82M의 af_heart 목소리를 증류한 Paradee를 더 경량화한 Heart v4는 압축 모델이 405kB로, WebAssembly 엔진과 발음 변환기를 포함한 최초 다운로드 용량도 0.74MB개발자가 데스크톱 i7-14700K의 단일 스레드에서 Node로 시험 문장 200개를 합성한 결과, Heart v4의 속도는 실시간의 1,326배로 같은 조건에서 측정한 Paradee v1.1의 73.2배전용 엔진 pdn v3는 문장 전체를 합성…",
+    "summaryKo": "MesmerTools는 브라우저에서 영어 목소리 10종으로 TTS를 생성하며 입력 텍스트가 기기 밖으로 나가지 않는다. 405kB 압축 모델 Heart v4는 단일 스레드에서 실시간의 1,326배 속도를 보였다고 한다.",
+    "tags": [
+      "TTS",
+      "온디바이스",
+      "WebAssembly"
+    ],
+    "entities": [
+      "MesmerTools",
+      "Kokoro-82M"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "1ec3cfb844b9cf2e",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Show GN: Somewhere, 2AM - 수달이 되어 낯선 사람과 함께 쉬는 심야 마을 본문",
+    "url": "https://news.hada.io/topic?id=39578&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-24T05:12:25+09:00",
+    "rawText": "새벽 두 시, 누군가 곁에 있었으면 좋겠는데 말을 걸 기운은 없는 날이 있습니다. 그럴 때 다른 사람과 가만히 앉아 있을 수 있는 공간을 만들고 싶었습니다.Somewhere, 2AM은 수달이 되어 돌아다니는 작은 웹 마을입니다. 가입이나 설치 없이 PC와 모바일 브라우저에서 바로 들어갈 수 있습니다.마을에서 할 수 있는 일심야 목욕탕에서 빗소리를 들으며 옆자리 수달에게 귤을 띄워 보내기불가능한 우체국에서 편지 쓰기미술관에서 실제 미술 작품 감상하기2AM FM을 들으며 심야 고속도로 달리기친구와 포장마차에 들르고 사진관에…",
+    "summaryKo": "새벽 두 시에 낯선 사람과 말없이 함께 쉴 수 있는 웹 마을 Somewhere, 2AM을 소개한다. 수달이 되어 목욕탕·우체국·미술관 등을 돌아다니며, 가입이나 설치 없이 브라우저에서 바로 쓴다.",
+    "tags": [
+      "웹 서비스",
+      "커뮤니티"
+    ],
+    "entities": [
+      "Somewhere 2AM"
+    ],
+    "cats": [],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "75a3caa94b2d2385",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 앤트로픽 클로드 코드(Claude Code) 책임자 보리스 체르니(Boris Cherny)는 엔지니어링 과정에서 코드 리뷰와 변경 사항의 반영 여부 결정은 이미...",
+    "url": "https://www.threads.com/t/DhTb-SGAQQa",
+    "publishedAt": "Wed, 23 Dec 2026 20:00:42 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>앤트로픽 클로드 코드(Claude Code) 책임자 보리스 체르니(Boris Cherny)는 엔지니어링 과정에서 코드 리뷰와 변경 사항의 반영 여부 결정은 이미 완전히 자동화되었다고 밝혔습니다. 반면 새로운 아이디어를 내고 신기능을 만드는 일은 아직 자동화되지 않았으며, 모델이 가장 서툰 영역이자 그가 가장 즐거워하는 일로 남았습니다. 이제 엔지니어의 시간은 바로 이 창의적 영역에 집중됩니다. 체르니는 “요즘 앤트로픽에서 엔지니어 1명은 몇 년 전 엔지니어 10명이나 100명분의 일을 해낸다”며, 일부 워크플로우에서는 그 이상도 가능하다고 강조했습니다. 개인의 생산성이 계속 높아지면서 한 사람이 더 크고 도전적인 문제를 직접 책임지는 시대가 열리고 있습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/958843528_3032781940440163_5523544841381959068_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1ODcxMDcxNjQ4MjM4OTAxOA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F2a3JzX29XIn0%3D&amp;_nc_ohc=8908gvo2AnYQ7kNvwEPGQYd&amp;_nc_oc=Adrf6VZm6e1eDXmM-KMbqZEzAR9CA8vCEL19jCNyVyDpkcnOQ-mgiwIAWXjcbdXxMcM&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;_nc_gid=ezXPiJv50lPo49OrQC5yYw&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQXFLRFAnKmTLR4Q-W_dE0YyibE7D7MwbWB_DVr4TrRkaQ&amp;oe=6B320239\"><source src=\"https://scontent-lga3-1.cdninstagram.com/o1/v/t16/f2/m84/AQMBMZED5GW-NDdLU95zUx5ltEbtLjMEG9ZMvmYPMq4IRvIvf8DD4Ot4XawSO0fVOIh_fV7LirWvLhLpkrAWdQvspRgNsOeX90YzNZE.mp4?_nc_cat=101&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;_nc_ohc=dZu8ea_T0JkQ7kNvwE5y4lH&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDMxMTY1NjIxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6ODksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=459ea093a009c473&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9ENUZCQUU3MTkyRkM0MzM3OTkxQUYwOTYxODlBNTM2NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0RCOEEwMzQwQTIzQTQ2REU5RDlDNDA2M0MxNjM4OTIzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAhcf4pu_6PxUCKAJDMywXQFZyfvnbItEYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=ezXPiJv50lPo49OrQC5yYw&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_ct=FQQlAhUKAA&amp;_nc_enc=U_5oIytLUYq9y-eYn76wirGmxpRrzw5Z8eCxHomA0AHDUk35MXBi8Wfi1n5yOY1DGvgDiI6NOqCMTepimGam9MtlUJFAxl-y1ddQ6lDCg1_6GVhJUoX0SteY7s4&amp;oh=00_AQWPMiogoIOoB5PM2UxAPM6FeF9mrcVTG-Uy_AMaKTDJhw&amp;oe=6B2E1EFB\"></video></p>",
+    "summaryKo": "Claude Code 책임자 보리스 체르니는 앤트로픽에서 코드 리뷰와 변경 반영 결정은 이미 완전 자동화됐다고 밝혔다. 새 아이디어와 신기능 구상은 모델이 가장 서툰 영역이며, 엔지니어 1명이 몇 년 전 10~100명분의 일을 한다고 강조했다.",
+    "tags": [
+      "Claude Code",
+      "개발 자동화"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude Code",
+      "Boris Cherny"
+    ],
+    "cats": [
+      "코딩·개발",
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "c8f6910f96f9157e",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
+    "url": "https://news.hada.io/topic?id=39577&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-24T04:38:31+09:00",
+    "rawText": "AI가 화석연료 채굴 비용을 낮추고 경제 성장과 소비를 촉진하면서 발생하는 간접 배출량이 데이터센터 전력 소비에 따른 배출량을 넘어설 수 있음Nature Climate Change에 실린 연구에 따르면 기후 정책이 후퇴하는 최악의 시나리오에서는 향후 15년간 전 세계 온실가스 배출량이 최대 11% 증가할 수 있지만, 강력한 기후 정책을 시행하면 오히려 감소할 수 있음미국 일부 데이터센터가 전력망 용량 부족으로 도입하는 저효율 자체 가스 발전기는 전력망에서 전기를 공급받을 때보다 온실가스를 최소 50% 더 배출하는 것으로 추산됨화…",
+    "summaryKo": "Nature Climate Change 연구에 따르면 AI가 화석연료 채굴 비용을 낮추고 소비를 촉진하는 간접 배출이 데이터센터 전력 배출을 넘어설 수 있다. 기후 정책이 후퇴하는 최악의 경우 향후 15년간 전 세계 배출량이 최대 11% 늘 수 있다.",
+    "tags": [
+      "AI 기후영향",
+      "데이터센터"
+    ],
+    "entities": [
+      "Nature Climate Change"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "f606923d818e35fc",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진",
+    "url": "https://news.hada.io/topic?id=39576&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-24T04:35:30+09:00",
+    "rawText": "Inferrax는 Apple Silicon에서 MoE 모델의 가중치 중 필요한 부분만 메모리에 올려 디스크 용량이 46.55 GiB인 Mistral Large 5 95B-A7B를 실행하는 추론 전용 엔진토큰마다 각 레이어의 전문가 512개 중 10개만 활성화되는 특성을 이용해 필요한 전문가만 SSD에서 읽고 GPU 캐시 크기에 상한을 설정M5 Max 자체 벤치마크에서 MXFP4 양자화와 19 GiB 전문가 캐시를 적용한 결과, 최대 물리 메모리 사용량은 Apple MLX 전체 로딩 시 42.6 GiB에서 23.19 GiB로 감소같은 환경에서 MTP를 적용한 토큰 생성 속도는 초당 58.8개에서 91.1개…",
+    "summaryKo": "Inferrax는 Apple Silicon에서 MoE의 필요한 전문가만 SSD에서 읽어 95B 모델을 약 23GiB 통합 메모리로 돌리는 Rust·Metal 추론 엔진이다. M5 Max 자체 벤치에서 MLX 대비 메모리가 42.6→23.19GiB로 줄고 MTP 적용 시 속도는 58.8→91.1 tok/s가 됐다.",
+    "tags": [
+      "MoE",
+      "추론 엔진",
+      "Apple Silicon"
+    ],
+    "entities": [
+      "Inferrax",
+      "Mistral Large 5",
+      "MLX"
+    ],
+    "cats": [
+      "LLM·모델",
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "075b0afe7cc10875",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "발더스 게이트 II",
+    "url": "https://news.hada.io/topic?id=39575&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-24T03:43:30+09:00",
+    "rawText": "2000년작 Baldur’s Gate II는 복잡하고 글이 많은 컴퓨터 RPG를 다시 주류로 끌어올렸지만, 전작보다 더 많은 자유를 주려고 온갖 퀘스트를 채워 넣은 덕에 오히려 한가롭게 탐험할 여유는 줄어듦BioWare는 60명 규모의 팀으로 1년 반도 안 돼 이 게임을 완성했으며, 끝없이 불어나는 개발 범위를 감당하다 못해 팀원들이 반기를 들고 배급사까지 개입Final Fantasy VII에 자극받아 동료마다 저마다의 이야기를 부여하고 연애 선택지를 추가했는데, 특히 연애가 개발진의 예상을 뒤엎고 큰 인기를 끌어 이후 서구 컴퓨터 RPG의 관행을 바꿈…",
+    "summaryKo": "2000년작 발더스 게이트 II의 개발 뒷이야기를 다룬 글이다. BioWare 60명 팀이 1년 반 만에 끝없이 불어나는 범위를 감당하며 완성했고, 연애 요소가 예상 밖으로 인기를 끌었다. AI와는 직접 관련이 없다.",
+    "tags": [
+      "게임 개발"
+    ],
+    "entities": [
+      "BioWare",
+      "Baldur's Gate II"
+    ],
+    "cats": [],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "762af8ecaa8ee0d9",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Shellvetica, 폰트 안에서 실행되는 운영체제",
+    "url": "https://news.hada.io/topic?id=39574&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-24T03:40:30+09:00",
+    "rawText": "Shellvetica는 TrueType 글자 조형(shaping) 기능으로 폰트 안에서 실행되는 이식성 높은 유닉스 계열 운영체제폰트 파일 하나로 배포되며, 설치 후 텍스트 편집기에서 Shellvetica를 글꼴로 선택하면 사용 가능cut, grep으로 데이터를 처리하고 ed로 텍스트를 편집할 수 있으며, 파일과 디렉터리 권한도 유닉스 관례를 따름명령어 앞에 $ 를 붙이고 Enter 키 대신 공백과 역슬래시를 입력해 실행텍스트 편집기에 따라 세션이 20줄을 넘으면 메모리가 부족해질 수 있음폰트 안에서 돌아가는 유닉스 환경Shellvetica는 TrueType 글자…",
+    "summaryKo": "Shellvetica는 TrueType 글자 조형 기능을 이용해 폰트 파일 하나 안에서 돌아가는 유닉스 계열 운영체제다. 텍스트 편집기에서 글꼴로 선택하면 cut, grep, ed 등을 쓸 수 있다. 세션이 20줄을 넘으면 메모리가 부족해질 수 있다.",
+    "tags": [
+      "폰트",
+      "실험적 프로젝트"
+    ],
+    "entities": [
+      "Shellvetica"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "43df215a6941efd1",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "GLM-5.4 - Z.ai의 첫 루프 트랜스포머 기반 플래그십 모델 가중치 공개",
+    "url": "https://news.hada.io/topic?id=39573&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-24T03:37:30+09:00",
+    "rawText": "Z.ai가 GLM-5.4 가중치를 Hugging Face에 공개해 로컬 환경에서 직접 모델을 실행할 수 있음Z.ai의 플래그십 모델 중 처음으로 루프 트랜스포머(Loop Transformer) 아키텍처를 적용Z.ai는 GLM-5.4가 매개변수 2조~3조 개 규모의 모델과 견줄 만한 지능 수준에 도달했다고 평가코드를 기반으로 더 다양한 분야의 문제를 해결하는 ‘범용 코딩(Generalized Coding)’의 출발점으로 GLM-5.4를 제시SGLang, vLLM, TokenSpeed, Transformers 등 4개 프레임워크로 로컬 배포 지원루프 트랜스포머와 범용 코딩GLM-5.4는 Z.ai의 플래그십 모…",
+    "summaryKo": "Z.ai가 첫 루프 트랜스포머 기반 플래그십 GLM-5.4의 가중치를 Hugging Face에 공개했다. 2~3조 파라미터급 모델에 견줄 지능을 주장하며, SGLang·vLLM 등 4개 프레임워크로 로컬 배포를 지원한다.",
+    "tags": [
+      "루프 트랜스포머",
+      "오픈 웨이트",
+      "코딩"
+    ],
+    "entities": [
+      "Z.ai",
+      "GLM-5.4",
+      "Hugging Face"
+    ],
+    "cats": [
+      "LLM·모델",
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "cf4d6728a059801d",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 구글의 오픈소스 3D 인간 모델링 프로젝트 GNM이 GitHub에서 7,500개 이상의 스타를 기록하며 주목받고 있습니다. 일반 사진 한 장이나 영상으로...",
+    "url": "https://www.threads.com/t/DhTRmPxiEbg",
+    "publishedAt": "Wed, 23 Dec 2026 18:30:02 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>구글의 오픈소스 3D 인간 모델링 프로젝트 GNM이 GitHub에서 7,500개 이상의 스타를 기록하며 주목받고 있습니다. 일반 사진 한 장이나 영상으로부터 정교한 3D 머리 모델을 재구성할 수 있으며, 얼굴 표정과 머리의 움직임뿐만 아니라 안구, 치아, 혀까지 개별적으로 제어할 수 있는데요. 12월 17일에는 이미지와 영상 기반 3D 재구성 도구 GNM Prediction을, 21일에는 머리부터 신체와 손까지 통합한 전신 모델 GNM Body의 프리뷰를 공개했습니다. 특히 Apache 2.0 라이선스로 공개되어 상업적 활용도 가능하며, NumPy, JAX, PyTorch, TensorFlow를 모두 지원합니다. AI를 활용한 게임 캐릭터 개발이나 디지털 휴먼, 가상 인플루언서, XR 콘텐츠를 제작하시는 분들이라면 살펴보셔도 좋을 것 같네요.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/958111415_2370388010362469_3908484365675741738_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1ODY2NTA4NDI1ODg5NTU4NA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F2a3JzX29XIn0%3D&amp;_nc_ohc=99XaQMYjPDcQ7kNvwGxaHCI&amp;_nc_oc=AdrpqmqCtjTWvpoESjWGStA1njzZZr_ChJ9_y8zrfiNtKULcUpHaXo8RRL3z2F2opyg&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-2.cdninstagram.com&amp;_nc_gid=ezXPiJv50lPo49OrQC5yYw&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQV3IX4-OaZFAXrhlxui5_08Ar-IICG2BreuzAc1oiaSUQ&amp;oe=6B320AC0\"><source src=\"https://scontent-lga3-1.cdninstagram.com/o1/v/t16/f2/m84/AQOCFgEmyOpnuczIZmg5bP8t6LNNNfdScsDmbfM--4fk8hfDinudeFnYccal5ogeSsuiQxQjMyammdgmBdnBnrGwACOoadQEYeLkLI4.mp4?_nc_cat=105&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-lga3-1.cdninstagram.com&amp;_nc_ohc=aFBAX2BMCtoQ7kNvwHK2Sa0&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDM0MjE1MjExMTI4MzIsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=5e3a5da59847e7aa&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9FQkMyRDJCOTVBNTQ0MzlFQTY1OTBFNDkzOEEwMzQwNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzUyQjM4Nzg2RDE1NTQxMDhBQzY0MDcxRDdBNTM5NkI2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAvI-Ih4H7PxUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=ezXPiJv50lPo49OrQC5yYw&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_ct=FQQlAhUKAA&amp;_nc_enc=U-sBKb3iOebQZIoVEIRtKHHdfzrz3Q3GCqi2n6N28t0S8rJYFl0dMAivQu4-bkoXt6FSeP7RaiEs85XGdIZrqwSpp_KdUYM_UupAI3rDbwexpX3zQtyjjGREK1I&amp;oh=00_AQV93n704Zw88OMEKS_lm-txpGS2Z9GqPbx-mJtCvErf9A&amp;oe=6B2E092B\"></video></p>",
+    "summaryKo": "구글의 오픈소스 3D 인간 모델링 프로젝트 GNM이 GitHub 스타 7,500개를 넘겼다. 사진 한 장이나 영상으로 눈·치아·혀까지 제어 가능한 3D 머리를 복원하며, 12월 21일 전신 모델 GNM Body 프리뷰도 나왔다. Apache 2.0 라이선스다.",
+    "tags": [
+      "3D 복원",
+      "오픈소스"
+    ],
+    "entities": [
+      "Google",
+      "GNM"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "851e8491441d5f40",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Anthropic, Claude 5.6부터 JSON 스키마 준수를 보장하지 않고 실패한 응답에도 과금한다고 발표",
+    "url": "https://news.hada.io/topic?id=39572&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-24T02:37:27+09:00",
+    "rawText": "Anthropic이 Claude 5.6부터 API의 구조화 출력 기능에서 지정한 JSON 스키마 준수 보장을 철회함Anthropic API를 직접 호출하면 스키마를 지키지 못해도 요청은 성공으로 처리되며, 공식 SDK가 자동으로 재시도하지 않아 앱에서 응답마다 실패 여부를 확인해야 함스키마를 지키지 못한 응답에도 요금이 부과되며, Claude가 JSON 출력이나 도구 호출 전에 생성했지만 API로 반환하지 않은 텍스트에도 요금이 부과될 수 있음반환되지 않는 토큰도 응답 한도에 포함돼 Anthropic은 출력이 중간에 잘리지 않도록 max_tokens를 기존의 약 …",
+    "summaryKo": "Anthropic이 Claude 5.6부터 구조화 출력의 JSON 스키마 준수 보장을 철회하고, 스키마를 어긴 응답에도 과금한다고 발표했다는 내용이다. SDK가 자동 재시도하지 않아 앱에서 실패를 직접 확인해야 하며 max_tokens 여유를 더 잡도록 권고된다.",
+    "tags": [
+      "구조화 출력",
+      "API 정책"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude 5.6"
+    ],
+    "cats": [
+      "LLM·모델",
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "5ed7b1e210195b24",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 구글 크리에이티브 랩이 AI 에이전트의 음악적 추론과 제작 능력을 향상시키기 위한 Agent Skills를 오픈소스로 공개했습니다. 음악 이론, 악보 ...",
+    "url": "https://www.threads.com/t/DhTHZw8jpK2",
+    "publishedAt": "Wed, 23 Dec 2026 17:00:57 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>구글 크리에이티브 랩이 AI 에이전트의 음악적 추론과 제작 능력을 향상시키기 위한 Agent Skills를 오픈소스로 공개했습니다. 음악 이론, 악보 작성, MIDI 처리, 편곡, 웹 오디오 등 다양한 음악 관련 작업을 지원하는데요. Gemini와 대화하며 음악 이론을 배우고 실제 연주를 들어보거나, 실시간으로 반응하는 신디사이저, 지휘할 수 있는 3D 합창단, 피아노·베이스·드럼으로 구성된 인터랙티브 재즈 공연 등의 활용 사례도 공개했습니다. AI 에이전트로 음악 관련 애플리케이션이나 인터랙티브 콘텐츠를 제작하시는 분들이라면 활용해 보셔도 좋을 것 같네요.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/958232841_1477564370614019_4081765943647514072_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1ODYyMDI0NjA1OTAyOTE3NA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F2a3JzX29XIn0%3D&amp;_nc_ohc=vkg3OKPgAPkQ7kNvwHxJwUe&amp;_nc_oc=AdpeUj79Ed-5hoBm8glNS3g3bo0rhzIypOaVW2AH3ze20K0bNAJXuRBEFgPdvB2eMpA&amp;_nc_zt=23&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;_nc_gid=ezXPiJv50lPo49OrQC5yYw&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQVgO5SDYsio2e4crXBv6DU8coZ46RBLsfldwtl7mAJADg&amp;oe=6B3213C8\"><source src=\"https://scontent-lga3-3.cdninstagram.com/o1/v/t16/f2/m84/AQMR3eCHtdsdnolVYmyvCWJA3CpRKhP1JNmuBbZLlA9VC4DKPEJ_yBOzm6fMN7uwod6ECXxO6BT-pEKgHtUDqXAcfXl8F-BENfPOeCI.mp4?_nc_cat=107&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-lga3-3.cdninstagram.com&amp;_nc_ohc=k0wRWWS2yCQQ7kNvwHMd4CV&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDM2MDIwMTkxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=f38e107ce63fbdf&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC84QTIzRTY0MjA2RTc0QjEwQTU0Q0JEMDE1QThBNDExQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZBNDY4QzM1Mjc2QjRENUJBODQxRTM4NTc5RTQwMzBGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA3rbwx4v7PxUCKAJDMywXQFA0GJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=ezXPiJv50lPo49OrQC5yYw&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_ct=FQQlAhUKAA&amp;_nc_enc=UzS0k7ajJSt5U3rdsD5orO0zHpS-Uz5QucOF5TpVmjXDxNPhxUuMbY2cAz6dCJTPgO-vJ0TIHXXnMQsEcoPHQ1bt6DsCQwZoNj-SUDfkEZ2Mg76MTuE8M9Zah3g&amp;oh=00_AQW8bL0YuzMacNcFJjg31raF-JrZWWf_HEYskyRuVZIT8g&amp;oe=6B2E2F41\"></video></p>",
+    "summaryKo": "구글 크리에이티브 랩이 AI 에이전트의 음악 추론·제작 능력을 높이는 Agent Skills를 오픈소스로 공개했다. 음악 이론, 악보, MIDI, 편곡, 웹 오디오를 지원하며 3D 합창단·재즈 트리오 같은 데모가 함께 나왔다.",
+    "tags": [
+      "Agent Skills",
+      "음악 AI"
+    ],
+    "entities": [
+      "Google Creative Lab",
+      "Gemini"
+    ],
+    "cats": [
+      "에이전트",
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "a04b944b7d212d5a",
+    "sourceType": "news",
+    "source": "MIT Tech Review AI",
+    "title": "See the data behind our investigation of deaths at the border",
+    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "rawText": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;",
+    "summaryKo": "MIT Technology Review가 미-멕시코 국경 사망 사건 조사에 사용한 데이터를 공개해 누구나 분석할 수 있게 했다. 첨단 감시기술이 배치된 국경에서 사람들이 숨지는 이유를 추적한 탐사보도의 후속 자료다.",
+    "tags": [
+      "감시기술",
+      "데이터 공개"
+    ],
+    "entities": [
+      "MIT Technology Review"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "77dd9fc472c29988",
+    "sourceType": "news",
+    "source": "MIT Tech Review AI",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "rawText": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
+    "summaryKo": "국경에서 이주민이 숨졌을 때 연방 감시 영상이 사망 경위를 밝힐 수 있지만 지역 수사기관은 이를 받지 못한다는 MIT Technology Review 탐사보도다. 아들을 잃은 아버지 사례를 통해 감시기술 운영과 책임 공백 문제를 짚는다.",
+    "tags": [
+      "감시기술",
+      "국경"
+    ],
+    "entities": [
+      "MIT Technology Review",
+      "Border Patrol"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "cf00dd88ab66a016",
+    "sourceType": "youtube",
+    "source": "개발동생",
+    "title": "AI 직원들 3D 사무실 만들어 줌 | Tripo AI + Astra 6.3",
+    "url": "https://www.youtube.com/watch?v=rP4oU73NXXc",
+    "publishedAt": "2026-12-23T11:00:21+00:00",
+    "rawText": "AI 직원들 3D 사무실 만들어 줌 | Tripo AI + Astra 6.3",
+    "videoId": "rP4oU73NXXc",
+    "summaryKo": "코딩 에이전트들이 직원으로 등장하는 3D 가상 사무실을 GPT 6.3 Astra와 Tripo AI로 만든 과정을 보여준다. Astra는 공간·로직은 잘 짜지만 캐릭터 외형·동작은 부족해, Tripo의 이미지→3D·자동 리깅·MCP 연동이 가장 좋았다고 평한다.",
+    "tags": [
+      "3D 생성",
+      "에이전트"
+    ],
+    "entities": [
+      "Tripo AI",
+      "GPT-6.3 Astra",
+      "Codex"
+    ],
+    "cats": [
+      "멀티모달",
+      "에이전트",
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "be79d4f58bdd2792",
+    "sourceType": "youtube",
+    "source": "Jay Choi | 인디해커 라이프",
+    "title": "OpenBot 완벽 가이드 (Grok Bot 무료 대안)",
+    "url": "https://www.youtube.com/watch?v=f0Zk_XBsu6o",
+    "publishedAt": "2026-12-23T10:00:16+00:00",
+    "rawText": "OpenBot 완벽 가이드 (Grok Bot 무료 대안)",
+    "videoId": "f0Zk_XBsu6o",
+    "summaryKo": "Grok Bot의 무료 대안 OpenBot으로 에이전트 팀을 만들고 VPS에 세팅하는 과정을 안내한다. 무료 모델이나 기존 구독을 연결하면 추가 비용이 없고 휴대폰으로도 작업을 시킬 수 있지만, 무료 모델은 복잡한 작업에서 성능이 떨어진다.",
+    "tags": [
+      "에이전트 팀",
+      "VPS",
+      "셀프호스팅"
+    ],
+    "entities": [
+      "OpenBot",
+      "Grok Bot",
+      "Hostinger"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "7e525bfa3e408f43",
+    "sourceType": "youtube",
+    "source": "신영선의 AI탐구",
+    "title": "인생이 바뀔 수도 있는 클로드 깃허브 저장소 20개 #ai #claude #github",
+    "url": "https://www.youtube.com/shorts/4sO8MRMvbXA",
+    "publishedAt": "2026-12-23T09:05:20+00:00",
+    "rawText": "인생이 바뀔 수도 있는 클로드 깃허브 저장소 20개 #ai #claude #github",
+    "videoId": "",
+    "summaryKo": "클로드 관련 GitHub 저장소 20개를 소개하는 쇼츠로 보인다. 자막이 없어 제목·해시태그만으로 요약했다.",
+    "tags": [
+      "Claude",
+      "GitHub"
+    ],
+    "entities": [
+      "Claude",
+      "GitHub"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "52a20f7dd895fbca",
+    "sourceType": "youtube",
+    "source": "시민개발자 구씨",
+    "title": "GPT 라이브 1.2 출시! 챗GPT 쓰는 법이 이렇게 바뀝니다",
+    "url": "https://www.youtube.com/watch?v=ES2uo-yEm2Y",
+    "publishedAt": "2026-12-23T09:00:20+00:00",
+    "rawText": "GPT 라이브 1.2 출시! 챗GPT 쓰는 법이 이렇게 바뀝니다",
+    "videoId": "ES2uo-yEm2Y",
+    "summaryKo": "OpenAI의 ChatGPT 음성 모델 GPT Live 1.2를 여러 용도로 시험한 영상이다. 말하는 중에도 화면을 보는 풀 듀플렉스, 배경 소음 속 인식 개선(60→94점)이 특징이며 모바일 앱 Plus/Pro에서 쓴다. 금액·연락처 등은 직접 확인하라고 권한다.",
+    "tags": [
+      "음성 모델",
+      "풀 듀플렉스",
+      "멀티모달"
+    ],
+    "entities": [
+      "OpenAI",
+      "ChatGPT",
+      "GPT Live 1.2"
+    ],
+    "cats": [
+      "LLM·모델",
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "2843185049545610",
+    "sourceType": "pharma",
+    "source": "약사공론",
+    "title": "AI가 답할 때, 약사는 묻는다",
+    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551842",
+    "publishedAt": "2026-12-23 12:05:00",
+    "rawText": "\"지금 감기인데, 어떤 약이 적합해?\"\"더 이상 콧물 안 나는데 이 약 계속 먹어야 해?\"이제 이런 질문을 약사에게 하기 전 생성형 인공지능(AI)에 먼저 던지는 소비자들이 늘고 있다. AI의 대답을 참고하는 데서 그치지 않고 처방약을 임의로 중단하거나 변경했다는 응답도 조사에서 확인됐다.한국소비자원이 지난달 19일 발표한 실태조사에 따르면, 최근 1년 이내 AI를 활용해 의약품 및 건강기능식품을 구매·복용한 경험이 있는 성인 500명 중 22.0%(110명)는 AI 정보를 바탕으로 전문가와 상담하지 않은 채 복용 중이던 처방약을",
+    "summaryKo": "한국소비자원 조사에서 AI로 의약품·건기식 정보를 얻은 성인 500명 중 22%가 전문가 상담 없이 복용 중이던 처방약을 임의로 중단·변경했다. 약사 상담 전에 생성형 AI에 먼저 묻는 소비자가 늘면서 약사의 역할이 다시 강조된다.",
+    "tags": [
+      "AI 의약정보",
+      "소비자 안전"
+    ],
+    "entities": [
+      "한국소비자원"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "5a6ee9f970c02377",
+    "sourceType": "pharma",
+    "source": "약사공론",
+    "title": "홍승권 심평원장 \"사후 삭감중심 심사 바꾼다\"…AI·자율예방 체계로 전환",
+    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551960",
+    "publishedAt": "2026-12-23 11:48:43",
+    "rawText": "건강보험심사평가원이 사후 삭감 중심의 진료비 심사체계를 인공지능(AI)과 데이터 기반의 자율·사전예방 중심으로 전환한다.의료기관의 진료 자율성은 존중하면서 사전 정보 제공과 맞춤형 중재를 강화하고, 의료계와의 소통을 통해 심사기준의 합리성과 수용성을 높인다는 구상이다.건강보험심사평가원(원장 홍승권)은 진료비 심사체계의 효율적 운영을 위한 '2027년 심사발전계획'을 수립하고, 의료계 및 전문가와 적극적인 소통을 바탕으로 신뢰받는 심사체계 구축에 나선다고 23일 밝혔다.이번 계획은 심평원의 중장기 경영목표(2027~2031)에 담긴",
+    "summaryKo": "심평원이 2027년 심사발전계획에서 사후 삭감 중심 진료비 심사를 AI·데이터 기반의 자율·사전예방 체계로 바꾸겠다고 밝혔다. 의료기관에 사전 정보 제공과 맞춤형 중재를 강화하고 심사기준 수용성을 높이는 방향이다.",
+    "tags": [
+      "심사 AI",
+      "의료 정책"
+    ],
+    "entities": [
+      "심평원"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "10a5737467e4520a",
+    "sourceType": "youtube",
+    "source": "AUTOP 오톱",
+    "title": "맥북 vs 갤럭시북 AI 기능 비교! 진짜 일을 시켜보면 어떨까요?",
+    "url": "https://www.youtube.com/watch?v=WdswL1m6SmY",
+    "publishedAt": "2026-12-23T02:00:11+00:00",
+    "rawText": "맥북 vs 갤럭시북 AI 기능 비교! 진짜 일을 시켜보면 어떨까요?",
+    "videoId": "WdswL1m6SmY",
+    "summaryKo": "AUTOP 오톱이 맥북과 갤럭시북의 AI 기능을 직접 써 비교했다. 파일 찾기·문장 수정 등을 시험한 결과 ChatGPT 등 기존 도구 대비 노트북을 새로 살 만큼의 차이는 못 느꼈으며, 구매 시 성능·배터리를 먼저 보겠다는 결론이다.",
+    "tags": [
+      "AI 노트북",
+      "Apple Intelligence"
+    ],
+    "entities": [
+      "MacBook",
+      "Galaxy Book",
+      "Siri",
+      "Copilot"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "7f4d7c09a60fd560",
+    "sourceType": "youtube",
+    "source": "AUTOP 오톱",
+    "title": "AI 녹음기 써보고 가장 아쉬웠던 점 | 세컨드브레인 노트 솔직 후기",
+    "url": "https://www.youtube.com/shorts/dwJklARYQvk",
+    "publishedAt": "2026-12-23T01:00:19+00:00",
+    "rawText": "AI 녹음기 써보고 가장 아쉬웠던 점 | 세컨드브레인 노트 솔직 후기",
+    "videoId": "",
+    "summaryKo": "AI 녹음기는 회의를 정리·기억해 주지만 일정 등록이나 이메일·PPT 작성 같은 실제 업무 실행으로 자동 이어지지 않아 아쉽다는 후기다. 아직은 AI 비서보다 기록을 활용하는 도구에 가깝다고 평한다.",
+    "tags": [
+      "AI 녹음기",
+      "업무 자동화"
+    ],
+    "entities": [
+      "AUTOP"
+    ],
+    "cats": [
+      "에이전트"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "ac6c9b49de0aa5c6",
+    "sourceType": "pharma",
+    "source": "약사공론",
+    "title": "유료 AI라도 처방전 입력 금물…서울시약, '약국 AI 행동강령' 발간",
+    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551939",
+    "publishedAt": "2026-12-23 09:10:57",
+    "rawText": "약국에서 인공지능(AI)을 활용할 때 소비자용 유료 서비스를 이용하거나 '학습 끄기' 기능을 설정했더라도 보안과 계약이 확인되지 않은 일반 AI에는 처방전과 약봉투를 입력해선 안 된다. 조제·청구 업무에 사용하는 PC와 일반 AI를 활용하는 PC도 분리해 운영하는 것이 권고된다.서울특별시약사회(회장 김위학) 정보통신위원회(이사 조영휘)와 홍보위원회(이사 현경민)는 약국 현장에서 AI를 안전하게 활용하기 위한 기준을 담은 '약국 AI 행동강령'을 발간했다고 밝혔다.이번 행동강령은 약국 현장에서 AI 활용이 늘어남에 따라 환자 개인정보",
+    "summaryKo": "서울시약사회가 '약국 AI 행동강령'을 발간했다. 유료 AI나 학습 끄기 설정을 했더라도 보안·계약이 확인되지 않은 AI에는 처방전·약봉투를 입력하지 말고, 조제·청구용 PC와 일반 AI용 PC를 분리하도록 권고한다.",
+    "tags": [
+      "AI 행동강령",
+      "개인정보"
+    ],
+    "entities": [
+      "서울시약사회"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "7c825765ca7384c2",
+    "sourceType": "news",
+    "source": "OpenAI",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "rawText": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "summaryKo": "OpenAI가 아티스트가 AI로 완전히 편집 가능한 애니메이션을 만들고 다듬는 방법을 미리 보여주는 글을 공개했다. 생성 결과를 고정 영상이 아닌 편집 가능한 형태로 다루는 점이 핵심이다.",
+    "tags": [
+      "애니메이션",
+      "생성형 AI"
+    ],
+    "entities": [
+      "OpenAI"
+    ],
+    "cats": [
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
+    "id": "181bcb9a1bbde770",
+    "sourceType": "pharma",
+    "source": "데일리팜",
+    "title": "서울시약, '약국 AI 행동강령' 발간…환자정보 보호 원칙 제시",
+    "url": "https://www.dailypharm.com/user/news/346064",
+    "publishedAt": "2026-12-23",
+    "rawText": "서울시약, '약국 AI 행동강령' 발간…환자정보 보호 원칙 제시",
+    "summaryKo": "서울시약사회가 환자정보 보호 원칙을 담은 '약국 AI 행동강령'을 발간했다는 기사다. 제목 외 본문 정보가 없어 제목 기준으로 요약했다.",
+    "tags": [
+      "AI 행동강령",
+      "개인정보"
+    ],
+    "entities": [
+      "서울시약사회"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-23T21:03:02.057Z"
+  },
+  {
     "id": "fd768aee02cb2314",
     "sourceType": "news",
     "source": "Threads",
@@ -4239,534 +4814,5 @@
     ],
     "summaryStatus": "ok",
     "fetchedAt": "2026-12-16T21:04:39.885Z"
-  },
-  {
-    "id": "9b2394e590dbdec1",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "공동연구에서 국내 사업화까지, JW·엑스탈파이 협력 확대",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551506",
-    "publishedAt": "2026-12-16 11:23:00",
-    "rawText": "JW홀딩스는 과학 연구 분야 AI 선도기업 엑스탈파이(XtalPi)와 자율실험실 시스템 국내 독점 판매 계약을 체결했다고 16일 밝혔다.JW홀딩스는 5년간 엑스탈파이의 자율실험실 시스템과 통합 분석 기기, AI 소프트웨어의 국내 영업과 유통을 담당한다. 사업 대상은 제약·바이오를 비롯해 화합물 합성·분석이 필요한 산업 전반이다. 특히 배터리 소재와 기능성 화학소재 등 화학·신소재 분야를 핵심 시장으로 삼는다.피지컬 AI(Physical AI)는 AI가 정보를 분석·예측하는 데 그치지 않고 로봇과 자동화 시스템으로 실제 작업까지 수행",
-    "summaryKo": "JW홀딩스가 AI 과학 기업 엑스탈파이와 자율실험실 시스템 국내 독점 판매 계약을 5년간 체결했다. 제약·바이오는 물론 배터리·화학 소재 분야의 피지컬 AI 시장을 노린다.",
-    "tags": [
-      "피지컬 AI",
-      "자율실험실"
-    ],
-    "entities": [
-      "JW홀딩스",
-      "XtalPi"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-16T21:04:39.885Z"
-  },
-  {
-    "id": "dec341f163355697",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "차의학연구원, 세포·유전자치료제 상용화 위한 연구개발 전략 제시",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551516",
-    "publishedAt": "2026-12-16 10:58:00",
-    "rawText": "차병원·차바이오그룹의 차의학연구원(CHARI)이 혁신 치료제 개발과 함께 글로벌 상용화를 위한 청사진을 제시했다. 차의학연구원은 지난 9일 분당차병원에서 개최된 ‘2026 Progress Workshop’에서는 세포·유전자치료제(CGT), AI 기반 신약개발, 난치성 질환 치료제 등 주요 분야의 연구 성과와 2027년 사업 추진 전략이 발표됐다. 차의학연구원은 줄기세포와 면역세포, 세포·유전자치료제, 신약개발 등 바이오 분야의 핵심 연구인력과 기술력이 집결된 차병원·차바이오그룹의 전문 연구기관이다. 오랜 기간 차병원이 축적해 온 생",
-    "summaryKo": "차의학연구원이 '2026 Progress Workshop'에서 세포·유전자치료제와 AI 기반 신약개발의 연구 성과와 2027년 사업 전략을 발표했다. 글로벌 상용화를 위한 청사진을 제시했다.",
-    "tags": [
-      "세포유전자치료제",
-      "AI 신약개발"
-    ],
-    "entities": [
-      "차의학연구원",
-      "차바이오그룹"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-16T21:04:39.885Z"
-  },
-  {
-    "id": "0fa51f8dc64e7001",
-    "sourceType": "youtube",
-    "source": "AUTOP 오톱",
-    "title": "AI 영상 첫 장면, 프롬프트에 이 3가지는 꼭 넣으세요 | 힉스필드",
-    "url": "https://www.youtube.com/shorts/tg0LtFGYk4I",
-    "publishedAt": "2026-12-16T01:00:18+00:00",
-    "rawText": "AI 영상 첫 장면, 프롬프트에 이 3가지는 꼭 넣으세요 | 힉스필드",
-    "videoId": "",
-    "summaryKo": "이미지를 먼저 생성한 뒤 그 이미지로 영상을 만드는 방식에서 첫 장면 프롬프트에 대상·배경·분위기를 넣으라는 팁이다. 결과를 확인하고 프롬프트를 고쳐 다시 만들면 된다.",
-    "tags": [
-      "이미지-투-비디오",
-      "프롬프트"
-    ],
-    "entities": [
-      "Higgsfield"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-16T21:04:39.885Z"
-  },
-  {
-    "id": "b9e09e746230010f",
-    "sourceType": "news",
-    "source": "OpenAI",
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
-    "rawText": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-    "summaryKo": "도이치텔레콤이 OpenAI 모델과 Codex로 통화 중 실시간 AI 번역 기능을 구축한 사례다. 언어 장벽을 허물고 혁신 속도를 높였다는 고객 스토리다.",
-    "tags": [
-      "실시간 번역",
-      "Codex"
-    ],
-    "entities": [
-      "Deutsche Telekom",
-      "OpenAI",
-      "Codex"
-    ],
-    "cats": [
-      "기업·정책",
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-16T21:04:39.885Z"
-  },
-  {
-    "id": "620dd4cd8a62a45f",
-    "sourceType": "news",
-    "source": "OpenAI",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
-    "rawText": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-    "summaryKo": "Brex가 애플리케이션 보안 분야에서 OpenAI의 Daybreak을 시험 중이다. 신뢰·보안 책임자가 초기 검토 과정에서 엔지니어들이 알림 우선순위를 정하며 배운 점을 공유한다.",
-    "tags": [
-      "보안",
-      "AppSec"
-    ],
-    "entities": [
-      "Brex",
-      "OpenAI",
-      "Daybreak"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-16T21:04:39.885Z"
-  },
-  {
-    "id": "cf141fdc12f8c7b1",
-    "sourceType": "news",
-    "source": "Anthropic News",
-    "title": "Advancing the Model Hardware Standard with Arm",
-    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
-    "rawText": "<div class=\"\"><article class=\"EaEYjq_Article\" style=\"opacity:1\"><span hidden=\"\"></span><div class=\"f4L05W_Bar\" data-placement=\"row\" data-chapter-bar=\"true\"><div data-orientation=\"vertical\" data-hidden=\"true\" class=\"otSNYa_Accordion\"><div data-orientation=\"vertical\" data-hidden=\"\" data-index=\"-1\" data-closed=\"\" class=\"otSNYa_Item\"></div></div></div><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\" data-article-body=\"true\" data-theme=\"ivory\"><p class=\"PA4F1q_reading-column post-text\">For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the <a href=\"https://www.anthropic.com/news/model-hardware-standard-research-preview\">Model Hardware Standard</a> (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS.</p><h2 class=\"tOQyXa_headline-4 PA4F1q_reading-column post-heading\" data-component=\"Headline\" id=\"making-physical-devices-accessible-to-ai-agents\">Making physical devices accessible to AI agents</h2><p class=\"PA4F1q_reading-column post-text\">MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let AI agents connect to and operate their equipment.</p><p class=\"PA4F1q_reading-column post-text\">Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm’s work also extends to devices with limited memory and power. For example, MHS can run on the chip inside a temperature sensor so an agent can take readings without needing a separate computer to relay them.</p><h2 class=\"tOQyXa_headline-4 PA4F1q_reading-column post-heading\" data-component=\"Headline\" id=\"expanding-the-types-of-devices-agents-can-operate\">Expanding the types of devices agents can operate</h2><p class=\"PA4F1q_reading-column post-text\">Over the past several months, Anthropic and Arm have been working with hardware vendors and cloud providers to integrate MHS into their products. Here are a few examples:</p><ul class=\"PA4F1q_reading-column text-body-1-serif post-text\"><li><strong>Chips:</strong> Infineon is making its chips compatible with MHS, and NXP Semiconductors is exploring how to build the standard into the AI software it provides to device makers.</li><li><strong>Robots:</strong> Universal Robots, a maker of collaborative robot arms used in factories, has used MHS to let AI agents program its robots, with each robot’s own safety limits in place. It is working toward making MHS available in the software its customers use to run their robots.</li><li><strong>Cloud computing:</strong> AWS is adding MHS support to Strands Agents, its open-source toolkit for building AI agents, so businesses can connect their agents to robots and factory machines. Oracle is exploring how MHS could let agents running on its cloud platform coordinate robots in data centers and automated labs.</li></ul><p class=\"PA4F1q_reading-column post-text\">To get a sense of what agents can do with MHS, read our <a href=\"https://www.anthropic.com/physical-ai\">case studies</a>, where researchers share how they worked with Claude on projects in fields such as drug discovery, neuroscience, and quantum computing. You can also learn about the companies bringing MHS to their products in <a id=\"base-ui-_R_3sgrninpfiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard\">Arm’s announcement</a>.</p><h2 class=\"tOQyXa_headline-4 PA4F1q_reading-column post-heading\" data-component=\"Headline\" id=\"going-forward\">Going forward</h2><p class=\"PA4F1q_reading-column post-text\">During the research preview, we’re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents. We’ll have more to share soon.</p></div></div></article></div><!--$--><!--/$-->",
-    "summaryKo": "Anthropic이 Arm, HHMI Janelia와 함께 AI 에이전트가 물리 장비를 안전하게 조작하도록 하는 Model Hardware Standard(MHS)를 센서·로봇 등으로 확장한다. Infineon, Universal Robots, AWS Strands Agents 등이 도입에 나섰고 오픈소스 공개도 준비 중이다.",
-    "tags": [
-      "Physical AI",
-      "MHS",
-      "에이전트"
-    ],
-    "entities": [
-      "Anthropic",
-      "Arm",
-      "AWS",
-      "Universal Robots",
-      "Infineon"
-    ],
-    "cats": [
-      "에이전트",
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-16T21:04:39.885Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "9c69c82e2ceba053",
-    "sourceType": "pharma",
-    "source": "데일리팜",
-    "title": "\"데이터 협력이 국가 경쟁력\"…K-멜로디, AI 사업화 속도",
-    "url": "https://www.dailypharm.com/user/news/345810",
-    "publishedAt": "2026-12-16",
-    "rawText": "\"데이터 협력이 국가 경쟁력\"…K-멜로디, AI 사업화 속도",
-    "summaryKo": "K-멜로디 사업과 관련해 데이터 협력이 국가 경쟁력이라는 취지로 AI 사업화에 속도를 낸다는 기사다. 제목 기반 요약이다.",
-    "tags": [
-      "제약 데이터",
-      "AI 사업화"
-    ],
-    "entities": [
-      "K-멜로디"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-16T21:04:39.885Z"
-  },
-  {
-    "id": "52d2073ac9570d6b",
-    "sourceType": "pharma",
-    "source": "데일리팜",
-    "title": "출하량 30% 늘고 인력은 3분의 1…일본 유통거인의 AI 전략",
-    "url": "https://www.dailypharm.com/user/news/345738",
-    "publishedAt": "2026-12-16",
-    "rawText": "출하량 30% 늘고 인력은 3분의 1…일본 유통거인의 AI 전략",
-    "summaryKo": "일본 의약품 유통 대기업이 AI로 출하량을 30% 늘리면서 인력은 3분의 1로 줄인 사례를 소개하는 기사다. 제목 기반 요약이다.",
-    "tags": [
-      "물류 자동화",
-      "의약품 유통"
-    ],
-    "entities": [],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-16T21:04:39.885Z"
-  },
-  {
-    "id": "0398b21a8923755e",
-    "sourceType": "pharma",
-    "source": "데일리팜",
-    "title": "심평원, AI가 읽는 심사기준 첫 공개...내년부터 확대",
-    "url": "https://www.dailypharm.com/user/news/345794",
-    "publishedAt": "2026-12-16",
-    "rawText": "심평원, AI가 읽는 심사기준 첫 공개...내년부터 확대",
-    "summaryKo": "심평원이 AI가 읽을 수 있는 심사기준을 처음 공개하고 내년부터 확대한다는 기사다. 제목 기반 요약이다.",
-    "tags": [
-      "심사 자동화",
-      "AI"
-    ],
-    "entities": [
-      "심평원"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-16T21:04:39.885Z"
-  },
-  {
-    "id": "7c7581ae17ccf07f",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "영업이익률 1%대…日 의약품 유통의 생존전략은?",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551464",
-    "publishedAt": "2026-12-16 05:51:00",
-    "rawText": "일본 의약품 유통업계가 매년 반복되는 약가인하로 1%대 영업이익률에 머물면서 수익성 확보에 고심하고 있다. 의약품 유통마진은 줄어드는 반면 인건비와 물류비 부담은 커지면서 대형 유통업체들도 비용 절감과 신규 수익원 확보에 나서고 있다.일본 4대 의약품 유통기업 중 하나인 스즈켄(Suzuken)은 로봇과 인공지능(AI)을 활용한 물류 자동화로 유통 비용을 줄이는 한편 제약사 위탁 물류와 의료기관 의약품 관리, 유통 데이터 사업 등으로 수익원을 다변화하고 있다.지난 2024년 4월 가동을 시작한 스즈켄의 수도권 물류센터가 대표적인 사례",
-    "summaryKo": "일본 의약품 유통업계가 매년 약가 인하로 영업이익률 1%대에 머물고 있다. 스즈켄은 로봇·AI 물류 자동화와 위탁 물류, 데이터 사업으로 수익원을 다변화한다.",
-    "tags": [
-      "물류 자동화",
-      "의약품 유통"
-    ],
-    "entities": [
-      "Suzuken"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "6aae9a83aecdaa44",
-    "sourceType": "pharma",
-    "source": "약사공론",
-    "title": "\"학문 간 융합과 국제교류로 약학의 발전 가능성 넓혀야\"",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551463",
-    "publishedAt": "2026-12-16 05:51:00",
-    "rawText": "\"우리나라 약학은 세계적인 흐름에 맞춰 나갈 수 있는 여건들이 굉장히 많이 갖춰져 있다고 봅니다.\"대한약학회 창립 80주년을 맞아 2년간의 임기를 마무리하는 김형식 대한약학회장은 국내 약학의 성장 가능성에 대한 기대와 함께 학회의 발전 방향을 제시했다.김 회장은 국내에서 80년의 역사를 가진 학회가 많지 않다는 점에서 대한약학회의 역사에 의미를 부여했다. 특히 인공지능(AI) 등 첨단기술이 신약개발에 활용되면서 약학의 발전 가능성도 더욱 높아질 것으로 전망했다.젊은 연구인력의 유입도 긍정적인 변화로 꼽았다. 선배 연구자들이 마련한",
-    "summaryKo": "대한약학회 80주년을 맞아 김형식 회장은 학문 간 융합과 국제교류로 약학 발전 가능성을 넓혀야 한다고 밝혔다. AI 등 첨단기술이 신약개발에 쓰이며 가능성이 커질 것으로 전망했다.",
-    "tags": [
-      "약학",
-      "신약개발"
-    ],
-    "entities": [
-      "대한약학회"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "e677edfe86fd6c82",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 풀영상 : https://www.youtube.com/watch?v=AMhMZsPBm-g",
-    "url": "https://www.threads.com/t/Dg-1rGkjxaS",
-    "publishedAt": "Tue, 15 Dec 2026 20:01:14 GMT",
-    "rawText": "<p><strong>@choi.openai</strong> ↩️:</p><p>풀영상 : https://www.youtube.com/watch?v=AMhMZsPBm-g</p><p></p>",
-    "summaryKo": "@choi.openai가 YouTube 풀영상 링크를 공유한 Threads 글로, 본문 정보가 링크뿐이라 내용 파악이 제한적이다.",
-    "tags": [
-      "SNS"
-    ],
-    "entities": [],
-    "cats": [],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "e4cd39c5c4a5d69d",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 빌 게이츠(Bill Gates)는 미국의 AI 혁명이 소수의 민간 리더들에게 주도되고 있는 현실을 짚으며, 향후 역사책이 이 시기를 두고 “그들이 얼마...",
-    "url": "https://www.threads.com/t/Dg-1pLpjxae",
-    "publishedAt": "Tue, 15 Dec 2026 20:00:58 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>빌 게이츠(Bill Gates)는 미국의 AI 혁명이 소수의 민간 리더들에게 주도되고 있는 현실을 짚으며, 향후 역사책이 이 시기를 두고 “그들이 얼마나 막대한 권력을 쥐고 있었는지 보고 놀라게 될 것”이라고 진단했습니다. 경쟁 구도 속에서 개별 기업은 더 이상 스스로 속도를 조절할 위치에 있지 않기 때문입니다. 그는 일론 머스크가 스페이스X의 저비용 발사체와 스타링크 같은 핵심 전략 자산을 통제하고, 오픈AI와 앤트로픽이 정부조차 이해하기 버거운 기술을 쥐고 있는 상황을 전례 없는 일로 평가했습니다. 결국 정부가 지적인 방식으로 다시 권한을 되찾아야 한다며, 의회를 향해 “준비하고 똑똑해져야 한다”고 촉구했습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/952326924_1172775825614862_3228128711984300320_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1MjkxMjY0MTE1MjA2MzEzNA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=vhzDl2BI6BUQ7kNvwF07vq-&amp;_nc_oc=AdozH8Ikblw0c-Z6NavvlCmSK-YV4Bls92MUalUN8axmrOTrDGiqT-jyFNQJs1S5K4g&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=VFh_7kPhTbbLYmzKWJvYbw&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQXHnS_yYNQgu4PT-_6H-yR4uVdzecCg8vcGz3C5bKOQng&amp;oe=6B2779F1\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQNhx5aN08XaS3FPeU-ER0tQB7clHQoea4MbN1YsnBrJakSs4e5PnPf7guMcUks7zOoF2FF5RKr_SjEKWSD3Ef474iHLSK0-u-GmOmQ.mp4?_nc_cat=111&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=DFSkbeqNkP8Q7kNvwH-dgCr&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDA3Mjk4MTAxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjo0LCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTExLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;vs=2d6e93b02c90c954&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EM0JBRDUxODI2NDc0NTlEQTZGMTZEREM1NTMzOTIzMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzMxRTM1RkM1ODI1ODRBMTJBOUMwNUQ1RUY5NDQ3MTNBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAxbygsOT5PxUCKAJDMywXQFvR64UeuFIYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=VFh_7kPhTbbLYmzKWJvYbw&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=UzcYFaflCA2bEXdXXIUg9vuxY3xCdfrgC8H6gT-GTBE89Z_fIdx0mvnJdBIiNGqYRjv51kYPrjOVpdKG51KmhBV2DIgdiD1GdAQcFH3eeDDlPjSS7rSNHr5spLw&amp;oh=00_AQUxL4NNN7Z-q1Z8E7Sge1cX1mtxJo5OGNTXSljnWDj6Xg&amp;oe=6B23A219\"></video></p>",
-    "summaryKo": "빌 게이츠는 미국의 AI 혁명이 소수 민간 리더들이 주도하는 현실을 짚으며, 후대가 그들의 막대한 권력에 놀랄 것이라 진단했다. 경쟁 구도 때문에 개별 기업이 스스로 속도를 조절할 수 없다는 점을 지적했다.",
-    "tags": [
-      "AI 권력",
-      "거버넌스"
-    ],
-    "entities": [
-      "Bill Gates",
-      "Elon Musk",
-      "SpaceX"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "c4da5ea726149b60",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "스페인 법원, Proton에 LaLiga의 요청에 따라 사이트 차단 명령",
-    "url": "https://news.hada.io/topic?id=39067&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-16T04:42:50+09:00",
-    "rawText": "Proton VPN은 X를 통해 스페인 법원이 Proton에 사이트 차단 명령을 내렸다고 밝힘사이트 차단을 요청한 곳은 LaLiga임법원은 차단 목록에 오류가 있을 수 있음을 인정함그럼에도 차단 명령은 LaLiga가 요청한 모든 항목에 적용됨Proton은 법원의 결정에 항소 중임스페인 법원의 차단 명령과 Proton의 항소스페인 법원은 Proton에 LaLiga가 요청한 모든 항목을 차단하도록 명령함 법원은 “이 목록들에는 오류가 있을 수 있다”고 인정하면서도 차단 대상에서 제외한 항목은 없음Proton은 이번 결정에 불복해 항소 절차를 진행 중…",
-    "summaryKo": "스페인 법원이 LaLiga의 요청에 따라 Proton에 사이트 차단을 명령했고 Proton은 항소 중이다. 법원은 차단 목록에 오류가 있을 수 있음을 인정하면서도 요청 항목 전체에 명령을 적용했다.",
-    "tags": [
-      "검열",
-      "VPN"
-    ],
-    "entities": [
-      "Proton",
-      "LaLiga"
-    ],
-    "cats": [],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "2ecd74ce380169cd",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "뉴욕시 배송 보호 법안(Intro 518)에 반대하는 Amazon의 이메일 캠페인",
-    "url": "https://news.hada.io/topic?id=39066&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-16T04:39:50+09:00",
-    "rawText": "Amazon은 뉴욕시 이용자들에게 자사가 미리 작성한 법안 반대 이메일을 지역구 시의원에게 보내도록 요청함앱 팝업은 뉴욕시의회가 주문당 최대 5달러의 추가 비용을 부과할 수 있다고 경고함‘시의원에게 연락하기’ 양식에서는 이메일 본문을 수정할 수 없어 이용자 자신의 의견을 담을 수 없음캠페인 시작 후 36시간 만에 약 6만 통의 동일한 이메일이 시의원들에게 발송된 것으로 알려짐법안을 강력히 지지한다는 의견 등 원하는 내용을 자유롭게 쓸 수 있는 별도 양식도 공개됨Amazon의 법안 반대 캠페인뉴욕시의회는 12월 17…",
-    "summaryKo": "Amazon이 뉴욕시 배송 보호 법안(Intro 518)에 반대하는 사전 작성 이메일을 앱 사용자가 시의원에게 보내게 했다. 본문 수정이 불가능해 시작 36시간 만에 약 6만 통의 동일한 메일이 발송됐다.",
-    "tags": [
-      "로비",
-      "정책"
-    ],
-    "entities": [
-      "Amazon"
-    ],
-    "cats": [],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "4b39e203db13dff6",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "LLM 시대의 Go 프로젝트 기여",
-    "url": "https://news.hada.io/topic?id=39065&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-16T04:36:50+09:00",
-    "rawText": "Go 프로젝트는 AI 사용 여부와 관계없이 기여자가 리뷰를 요청하기 전에 기여 내용을 직접 검토하고 완전히 이해하도록 요구함최근 3개월간 Go 프로젝트에 제출된 변경 목록(CL)은 전년 동기 대비 2배 이상 늘었고, 비정기 기여는 3배로 늘었지만 반영률은 절반으로 떨어져 30%에 그침LLM으로 코드 작성이 쉬워지면서 무엇을 구현했는지보다 왜 이 변경이 필요한지 판단하는 능력이 더 중요해짐기여자는 변경한 코드의 모든 줄을 설명할 수 있어야 하며, AI 도구를 공동 저자로 기재할 수 없음유지관리자는 기준을 충족하지 못한 기여…",
-    "summaryKo": "Go 프로젝트는 AI 사용 여부와 관계없이 기여자가 변경 내용을 직접 검토하고 완전히 이해할 것을 요구한다. LLM으로 CL이 2배 이상 늘었지만 반영률은 30%로 절반이 되어, 코드 작성보다 변경의 필요성 판단이 중요해졌다.",
-    "tags": [
-      "오픈소스",
-      "LLM 기여"
-    ],
-    "entities": [
-      "Go"
-    ],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "c291f81698cb243d",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Beal&#039;s Conjecture의 증명 [PDF]",
-    "url": "https://news.hada.io/topic?id=39064&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-16T03:31:29+09:00",
-    "rawText": "Beal&#039;s Conjecture의 증명 [PDF]",
-    "summaryKo": "Beal's Conjecture의 증명이라는 PDF 문서가 공유됐으나 본문 정보가 제목뿐이라 내용을 요약할 수 없다. 검증되지 않은 증명 주장이다.",
-    "tags": [
-      "수학"
-    ],
-    "entities": [],
-    "cats": [],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "c43da2b32bd638a7",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: Niantic Spatial의 공간 AI 모델 Vega를 활용해 실제 난파선을 3D 공간으로 복원한 영상입니다. 7,468장의 사진을 입력해 2,620만 개의 가우시안(...",
-    "url": "https://www.threads.com/t/Dg-rO84AMy9",
-    "publishedAt": "Tue, 15 Dec 2026 18:30:00 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>Niantic Spatial의 공간 AI 모델 Vega를 활용해 실제 난파선을 3D 공간으로 복원한 영상입니다. 7,468장의 사진을 입력해 2,620만 개의 가우시안(Gaussian Splatting)으로 구성된 3D 공간을 재구성했는데요. 해당 공간에 대한 별도의 학습이나 최적화 과정 없이 단 한 번의 추론으로 구현했으며, 개발사에 따르면 전체 처리 속도는 기존 대비 5.4배 빨라졌다고 합니다. 디지털 트윈, 문화유산 복원, 로봇 학습을 위한 시뮬레이션 환경 등 실제 세계를 디지털 공간으로 옮기는 시장도 빠르게 성장할 것 같습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958152116_3030998923917579_1719828792409047953_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1Mjg2Njg1ODExNjc2MjgxMw%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=IPUwT1ADmn4Q7kNvwHgnvFu&amp;_nc_oc=AdrziScSx6FYST83TliwAtvse_6lNb7NVwZj27caBk1O-cFf71tRaK9LJnK6QvPNS7c&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=VFh_7kPhTbbLYmzKWJvYbw&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQWzPqzam7-cZsZRwmDCGwYi-JDz1E6sxh_SQfvCZZt6Xg&amp;oe=6B27823B\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQPZyTotg7ui865ZDHKvDR45_yqVPqvhdcSgwvFb_WH5soKRnzeU_td9fVc0Q7zb3m2dZCxHEZ4ndmDiP5Mm11EtnwmxxXQcD1XOq9I.mp4?_nc_cat=100&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=PBTcDlWJjoMQ7kNvwGiBWL9&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDE0MDA0NjAxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=347122d25704fa48&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC84NEU4MTA0RjI1RjM0N0QzOUVCRUY4RTM1QTEzMDJBQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDOTAxRDBGNUI5ODRGOTk4NTI4NDE4QUI0NjE0RDg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAz5P-tIv6PxUCKAJDMywXQErqn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=VFh_7kPhTbbLYmzKWJvYbw&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U-awCZwWdr6Lvo2V09pOesa7qvZeC1N1rzQwvkiPWWXXXmOpwAc2KHJRSG4XK6Cru7d8-HLeIHFQfcdyIOh7M0zyHP76vOCOx6i5kqTVRmtSqu7g4dRn0pYyG-4&amp;oh=00_AQW0vlGCiqRhNMlJHIumjiHZcON2p2oli8aAnB4ULxm2FA&amp;oe=6B237E40\"></video></p>",
-    "summaryKo": "Niantic Spatial의 공간 AI 모델 Vega가 사진 7,468장으로 난파선을 2,620만 개 가우시안의 3D 공간으로 복원했다. 별도 학습·최적화 없이 단 한 번의 추론으로 처리했고 속도는 기존 대비 5.4배 빨라졌다고 한다.",
-    "tags": [
-      "3D 복원",
-      "Gaussian Splatting"
-    ],
-    "entities": [
-      "Niantic Spatial",
-      "Vega"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "4e15380ee7ce05b5",
-    "sourceType": "news",
-    "source": "OpenAI",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
-    "rawText": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "summaryKo": "OpenAI의 Hemanth Asirvatham과 Elliott Mokski가 초지능 AI 시대에도 조언을 받는 데 드는 비용 때문에 인간의 판단이 설 자리가 남는 이유를 논한다. AI가 아무리 뛰어나도 판단의 책임과 맥락은 사람에게 남는다는 관점을 제시한다.",
-    "tags": [
-      "AI 철학",
-      "인간 판단"
-    ],
-    "entities": [
-      "OpenAI"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "e86aae62215a24bc",
-    "sourceType": "news",
-    "source": "OpenAI",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
-    "rawText": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "summaryKo": "OpenAI가 GPT-6 Cyber와 '동적 weird machine 프로그래밍'으로 NGINX HTTP/2 취약점을 평가했다. 일부 결함은 기존 생각보다 훨씬 안정적으로 악용될 수 있음을 보여 AI 기반 보안 분석의 위력을 시사한다.",
-    "tags": [
-      "보안",
-      "취약점 분석"
-    ],
-    "entities": [
-      "OpenAI",
-      "GPT-6 Cyber",
-      "NGINX"
-    ],
-    "cats": [
-      "LLM·모델",
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "472a13cd5b8ace52",
-    "sourceType": "news",
-    "source": "Google AI",
-    "title": "A more helpful creative agent in Google Flow",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "publishedAt": "Tue, 15 Dec 2026 18:00:00 +0000",
-    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\">Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-    "summaryKo": "Google Flow의 크리에이티브 에이전트가 AI Ultra 구독자 대상 실험적 프리뷰로 공개됐다. 기획서(브리프)를 하나의 워크플로 안에서 여러 샷으로 구성된 완성 영상으로 만들어 준다.",
-    "tags": [
-      "영상 생성",
-      "크리에이티브 에이전트"
-    ],
-    "entities": [
-      "Google",
-      "Google Flow"
-    ],
-    "cats": [
-      "멀티모달",
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "d8c9dac872d90d77",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Ask HN: 점점 멍청해지는 걸 어떻게 막을 수 있을까요?",
-    "url": "https://news.hada.io/topic?id=39063&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-16T02:35:50+09:00",
-    "rawText": "주니어 개발자로서 최근 AI 기술의 발전으로 생산성이 크게 높아졌지만, 이 정도 성장은 당연히 기대되는 수준이기도 함AI 로그를 대충 훑고 넘어가고, 새로 접한 정보가 머리에 거의 남지 않음AI 에이전트의 단순한 중계자 역할에 그치지 않으려면 어떻게 해야 할지 고민임개발자로 계속 일하는 데 필요한 역량을 제대로 익히고 키울 방법을 찾고 있음개발 역량을 넘어 전반적으로 더 똑똑해질 방법도 궁금함AI 활용과 개발자로서의 성장최근 AI 기술의 발전으로 생산성은 크게 높아졌지만, AI 로그를 건성으로 읽고 넘어가며 새로…",
-    "summaryKo": "AI로 생산성은 올랐지만 로그를 훑고 넘어가며 배운 것이 머리에 남지 않는다는 주니어 개발자의 Ask HN 질문이다. AI 에이전트의 단순 중계자에 그치지 않고 개발 역량을 키울 방법을 묻는다.",
-    "tags": [
-      "AI 활용",
-      "개발자 성장"
-    ],
-    "entities": [],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "83e533366f73c29e",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 풀영상 : https://www.youtube.com/watch?v=kXMGtFHSnDQ",
-    "url": "https://www.threads.com/t/Dg-kdT8iiRh",
-    "publishedAt": "Tue, 15 Dec 2026 17:30:48 GMT",
-    "rawText": "<p><strong>@choi.openai</strong> ↩️:</p><p>풀영상 : https://www.youtube.com/watch?v=kXMGtFHSnDQ</p><p></p>",
-    "summaryKo": "@choi.openai가 YouTube 풀영상 링크를 공유한 Threads 글로, 본문 정보가 링크뿐이라 내용 파악이 제한적이다.",
-    "tags": [
-      "SNS"
-    ],
-    "entities": [],
-    "cats": [],
-    "summaryStatus": "fallback",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
-  },
-  {
-    "id": "93974cd9eb756e8b",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 수학자 해나 프라이(Hannah Fry)는 AI가 리만 가설 같은 수학적 난제를 증명하는 '진실 기계(Truth Machine)'가 되면, '참·거짓의 검증'과 '인간...",
-    "url": "https://www.threads.com/t/Dg-kbDdipud",
-    "publishedAt": "Tue, 15 Dec 2026 17:30:29 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>수학자 해나 프라이(Hannah Fry)는 AI가 리만 가설 같은 수학적 난제를 증명하는 '진실 기계(Truth Machine)'가 되면, '참·거짓의 검증'과 '인간의 통찰'이 분리될 것이라고 말했습니다. 앞으로 수학 문제는 두 부류로 나뉩니다. 첫째는 P-NP 문제나 현대 암호학처럼 깊은 원리보다 '정답 자체'와 실용적 결과가 중요한 응용 영역입니다. 여기서는 진실 기계가 정답을 바로 찾아내므로 수학자의 기존 역할이 크게 줄어들 수밖에 없습니다. 둘째는 골드바흐 추측처럼 참·거짓보다 인간이 원리를 이해하고 서로의 지적 지평을 넓혀가는 과정이 핵심인 영역입니다. 그녀는 “진실 기계의 등장으로 응용 분야에서는 수학자의 가치가 줄어들겠지만, 인간의 이해 안에서 살아 숨 쉬는 수학의 본질적 가치는 진실 기계가 대체할 수 없다”고 강조했습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/938917397_2078907012771292_2421330002453140953_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1MjgzNjkwMzQ5NzE0NTI0NQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=M2zybEElWeMQ7kNvwHE39rx&amp;_nc_oc=AdpyLzFOdwqNl52yeW1GCgyOrLgUaDCY3yBvw137WyPf65FXqU3F-_KyDInIA78g3uw&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=VFh_7kPhTbbLYmzKWJvYbw&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQX7cDkMrX-9AzKhu7n-vtWFbxXKRPoPIK-jFSHc6nDyLg&amp;oe=6B27828E\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQM1HcBTIMywWng1iGzPLP8Bj1dYXfygw4ishULB265iKkQwWkYqMqINjIQNE_0zDLPRRtEqxUiwNFCVupJK-pWKfv6fdI2Ku61z52w.mp4?_nc_cat=103&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=yJj7SqINZp8Q7kNvwGbP9Lh&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk2MDYxNjMxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjoxMiwidmlfdXNlY2FzZV9pZCI6MTAxNjQsImR1cmF0aW9uX3MiOjE4OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=2db2dbb3db1c7953&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8zNTVGRTJGQjhDNjE0ODk2QTkwRERBNDA0Qzk4MUVFQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Y5N0MzMjdBRTk4NTQ1QzhCQUE4OTYzMkYyMjQzRkExX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAjpi3_KL5PxUCKAJDMywXQGewo9cKPXEYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=VFh_7kPhTbbLYmzKWJvYbw&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U9ddtV8FbbENSWhLbHaVklMK2V-yd1nFTR5-iNI9osmBYuwWXqLXXLO44Zn6EOUdnt_fH-_m3bSlI2l7J8X3QtVWB4u2r8O35t3Oq6PoKASioVSRfIjU_0qUdoI&amp;oh=00_AQUymLbLsmb_yZlnan_HL3nUJ-x4cH_0mpQQWaiv3ArT1A&amp;oe=6B238009\"></video></p>",
-    "summaryKo": "수학자 해나 프라이는 AI가 리만 가설 같은 난제를 증명하는 '진실 기계'가 되면 진실 검증과 인간의 통찰이 분리될 것이라 말했다. 수학 문제는 정답 자체가 중요한 응용 영역과 이해가 중요한 영역으로 나뉜다고 본다.",
-    "tags": [
-      "수학",
-      "AI 추론"
-    ],
-    "entities": [
-      "Hannah Fry"
-    ],
-    "cats": [
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-15T21:04:47.578Z"
   }
 ]
