@@ -1,5 +1,306 @@
 [
   {
+    "id": "abe008402cb19d8e",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Roc은 입출력을 호스트에 맡기는 sans-io 언어",
+    "url": "https://news.hada.io/topic?id=39699&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-26T05:37:44+09:00",
+    "rawText": "함수형 언어 Roc에서는 시계, 파일, 소켓에 임의로 접근할 수 없으며, 이런 자원을 쓰려면 호스트가 플랫폼을 통해 제공하는 함수를 호출해야 함컴파일러가 순수 함수에서 부수 효과가 있는 함수를 호출하지 못하게 막아, 핵심 로직과 입출력을 분리하는 sans-io 프로그래밍 모델에 잘 맞음실제 호스트를 시뮬레이터로 교체하면 애플리케이션 코드를 바꾸지 않고도 시간, 난수, 네트워크 동작을 통제해 결정론적 테스트가 가능함횡단보도 신호등 예제에서는 순수 함수가 시간을 재는 대신 필요한 대기 시간을 반환해, 실제로 기다리지…",
+    "summaryKo": "함수형 언어 Roc은 시계·파일·소켓 같은 자원에 직접 접근하지 못하고 호스트가 제공하는 함수를 통해서만 입출력을 수행하는 sans-io 모델을 채택했다. 호스트를 시뮬레이터로 교체하면 코드 변경 없이 시간·난수·네트워크를 통제한 결정론적 테스트가 가능하다.",
+    "tags": [
+      "sans-io",
+      "함수형 언어",
+      "테스트"
+    ],
+    "entities": [
+      "Roc"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "3b4b2c5b3ac67c72",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Freenet 1.0 - 사용자가 함께 앱을 호스팅하는 탈중앙 웹",
+    "url": "https://news.hada.io/topic?id=39698&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-26T05:34:45+09:00",
+    "rawText": "Freenet 창립자 Ian Clarke가 별도 서버 없이 실시간 앱을 운영할 수 있는 탈중앙 웹 플랫폼 Freenet 1.0 출시를 발표함각 노드가 대역폭과 저장 공간, 연산 능력을 나눠 제공하며, 앱 사용자가 늘수록 데이터를 저장하고 제공하는 노드도 늘어나는 구조앱을 만들었다는 이유만으로 개발자가 사용자를 통제할 권한을 갖지는 않음1.0부터 이미 배포한 앱과의 하위 호환성을 유지하면서 개발 인터페이스를 개선하기로 함네트워크를 1년간 운영했지만 여전히 실험적인 부분이 많아, 더 많은 사용자가 참여해야 드러나는 문제를 찾고 해결…",
+    "summaryKo": "Freenet 창립자 Ian Clarke가 별도 서버 없이 사용자 노드가 대역폭·저장소·연산을 나눠 앱을 호스팅하는 탈중앙 웹 플랫폼 Freenet 1.0을 발표했다. 기존 배포 앱과의 하위 호환을 유지하며 개발 인터페이스를 개선할 계획이다.",
+    "tags": [
+      "탈중앙 웹",
+      "P2P"
+    ],
+    "entities": [
+      "Freenet"
+    ],
+    "cats": [
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "7e30a91f7b53cf2f",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Inference Cooperative - 회원이 함께 운영하는 AI 추론 서비스",
+    "url": "https://news.hada.io/topic?id=39697&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-26T04:36:10+09:00",
+    "rawText": "Inference Cooperative는 회원이 공유 인프라의 운영 방침을 함께 정하는 AI 추론 프로젝트회원은 차등 책정된 회비를 내고 AI 채팅과 API를 이용할 수 있음월별 기본 제공량과 크레딧 팩이 있으며, 회비 납부를 중단했을 때의 이용 조건도 안내함게이트웨이와 채팅 서버, 각 모델 제공자가 어떤 데이터를 보관하는지 구분해 안내함비영리 단체 Metagov가 재정 후원 기관을 맡고 Open Collective를 통해 운영 자금을 조달함회원이 함께 결정하는 AI 인프라 운영Inference Cooperative는 더 윤리적인 AI 추론 서비스 제공을 목표로 …",
+    "summaryKo": "Inference Cooperative는 회원이 공유 인프라 운영 방침을 함께 정하고 차등 회비로 AI 채팅·API를 쓰는 협동조합형 추론 서비스다. 게이트웨이·서버·모델 제공자별 데이터 보관 범위를 구분해 안내하며 Metagov가 재정 후원을 맡는다.",
+    "tags": [
+      "AI 추론",
+      "협동조합"
+    ],
+    "entities": [
+      "Inference Cooperative",
+      "Metagov"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "c51a7f8d2b80d1cf",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Ask HN: Anthropic은 모델 학습에 데이터 사용을 거부한 사용자의 Claude 이용 기록도 강화학습 환경 구...",
+    "url": "https://news.hada.io/topic?id=39696&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-26T04:33:10+09:00",
+    "rawText": "Anthropic 개인정보 처리방침 제10조에 따르면 입력과 출력을 모델 학습을 제외한 서비스 개선과 연구에 쓸 수 있음제2조에 따르면 계정 설정에서 거부하지 않는 한 입력과 출력을 Anthropic AI 모델 학습과 개선에 쓸 수 있음모델 학습에 내 데이터를 쓰지 않도록 설정해도 내가 다룬 문제와 ‘비슷한’ 문제를 풀기 위한 강화학습 환경을 만드는 데 내 이용 기록을 쓸 수 있는지 궁금함그렇다면 Anthropic이 20달러와 200달러짜리 구독 요금제의 비용을 일부 부담하는 이유도 설명될 듯함",
+    "summaryKo": "Ask HN 글은 학습 거부 설정을 한 사용자의 Claude 이용 기록도 Anthropic이 강화학습 환경 구성에 쓸 수 있는지 개인정보 처리방침 조항을 근거로 의문을 제기한다. 구독 요금제 비용 보조의 이유일 수 있다는 추측도 담겼다.",
+    "tags": [
+      "데이터 프라이버시",
+      "강화학습"
+    ],
+    "entities": [
+      "Anthropic",
+      "Claude"
+    ],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "037956e37513a967",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 얀 르쿤(Yann LeCun)은 계층적 계획(hierarchical planning) 구조인 ‘H-JEPA(Hierarchical JEPA)’를 통해, AI가 불필요한 세부 정보는 덜어내고...",
+    "url": "https://www.threads.com/t/DhYiJcNAavV",
+    "publishedAt": "Fri, 25 Dec 2026 19:30:52 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>얀 르쿤(Yann LeCun)은 계층적 계획(hierarchical planning) 구조인 ‘H-JEPA(Hierarchical JEPA)’를 통해, AI가 불필요한 세부 정보는 덜어내고 장기적인 목표에 집중할수록 성능과 계획 속도가 모두 크게 향상된다고 설명했습니다. 그는 네 발 달린 개미 로봇이 미로를 빠져나가는 3단계 예시를 들었습니다. 최상위 단계에서는 배경색으로 표시된 목표 지점까지 약 5개의 큰 동작을 계획해 하위 단계에 중간 목표(subgoal)를 넘기고, 맨 아래 단계가 이를 받아 실제 다리 움직임으로 구현합니다. 이 과정에서 장기 예측으로 올라갈수록 정확한 다리 위치 같은 세부 정보는 흐려지거나 아예 사라지는데, 바로 이 추상화 덕분에 효율적인 계획이 가능해집니다. 그는 이 원리를 강조하며 “필요한 것은 결국 계층 구조뿐이다(Hierarchy is all you need)”라고 정리했습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw6-1.cdninstagram.com/v/t51.71878-15/958682109_2042937806400172_4307292358107830266_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA2MDE0NTI0NjQxNDE1NDcwOQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F2a3JzX29XIn0%3D&amp;_nc_ohc=hR9ZpKCLcIsQ7kNvwH5-HCE&amp;_nc_oc=Adp2rI8TdCA3Qzu5f-7XjdD3UvDYQ9Lz3Zs1_DtLKO6bMqhRr_aDN95LYKXDW4Kdn8k&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw6-1.cdninstagram.com&amp;_nc_gid=Tfy5l6cE7UUc27Kd6gA7yQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQUilNHMya8zqdYOEyUYyhYI2G9W8C91Z4DeyTfs-_8qmg&amp;oe=6B34A709\"><source src=\"https://scontent-dfw5-2.cdninstagram.com/o1/v/t16/f2/m84/AQNlaOtcrDg-mrPhLgtFboWvqK8vY_iuvaG1dylHK3LW59OQZm32fBaVaN1mMHN3dwnw6As9vAJ1lgGnhOzeECO2i1XlBGxYdE0EMMg.mp4?_nc_cat=106&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-2.cdninstagram.com&amp;_nc_ohc=hWa24NUnOOAQ7kNvwFQuWKj&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDM3MTg4NDUxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTEyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;vs=d8516a0b9eb7cf50&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC85QjYwQzY2MUIwNEY0NTM0OTUzRTU3NTFGNjRBMTdGRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0YxQTE1MDcyMTFCMDRGQjc4MUZCMjdDQTVGRDk1RDgwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAiLGmrpL7PxUCKAJDMywXQFwbpeNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=Tfy5l6cE7UUc27Kd6gA7yQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_ct=FQQlAhUKAA&amp;_nc_enc=U4GxSz2NZ9ya0wVflqoAXnKBKNpvCwRdksNFs1iCmVxIWbvmdn7CBYm9zwWPizBMaJAaceKF781ywC84YUGcmfyjE05hLhgYBABKNYt9V0wnmOf3fPqBEHjTbc8&amp;oh=00_AQW7cax3DY-2eWXjReAz5K3MMZ5UOzkYrnKMMSP2hRGWQw&amp;oe=6B30D1E6\"></video></p>",
+    "summaryKo": "얀 르쿤은 계층적 계획 구조 H-JEPA에서 장기 목표에 집중하고 불필요한 세부를 추상화할수록 성능과 계획 속도가 크게 향상된다고 설명했다. 3단계 개미 로봇 미로 예시로 '필요한 것은 계층 구조뿐'이라고 강조했다.",
+    "tags": [
+      "H-JEPA",
+      "계층적 계획",
+      "월드모델"
+    ],
+    "entities": [
+      "Yann LeCun"
+    ],
+    "cats": [
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "3db096663fea8ade",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "Coinbase가 회사 자금 도난을 확인했지만 피해액은 밝히지 않음",
+    "url": "https://news.hada.io/topic?id=39695&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-26T03:32:05+09:00",
+    "rawText": "Coinbase가 암호화폐 거래 플랫폼의 버그를 악용한 회사 자금 탈취 사실을 공식 발표로 확인함당초 보도된 약 8,000만 달러는 암호화폐 출금액으로, 전액이 이번 취약점과 관련됐는지는 확인되지 않음출금된 자산은 이후 약 38,000 ETH와 1,870만 DAI로 교환된 것으로 알려짐Coinbase는 도난당한 금액이 회사 보유 현금의 일부이며 고객 자금과 계정에는 피해가 없다고 밝힘취약점 패치를 마쳤으며 자금을 탈취한 이들을 추적하고 피해 자금 회수를 추진 중약 8,000만 달러의 출금액과 실제 피해액최초 보도에 따르면 동일한 주체가…",
+    "summaryKo": "Coinbase가 거래 플랫폼 버그를 악용한 회사 자금 탈취를 공식 확인했으나 피해액은 밝히지 않았다. 초기 보도의 약 8,000만 달러는 출금액이며 고객 자금은 피해가 없고 취약점은 패치됐다고 한다.",
+    "tags": [
+      "보안",
+      "암호화폐"
+    ],
+    "entities": [
+      "Coinbase"
+    ],
+    "cats": [],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "040dbe2d85789cd3",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: AI 코딩 에이전트 Devin을 개발한 Cognition이 ChatGPT 사용자를 대상으로 크리스마스 프로모션을 진행하고 있습니다. ChatGPT 계정을 연동하면 3...",
+    "url": "https://www.threads.com/t/DhYXzpGjfua",
+    "publishedAt": "Fri, 25 Dec 2026 18:00:30 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>AI 코딩 에이전트 Devin을 개발한 Cognition이 ChatGPT 사용자를 대상으로 크리스마스 프로모션을 진행하고 있습니다. ChatGPT 계정을 연동하면 30일간 최대 Devin Max 요금제에 해당하는 사용량을 무료로 제공하는데요. GPT 모델의 추론에는 기존 ChatGPT 계정의 사용량이 차감되며, 그 외 Devin 실행에 필요한 비용은 Cognition이 200달러 상당의 크레딧으로 지원합니다. 기존 Devin 무료 요금제 사용자와 신규 가입자가 대상이며, 2027년 1월 3일까지 신청할 수 있습니다. 평소 Devin을 사용해 보고 싶으셨던 분들이라면 이번 기회에 체험해 보셔도 좋을 것 같네요.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-2.cdninstagram.com/v/t51.71878-15/958370278_1213290991159900_8942458444125762022_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA2MDA5OTc2Nzk3MDk1NDEzOA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F2a3JzX29XIn0%3D&amp;_nc_ohc=Dfcynk74MjAQ7kNvwGr1YWI&amp;_nc_oc=AdoQPVkjgdzEXtBnodIlf4bLnWIHUVKbIOUjVBiGsxrGbupxTC0Th0Q5RTwOcqY2YPk&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-2.cdninstagram.com&amp;_nc_gid=Tfy5l6cE7UUc27Kd6gA7yQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQUyJnZqTtyoh8EUMU85QhVIyzF8w-EOw1dMT6gLnfRIFA&amp;oe=6B34B565\"><source src=\"https://scontent-dfw5-3.cdninstagram.com/o1/v/t16/f2/m84/AQOamIZeJR0DXiQhvMn2xG3eTF-Y7fAr7jQpzDqrjgAiaDyFtWP7BhUJgeWlV63yxJYXYkdUCPbMg6eXH6ZmuzaNHkD29RY5pbBBjwk.mp4?_nc_cat=101&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-3.cdninstagram.com&amp;_nc_ohc=GetnEYJ4IAsQ7kNvwF6oRcs&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDM4OTg3NDkxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=3848331e7c5546dd&amp;_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CNzhDREQ5N0I3QUE0NDg4ODlFMzI1RTA5NEJEQUY2NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgMia2Oqc-z8VAigCQzMsF0AhBJul41P4GBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&amp;_nc_gid=Tfy5l6cE7UUc27Kd6gA7yQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_ct=FQQlAhUKAA&amp;_nc_enc=U-vqRCUFsjEqkl9nx1927KMmXzwQxG0GqLSjitnvrINWrkz-YU0x-EgIhJsH4D1zPvx4njJRiM6O9xWGrIr31usGXCmWv0Erb3ygXgccAVjUwX3w1KLar4uxWFM&amp;oh=00_AQVbiGv30okOcUxFdlm4vB7eLy6iSRZBGph8B6aEcH8SXg&amp;oe=6B30A76F\"></video></p>",
+    "summaryKo": "Devin 개발사 Cognition이 ChatGPT 계정을 연동한 사용자에게 30일간 최대 Devin Max 요금제 수준 사용량을 무료로 제공하는 크리스마스 프로모션을 진행한다. GPT 추론은 ChatGPT 사용량에서 차감되고 나머지는 200달러 상당 크레딧으로 지원하며 2027년 1월 3일까지 신청할 수 있다.",
+    "tags": [
+      "코딩 에이전트",
+      "프로모션"
+    ],
+    "entities": [
+      "Cognition",
+      "Devin",
+      "ChatGPT"
+    ],
+    "cats": [
+      "에이전트",
+      "코딩·개발"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "639398461df6f7f8",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "일본 KFC가 앱 회원 최대 약 1,745만 명의 정보 유출 여부를 조사 중",
+    "url": "https://news.hada.io/topic?id=39694&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-26T02:32:09+09:00",
+    "rawText": "일본 KFC는 2026년 12월 23일 공식 공지에서 외부 클라우드 데이터 분석 서비스에 제3자가 무단 접속해 고객 정보 추출 작업을 실행했다고 밝힘앱 회원 최대 약 1,745만 명은 조사 대상 규모로, 발표 당시 실제 유출 여부와 인원은 확정되지 않음유출 가능성이 있는 정보에는 이름, 전화번호, 생년월일과 함께 KFC 선불카드 번호와 비밀번호(PIN)도 포함됨신용카드 번호와 앱 로그인 비밀번호는 일본 KFC가 보관하지 않아 유출 대상에서 제외됨일본 KFC는 무단 접근 경로를 차단하고 부정 사용을 막기 위해 KFC 선불카드 일부 기능을…",
+    "summaryKo": "일본 KFC가 외부 클라우드 데이터 분석 서비스에 대한 제3자 무단 접속으로 앱 회원 최대 약 1,745만 명의 정보 유출 여부를 조사 중이다. 이름·전화번호·생년월일과 선불카드 번호·PIN이 포함됐을 수 있다.",
+    "tags": [
+      "정보 유출",
+      "보안"
+    ],
+    "entities": [
+      "KFC Japan"
+    ],
+    "cats": [],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "fc20bb50a716113e",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "NixOS 노트북에서 발견한 ‘nix-update’ 서비스는 백도어일까?",
+    "url": "https://news.hada.io/topic?id=39693&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-26T01:37:40+09:00",
+    "rawText": "NixOS 사용자가 노트북에서 nix-update라는 이름의 12MB Go 바이너리와 systemd 사용자 서비스 및 타이머를 발견함세 파일 모두 심볼릭 링크가 아니었고 Home Manager가 관리하지 않았음DeepSeek은 리버스 엔지니어링 결과 이 바이너리가 역방향 터널링 도구 ligolo-ng를 대폭 수정하고 난독화한 버전이라고 분석함바이너리가 생성된 것으로 추정되는 10월 22일에는 NixOS 시스템 구성을 전환한 기록도, Home Manager 설정을 수정한 기록도 없었음사용자는 10월 22일이 최초 유입일이라면 NixOS나 Home Manager 설정이 아닌 다른 경로…",
+    "summaryKo": "NixOS 사용자가 노트북에서 출처 불명의 nix-update 바이너리와 systemd 서비스를 발견했고, 리버스 엔지니어링 결과 ligolo-ng를 변형·난독화한 역방향 터널링 도구로 추정됐다. 설정 변경 기록이 없어 유입 경로가 불분명하다.",
+    "tags": [
+      "백도어",
+      "NixOS",
+      "보안"
+    ],
+    "entities": [
+      "NixOS",
+      "ligolo-ng",
+      "DeepSeek"
+    ],
+    "cats": [],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "03c64a8dbc889c35",
+    "sourceType": "news",
+    "source": "GeekNews",
+    "title": "약 1년간 놓친 Anacron 백도어, 이제 어떻게 해야 할까?",
+    "url": "https://news.hada.io/topic?id=39692&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+    "publishedAt": "2026-12-26T01:34:40+09:00",
+    "rawText": "Anacron 백도어는 병합 전 코드 리뷰를 거치고도 약 1년간 발견되지 않은 채 Debian Testing과 Ubuntu 26.10에까지 들어감xz 공격과 달리 누군가가 사회공학으로 프로젝트 내 권한을 얻은 정황이 없고, 백도어도 Git 저장소 안의 코드에 있었음xz 사례에서 보듯 기여자의 신뢰도만으로는 공격을 막기 어렵고, 모든 패치에 두 명의 승인을 요구하기엔 인력이 부족함Matthew Garrett의 실험에서 중급 LLM은 패치를 보자마자 의심스럽다고 판단했고, 같은 업체의 최하위 모델은 바이너리만 보고 백도어를 찾아냄자유 소프트웨어 사용자를…",
+    "summaryKo": "Anacron 백도어가 코드 리뷰를 통과하고도 약 1년간 발견되지 않아 Debian Testing과 Ubuntu 26.10까지 유입됐다. Matthew Garrett의 실험에서는 중급 LLM이 패치를 보고 의심스럽다고 판단해, LLM 기반 검증의 가능성이 거론됐다.",
+    "tags": [
+      "공급망 보안",
+      "백도어",
+      "LLM"
+    ],
+    "entities": [
+      "Anacron",
+      "Debian",
+      "Ubuntu"
+    ],
+    "cats": [
+      "LLM·모델"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "a3c01ae6f90090ec",
+    "sourceType": "news",
+    "source": "Threads",
+    "title": "@choi.openai: 엔비디아 연구진이 여러 AI 에이전트를 활용해 코드만으로 영상을 제작하는 nano-code2video 하네스를 오픈소스로 공개했습니다. 이번에는 오픈AI...",
+    "url": "https://www.threads.com/t/DhYNfR8CJfx",
+    "publishedAt": "Fri, 25 Dec 2026 16:30:20 GMT",
+    "rawText": "<p><strong>@choi.openai</strong>:</p><p>엔비디아 연구진이 여러 AI 에이전트를 활용해 코드만으로 영상을 제작하는 nano-code2video 하네스를 오픈소스로 공개했습니다. 이번에는 오픈AI가 GPT-Ada 공개 당시 선보였던 랠리 영상을 GPT-6.3 Astra를 활용해 재현했는데요. 총 515개의 에이전트 세션, 62억 8,000만 토큰, 4,518.60달러의 비용이 투입됐으며 제작에는 33시간이 소요됐습니다. 480Hz 타이어 물리 시뮬레이션부터 차량의 서스펜션, 운전자와 카메라의 움직임, 앞유리에 튀는 흙탕물까지 구현했습니다. 특히 영상 생성 모델로 만든 영상과 달리 실제 Blender 3D 환경으로 제작됐기 때문에 카메라 구도, 날씨, 차량 등을 자유롭게 수정하고 기존 에셋을 재활용할 수 있습니다. 아직 비용이 상당하지만, AI 에이전트가 하나의 영화 제작팀처럼 협업해 편집 가능한 3D 콘텐츠를 제작하는 시대가 열리고 있네요.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-2.cdninstagram.com/v/t51.71878-15/983076655_1162904940121751_2255714840753658687_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA2MDA1NDM4ODI0MzczMjQ2NQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F2a3JzX29XIn0%3D&amp;_nc_ohc=9aWCTtzR6f4Q7kNvwGQqgC9&amp;_nc_oc=AdpJQza4M2kTpqnxa1zBQP6EnIHcPAmgBAe_8kISQBSccG-7cR-K8MzYtBY4uUno9iI&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-2.cdninstagram.com&amp;_nc_gid=Tfy5l6cE7UUc27Kd6gA7yQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQUevPgxW0VBDetbEky11Wi45mlogZxGFpo484N8GoaWcQ&amp;oe=6B349D7C\"><source src=\"https://scontent-dfw6-2.cdninstagram.com/o1/v/t16/f2/m84/AQMkqZhyn4c-d6-Zf__F5qr7WHYR4jAm5IxCRiRnigBwS1E35qxuTMoB4V1xqcVTXT-ZF0lJn3yGX5vRx74SBQXXhgP0xcSyd4SksYI.mp4?_nc_cat=107&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw6-2.cdninstagram.com&amp;_nc_ohc=h6x982arvDEQ7kNvwFxbDgR&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDM4OTg5OTIxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTA0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;vs=8581da31006eaab5&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9DMEZBQ0JBODc1MjA0RTYwQjU0N0Y0Mzc5Qjg4MzlGM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc4NEI3MUZEODc2NTRCMzNCNTM0QTAwRjZDMDhERkNBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA0_m_7Jz7PxUCKAJDMywXQFoqn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=Tfy5l6cE7UUc27Kd6gA7yQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_ct=FQQlAhUKAA&amp;_nc_enc=U3f3MvKxyWsV3e2ZcIkiNM4Lw5ttCl1S-dIYb8_jDstf9XEIigiNl1VWBRhzO4oWOdPAPchjwbMyeGSkMdFX7SylOO6-brI3ppsb1RnPAWbxsnHbukAaGjOQGbA&amp;oh=00_AQXCLita3zTX5d2UquUghBYTycNKkvTGf8WVHGciX_MiPQ&amp;oe=6B30B8E9\"></video></p>",
+    "summaryKo": "엔비디아 연구진이 여러 AI 에이전트로 코드만으로 영상을 만드는 nano-code2video 하네스를 오픈소스로 공개했다. GPT-6.3 Astra로 랠리 영상을 515개 세션·62.8억 토큰·4,518.60달러·33시간에 재현했고, Blender 3D 기반이라 카메라·날씨·차량을 자유롭게 수정할 수 있다.",
+    "tags": [
+      "멀티에이전트",
+      "3D 생성",
+      "Blender"
+    ],
+    "entities": [
+      "NVIDIA",
+      "OpenAI",
+      "GPT-6.3 Astra"
+    ],
+    "cats": [
+      "에이전트",
+      "멀티모달"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
+    "id": "197925119fa09358",
+    "sourceType": "youtube",
+    "source": "신영선의 AI탐구",
+    "title": "마케팅 자동화하고 싶다면 뮤즈한테 딱 10개만 #ai #meta #muse",
+    "url": "https://www.youtube.com/shorts/ANj_lhbeZkk",
+    "publishedAt": "2026-12-25T09:06:03+00:00",
+    "rawText": "마케팅 자동화하고 싶다면 뮤즈한테 딱 10개만 #ai #meta #muse",
+    "videoId": "",
+    "summaryKo": "Meta의 Muse에 영상을 저장·전달하고 \"이 영상 내용을 계정에 모두 적용해 달라\"고 하면 마케팅 업무 10여 가지를 자동화할 수 있다는 소개 영상이다. DM 답장 초안, 아침 마케팅 브리핑, 주간 성과 분석, 인스타 대시보드, 경쟁사·트렌드 분석, 50개 아이디어 브레인스토밍, 에셋·캐러셀 제작 등을 꼽는다.",
+    "tags": [
+      "마케팅 자동화",
+      "에이전트"
+    ],
+    "entities": [
+      "Meta",
+      "Muse",
+      "Instagram"
+    ],
+    "cats": [
+      "에이전트",
+      "기업·정책"
+    ],
+    "summaryStatus": "ok",
+    "fetchedAt": "2026-12-25T21:02:15.377Z",
+    "hasAnalysis": true
+  },
+  {
+    "id": "5def5fa7ba336019",
+    "sourceType": "youtube",
+    "source": "AUTOP 오톱",
+    "title": "회의록 안 쓰고 AI 녹음기만 써봤더니 | 세컨드브레인 노트",
+    "url": "https://www.youtube.com/shorts/Tq23HbvtoF0",
+    "publishedAt": "2026-12-25T01:00:18+00:00",
+    "rawText": "회의록 안 쓰고 AI 녹음기만 써봤더니 | 세컨드브레인 노트",
+    "videoId": "",
+    "summaryKo": "회의록을 직접 쓰지 않고 AI 녹음기만으로 회의를 정리하는 경험을 소개하는 세컨드브레인 노트 영상이다(자막을 얻지 못해 제목 기반 요약).",
+    "tags": [
+      "AI 녹음기",
+      "회의록"
+    ],
+    "entities": [],
+    "cats": [
+      "기업·정책"
+    ],
+    "summaryStatus": "fallback",
+    "fetchedAt": "2026-12-25T21:02:15.377Z"
+  },
+  {
     "id": "c7ddefd4d3c3207f",
     "sourceType": "news",
     "source": "GeekNews",
@@ -4485,329 +4786,5 @@
     ],
     "summaryStatus": "ok",
     "fetchedAt": "2026-12-17T21:04:38.804Z"
-  },
-  {
-    "id": "b7a28a795ce37bde",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 3/ 단서 대부분은 Claude가 DNA를 직접 읽는 '게놈 게이징'에서 나왔습니다. 세균, 진핵생물, 바이러스 유전체 53만여 개에서 6천억 개 염기를 최...",
-    "url": "https://www.threads.com/t/DhDxdqkI79o",
-    "publishedAt": "Thu, 17 Dec 2026 18:00:38 GMT",
-    "rawText": "<p><strong>@choi.openai</strong> 🔁:</p><p>3/ 단서 대부분은 Claude가 DNA를 직접 읽는 '게놈 게이징'에서 나왔습니다. 세균, 진핵생물, 바이러스 유전체 53만여 개에서 6천억 개 염기를 최대 6만 4천 글자씩 잘라 주고, 분석 소프트웨어 없이 읽게 했는데요. Claude가 읽으며 적은 관찰은 2억 8천만 개였고, 그중 상위 1.5%를 도구를 쓰는 에이전트가 하나에 최대 4시간씩 데이터베이스와 문헌으로 다시 확인했습니다. 9월 소개한 ART 효소도 에이전트 950개가 21시간 동안 DNA를 뒤져 찾았는데, 이번엔 판이 훨씬 커졌습니다. 단백질 수십억 개를 담은 mgdb는 Claude 커넥터로, 구조 비교 도구 VIA-align은 오픈소스로 함께 공개됐습니다.</p><p><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958273909_18002024829112832_3171759281347303817_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDM0NjI2MDA0NzgwNg%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1OS5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=9twwSYmLgusQ7kNvwE1L3gF&amp;_nc_oc=AdqR3y4M5DujkHprw33RIuQbVRviAZvT6wJ4gK-KG-81atdHt6ZMj1axQJjoodjSRLY&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQVLZmD6sXxXGRHVXOMoJEtblH_ryrhWDYsNxqmF1nvW8A&amp;oe=6B2A2CA2\" referrerpolicy=\"no-referrer\"><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958154866_18002024841112832_642016253190264043_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDM0NjMwNzMzNzYwMQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkzOC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=yU9NYgpijqUQ7kNvwHxK1ze&amp;_nc_oc=AdqCpp2qlp3ajXGxUW6RsiEyAn3Uro4Xq3lfCrTvVvRxuV32nLdeXt4dbnl83NUc6TU&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQWftzS8Fgdg3TOTtJRA1wYZCT4u0yaj1pSzH_JZWUoNJg&amp;oe=6B2A39F8\" referrerpolicy=\"no-referrer\"></p><blockquote><p>Claude가 기존에 알려지지 않았던 효소 시스템 ART를 발견했습니다. 앤트로픽은 약 950개의 Claude 에이전트로 21시간 동안 DNA 데이터를 분석했습니다. 20만 개 이상의 역전사효소(RT)를 조사해 3,500개 후보를 찾았고, 이 과정에서 박테리오파지 DNA에서 CRISPR와 비슷한 반복 구조를 발견했습니다. 아직 ART가 정확히 무엇을 하는지는 밝혀지지 않았습니다. 다만 비슷한 특징을 가진 기존 시스템들은 DNA를 자르고 복사하거나 붙이는 기능을 갖고 있어 추가 연구가 진행 중입니다. AI가 논문을 요약하는 수준을 넘어 직접 데이터를 뒤져 과학자가 실험할 새로운 후보를 찾아내는 단계로 넘어가고 있습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/817985698_1698381754583420_7131967534452675516_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=Mzk5MzE3ODc4OTM0NDU2NTU2Mg%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=7HQmunGS8J0Q7kNvwGyU5an&amp;_nc_oc=AdqFmlMSu3C-Ys3Cgrcd9h_1_1OkPFrSA9zzKkTDUXXRDUQ5I36IoIG8sae0s95oJCk&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQUN4113_rT4GmNmEAwS4HOpGga7SfP7JVGJXiSQhocvEQ&amp;oe=6B2A3603\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMXtRy8WtE06kgyckCGtfDlgYJhnA6hxVeyDpnPjqD3z2tqJ7jdXeiQMXTaxKKrlgxkcQodbeyXsEwl7NYW1HAlN3yaGC3CA4P1XP0.mp4?_nc_cat=102&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=r97lPqmhikQQ7kNvwFSkIUF&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy44NDQuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk4ODUyNjc3OTExMjgzMiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=fc0c9b1c3d769641&amp;_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC83ODRCNTc0OTE0RkQ4Q0IzM0ZBNzUzNTM4QkEwRTFBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgPacy4ie9D8VAigCQzMsF0AQZmZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U5NoYZwh2P3XQNc1nDi1R5bet8n631S-UsWZ0vCLwniLBiixJcGhzNIJ82fahP6MQCGt4EP8blgPi7l8usQEUQGQlSPkGHcjwnYsZJ9wotsvjy-d6nFzPnl4Uc4&amp;oh=00_AQUpjNe1IXpemXkvWTwuKyYSBjIr6_uuZVFWxO0HQxPfWQ&amp;oe=6B264576\"></video></p>— @choi.openai — <a href=\"https://www.threads.com/t/DdqnvO_gdk6\">Thu, 24 Sep 2026 10:00:28 GMT</a></blockquote>",
-    "summaryKo": "Claude Conjectures의 단서 대부분은 Claude가 분석 도구 없이 원시 DNA를 읽는 ‘게놈 게이징’에서 나왔습니다. 53만여 유전체의 6천억 염기를 읽었고, 단백질 DB mgdb와 구조 비교 도구 VIA-align도 함께 공개했습니다.",
-    "tags": [
-      "AI 과학연구",
-      "유전체학",
-      "에이전트"
-    ],
-    "entities": [
-      "Anthropic",
-      "Claude",
-      "mgdb",
-      "VIA-align"
-    ],
-    "cats": [
-      "에이전트",
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z"
-  },
-  {
-    "id": "f5b670669139086b",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 2/ 숫자로 보면 걸러내는 과정이 깔때기처럼 좁아집니다. 논문에 따르면 에이전트들은 고유한 단서 230만 개를 찾았고, 다른 에이전트가 그중 33...",
-    "url": "https://www.threads.com/t/DhDxctVI1vC",
-    "publishedAt": "Thu, 17 Dec 2026 18:00:31 GMT",
-    "rawText": "<p><strong>@choi.openai</strong> ↩️:</p><p>2/ 숫자로 보면 걸러내는 과정이 깔때기처럼 좁아집니다. 논문에 따르면 에이전트들은 고유한 단서 230만 개를 찾았고, 다른 에이전트가 그중 33만 1천 개를 유망하다고 보고 이어서 검토했습니다. 에이전트끼리 서로 결과를 주고받아, 다른 작업의 단서를 엮어 나온 단서도 많았습니다. 에이전트가 증거와 파급력으로 다시 걸러 약 6만 개를 과학자용 포럼에 올렸고, 과학자 17명이 상위 690개를 검토해 270개를 추측으로 확정했는데요. 앤트로픽 과학자들은 이 정도로 강한 아이디어를 보통 1년에 몇 개만 떠올려도 운이 좋은 편이라고 말합니다. 그중 4개는 이미 실험실에서 1차 확인까지 마쳤습니다.</p><p><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958793052_18002024736112832_3002523672292630360_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDMxODk3MTgwNDc2MQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1My5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=n4gaw0tmUG8Q7kNvwGDmB7U&amp;_nc_oc=AdrlLlTmbkAjpEb19ewhBZvst0NWyzQ6g9TsfV1llTSKKrJMWjgj7aoi5dcWA4aM0VM&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQU4V5fj-D-FjBb9ViqsjCOhalIQi2Av9ZHwkWglLpTAuw&amp;oe=6B2A1881\" referrerpolicy=\"no-referrer\"><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/966320015_18002024727112832_3891571805798837547_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDMxODUwMjIyNDQ4OA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkyNC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=0hQlbwTbACQQ7kNvwGJsW_Y&amp;_nc_oc=AdqEbM6JDKRgqeboVjY4yftFemvaWD2VXTbGDW-9Ycp35c-t0HlgtJVpya5VpYx6AZg&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQWaAifaSZkUSYdmuPbbvTP276wK5Pvvs3p9e7Z7RLEjJg&amp;oe=6B2A34A3\" referrerpolicy=\"no-referrer\"></p>",
-    "summaryKo": "Claude 에이전트가 찾은 단서 230만 개가 상호 검토를 거쳐 약 6만 개로 추려졌고, 과학자들이 상위 690개를 검토해 270개를 추측으로 확정했습니다. 그중 4개는 실험실에서 1차 확인을 마쳤습니다.",
-    "tags": [
-      "멀티에이전트",
-      "검증"
-    ],
-    "entities": [
-      "Anthropic",
-      "Claude"
-    ],
-    "cats": [
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z"
-  },
-  {
-    "id": "9645919934b80782",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 1/ 앤트로픽이 Claude가 찾아낸 생물학 발견 후보를 모은 Claude Conjectures를 공개했습니다. Claude 에이전트 수천 개가 공개 유전체와 단백질 ...",
-    "url": "https://www.threads.com/t/DhDxbn6Iwf2",
-    "publishedAt": "Thu, 17 Dec 2026 18:00:22 GMT",
-    "rawText": "<p><strong>@choi.openai</strong> 🔁:</p><p>1/ 앤트로픽이 Claude가 찾아낸 생물학 발견 후보를 모은 Claude Conjectures를 공개했습니다. Claude 에이전트 수천 개가 공개 유전체와 단백질 데이터를 뒤져 수만 개의 후보를 냈고, 과학자들이 그중 270개를 골라 다듬었는데요. 앤트로픽은 이것을 '추측'이라고 부릅니다. 증거는 탄탄하지만 실험 확인을 기다리는 단계로, 가설보다 한 단계 더 발전한 아이디어라는 설명입니다. 이 추측을 실험할 연구실에는 최대 1억 달러를 지원합니다. 다리오 아모데이가 인터뷰에서 \"유전체를 살펴보는 것만으로 발견이 쏟아진다\"고 말한 연구가 바로 이것입니다. 영상은 생명과학팀을 이끄는 에릭 카우더러에이브럼스의 이야기입니다.</p><p><img src=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/970806621_18002024640112832_8920227108368185243_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDI4Nzg3NTg5Nzc1Ng%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&amp;_nc_ohc=o6pXjDVV8coQ7kNvwFuKuAv&amp;_nc_oc=AdpnhTxu3Tcb5XkpS0csSH00pL1693Jm-9zWToNGDbpm5ljK8T3sQQ7T1QBXF12T2hM&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&amp;oh=00_AQUTjPPQXAcmgMuxQa-xPisV8fnf5d0siiSxGxlrovaB1Q&amp;oe=6B2A2997\" referrerpolicy=\"no-referrer\"><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958152202_1515305503855770_1441363058165184605_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDI5MDg5MzcwMTI5Mg%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&amp;_nc_ohc=GznByBk5DC0Q7kNvwEj5-Bc&amp;_nc_oc=Ado_LFHPCeoiWNNOhDHVJlZIN6dC5_89C0zf1tKJkQwdaTBinNve6vSXqqZEhfRd0Ss&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&amp;oh=00_AQXN_qO-96CSUhQNZmuhNKgiCvnwTL2SFIADNWu6GYJyVQ&amp;oe=6B2A32EF\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQPCcS6k6fLy2424jbAkY9jbbaDGQ5FiepgUggvXP8LNvaJR0PQtYM9k1Fev7PWZvzwU8THoHt2wXuYdEPPluFu2_ZAJgOdGau2_IKU.mp4?_nc_cat=107&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=1OZ2ZxbNiCgQ7kNvwH4OjD2&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0FST1VTRUxfSVRFTS5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxODAwMjAyNDY5NDExMjgzMiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo1NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=8094733d8b1caa5&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EOUMwNTBCNkM3QTI0NzVFOTkzNTQzNUE3REM1Q0Y4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdENTExRjQ1RDhGQTQ1RkFCM0QzRkU0NTZDNkJGNjI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAiYvy36_6PxUCKAJDMywXQEwKn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAde4HZeieAQA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U2tfOPUgHXLKE-GBjNQPEni1DfIB9fQKqrT_VlZ5QeaSjaruynSg4lh9ZRSoXzAFSDG-TMXfUd2B_yBLxlSzJRdHccz9g3sxosjONIRLtoXujGo6bXdiXZ6dhcQ&amp;oh=00_AQUxhyu-b-2A7wm6H2bagTWHPI1dO9zIGo4WRVk54hCu3A&amp;oe=6B261451\"></video></p><blockquote><p>앤트로픽(Anthropic) CEO 다리오 아모데이(Dario Amodei)는 챗봇이나 일자리를 위협하는 지식노동 에이전트가 AI의 지수적 성장 곡선에서 먼저 모습을 드러냈을 뿐, 이제는 AI 성능이 생물학과 의학에서 실질적인 진전을 낼 수 있는 지점에 도달했다고 밝혔습니다. 1년 전만 해도 모델 역량이 부족했지만, 현재는 50~100명 규모의 팀이 인간과 진화적 조상의 유전체를 AI로 탐색하며 실험 없이도 새로운 단서를 찾아내고 있습니다. 실제로 실험이 쉬운 원핵생물(박테리아)에서 세포 내외 물질 수송과 치료 응용 가능성이 거론되는 캡슐 형태의 ‘볼트 단백질(Vault protein)’을 발견했고, 유전자 편집·복구의 새 메커니즘 후보도 포착했습니다. 아모데이는 “유전체를 살펴보는 것만으로도 쏟아져 나오는 발견들이 있다”며, 이 성과들이 새로운 신약 표적과 세포 치료·유전자 편집 같은 차세대 치료법으로 이어질 수 있다고 내다봤습니다.</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958183003_2052645718761222_5834951248557689711_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1MTc5NTEwOTM5MzQzMTExNQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=bW_Q9l4MTasQ7kNvwHXIGpo&amp;_nc_oc=AdrkGM_-5vN22LfWzzKTubQJTYkbUZZy7yh_JqwMxwR5BsBIP9TShKHG5y2_4KQTBrE&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQVqmSrgNdaSlNC3vKPcwEI7c5bWUfEPVNY9zhmYFiHe5w&amp;oe=6B2A08E1\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOCuMCIv89_vKUyISGH_K-KD0YA4Zk-OFk_jEsKZzQrXvo4T9bRXrys66lQhn_-efHLDOKUZc4aOUVda5rIDujviXfNbnwAXVBMKjg.mp4?_nc_cat=108&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=lPbWo9ytDKkQ7kNvwHUnJ50&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDExNzkzMjcxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjozLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&amp;ccb=17-1&amp;vs=295a7dca95c6f657&amp;_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82QTVFMzJBQjkwODk0MTYxOTI3MzQ5MUNGOTM4QzU5Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlGRUVEMzAwRThBRjRCQzE4NEI5Q0QxOUJDREVGMDYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAmqW1xf75PxUCKAJDMywXQGEzU_fO2RcYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=UxMhs6HGiRLrgbd_0pG2uAPTSw5R3alrWpGpGpILCRcTLpnS8OABdpJodq5WbpBlGQe95dhVkSCd5oXIf4qiXa1jMXW4rY8DXy-WgtJjFxk1xNCQ3jY4E93erQ4&amp;oh=00_AQXDNZ1YMPLjS7DT0Shv6eqxZUEVelK_DL4HLV_OQtXjLw&amp;oe=6B263AE4\"></video></p>— @choi.openai — <a href=\"https://www.threads.com/t/Dg63i9GD3pL\">Mon, 14 Dec 2026 07:00:38 GMT</a></blockquote>",
-    "summaryKo": "Anthropic이 Claude 에이전트 수천 개가 찾은 생물학 발견 후보 270개를 Claude Conjectures로 공개했습니다. 이를 실험할 연구실에는 최대 1억 달러를 지원합니다.",
-    "tags": [
-      "멀티에이전트",
-      "AI 과학연구"
-    ],
-    "entities": [
-      "Anthropic",
-      "Claude",
-      "Dario Amodei"
-    ],
-    "cats": [
-      "에이전트",
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z"
-  },
-  {
-    "id": "97121e21a2e6657b",
-    "sourceType": "news",
-    "source": "Threads",
-    "title": "@choi.openai: 앤트로픽 생물학자들이 요즘 잠을 못 잔다고 합니다. 매일 아침 Claude가 찾은 발견 수백 개가 피드에 올라오고, 그중 '올해의 발견' 후보급인 4...",
-    "url": "https://www.threads.com/t/DhDvyWFGh6f",
-    "publishedAt": "Thu, 17 Dec 2026 18:00:13 GMT",
-    "rawText": "<p><strong>@choi.openai</strong>:</p><p>앤트로픽 생물학자들이 요즘 잠을 못 잔다고 합니다. 매일 아침 Claude가 찾은 발견 수백 개가 피드에 올라오고, 그중 '올해의 발견' 후보급인 4점짜리만 수백 개라고 하는데요. 회사 안에서만 쓰는 내부 모델 Model 7이 이끈 앤트로픽의 생물학 추측 270개를 정리했습니다 🧵</p><p><video controls=\"\" autoplay=\"\" loop=\"\" poster=\"https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958111512_2164614897502959_6775265384165350724_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NDI5NDI1NzQzMTM1NTAzOQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&amp;_nc_ohc=Xun13XRlIvYQ7kNvwHTW4AA&amp;_nc_oc=AdqRU7wDBlWk01yjjObGsvq5ixMtt8YYPLJtvLRBQp_fX0oO9GvdvA_a5puQri22V_Y&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_ss=70389&amp;_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&amp;oh=00_AQV8pR5ZFetOTCuXc3e80L0PviYnO4v9LkDiT9jafYOXfw&amp;oe=6B2A2C5B\"><source src=\"https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQPLsZ9z6t8cNA7SPP5kfwAG2gMhpo8ybN_lLgfsGXdFAo0brKD7jHmVqdjlo_qnvl9XoCj0iH0wr220iRcMHX6on-LUsOBMY1qokX4.mp4?_nc_cat=108&amp;_nc_sid=5e9851&amp;_nc_ht=scontent-dfw5-1.cdninstagram.com&amp;_nc_ohc=s_bSUhtJ3w0Q7kNvwEe3Ti4&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMDIwMjQ2MTkxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&amp;ccb=17-1&amp;vs=b25a506245e4b44f&amp;_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9COTdFQUREOUI0RkM0NEU3ODg5ODE0MjQ3MjBCNDNEOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgObHqt-v-j8VAigCQzMsF0A-gAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&amp;_nc_gid=dSDf7PWOVxnTcusg_vgDmQ&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=UzHp7YdhA50aBVaYD5oqokuh98N_NTifqH82bq9LqNnJaFHbgYkz9H4tC8vqUmZqWl_vErALlVbtiMPOy2eW-OoR6XLCT5J4uJqodlSUt0rLv6A9fVZGtHVg_NM&amp;oh=00_AQXp-tEBrNWFZuVo_d7gq93vmdQS_qWpHwOOhvk0Y6I3jQ&amp;oe=6B263C5C\"></video></p>",
-    "summaryKo": "Anthropic의 생물학 추측 270개를 정리한 스레드의 도입부입니다. 사내 전용 모델 Model 7이 이끄는 에이전트가 매일 발견 후보 수백 건을 올린다고 소개합니다.",
-    "tags": [
-      "AI 과학연구",
-      "에이전트"
-    ],
-    "entities": [
-      "Anthropic",
-      "Claude",
-      "Model 7"
-    ],
-    "cats": [
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z"
-  },
-  {
-    "id": "141c1eca20ac080d",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
-    "url": "https://news.hada.io/topic?id=39186&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-18T02:38:55+09:00",
-    "rawText": "X.Org X 서버 26.1.0이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨macOS용 XQuartz에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨Rootless 모드의 프레임 그리기와 크기 조정 처리를 개선하고, 디스플레이 구성이 바뀌어도 창의 쌓임 순서를 유지하도록 수정함보안 정책을 변경해 단순 서버 충돌, 서비스 거부(DoS) 버그, 규격을 준수하지 않는 하드웨어 관련 문제를 보안 문제로 분류하지 않음Xorg 서버의 일부 버그 수정에 새 API가 필요해 li…",
-    "summaryKo": "X.Org X 서버 26.1.0이 5년 만의 메이저 릴리스로 출시됐습니다. XQuartz에서 X11 창의 접근성 지원이 추가되고 보안 문제 분류 정책이 바뀌었습니다.",
-    "tags": [
-      "X11",
-      "오픈소스"
-    ],
-    "entities": [
-      "X.Org",
-      "XQuartz"
-    ],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z"
-  },
-  {
-    "id": "39e7e4d60a29c074",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "xkcd의 ‘Internet Friends’를 읽고 든 생각",
-    "url": "https://news.hada.io/topic?id=39185&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-18T02:35:55+09:00",
-    "rawText": "대형 소셜 미디어가 일상인 시대에 자랐지만, 직접 경험하지 못한 옛 인터넷이 지금보다 더 개방적이고 인간적으로 느껴져 그리워짐무언가를 보려면 또 계정을 만들고, 프로젝트 공지를 확인하려면 또 다른 Discord 서버에 가입해야 하는 일에 지친 탓이 큰 듯함주제별 포럼과 IRC 채널은 대체로 로그인 없이도 내용을 볼 수 있었고, 소셜 미디어 피드를 직접 가꾸는 것보다 관심사가 같은 사람을 찾기 쉬웠음검색엔진이 포럼 게시물을 색인할 수 있어 포럼이 남아 있다면 10년이나 15년 뒤 같은 문제를 겪는 사람에게도 도움이 됨지…",
-    "summaryKo": "xkcd의 ‘Internet Friends’를 계기로 계정 없이 읽고 검색할 수 있던 옛 포럼과 IRC의 개방성을 돌아본 글입니다. 계정과 Discord 가입을 요구하는 지금의 웹에 대한 피로감을 말합니다.",
-    "tags": [
-      "웹 문화",
-      "커뮤니티"
-    ],
-    "entities": [
-      "xkcd",
-      "Discord"
-    ],
-    "cats": [],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z"
-  },
-  {
-    "id": "87588e29dd0215bb",
-    "sourceType": "news",
-    "source": "OpenAI",
-    "title": "Global post-election report",
-    "url": "https://openai.com/index/global-post-election-report",
-    "publishedAt": "Thu, 17 Dec 2026 17:00:00 GMT",
-    "rawText": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "summaryKo": "OpenAI가 2026년 선거 기간 ChatGPT의 유권자 지원과 악용 대응을 정리한 사후 보고서를 냈습니다. Democracy Works·AP와 협력해 투표 절차 안내와 실시간 개표 정보를 제공했고, 정치적 중립 가드레일을 적용했다고 밝혔습니다.",
-    "tags": [
-      "선거 무결성",
-      "AI 안전"
-    ],
-    "entities": [
-      "OpenAI",
-      "ChatGPT",
-      "AP"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "c55ac896ce09b958",
-    "sourceType": "news",
-    "source": "Google AI",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
-    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-    "summaryKo": "Google이 의료 이미지·임상 텍스트·단일세포 데이터를 하나의 임베딩 공간에 담는 오픈 모델 EmbeddingGemma for Biomedicine을 공개했습니다. 온프레미스·오프라인에서 검색, 분류, RAG를 구동할 수 있어 민감한 환자 데이터를 외부로 보내지 않아도 됩니다.",
-    "tags": [
-      "임베딩",
-      "멀티모달",
-      "RAG",
-      "의료 AI"
-    ],
-    "entities": [
-      "Google",
-      "EmbeddingGemma",
-      "MedGemma 2"
-    ],
-    "cats": [
-      "LLM·모델",
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "e5453592470cc1df",
-    "sourceType": "news",
-    "source": "Google AI",
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
-    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-    "summaryKo": "Google이 새 Google Finance 앱을 iOS에 전 세계 출시했습니다. 실시간 시세, 포트폴리오 동기화와 함께 금융 질문에 링크를 곁들여 답하는 AI 기능을 제공합니다.",
-    "tags": [
-      "AI 검색",
-      "핀테크"
-    ],
-    "entities": [
-      "Google",
-      "Google Finance"
-    ],
-    "cats": [
-      "기업·정책"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "cfc3fa7564b5f070",
-    "sourceType": "news",
-    "source": "GeekNews",
-    "title": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환해 최대 100배 빨라지고 RAM 사용량은 최저 40MB",
-    "url": "https://news.hada.io/topic?id=39184&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-    "publishedAt": "2026-12-18T01:40:13+09:00",
-    "rawText": "OpenCode v2.6.0은 데스크톱 앱과 내장 웹 UI를 Electron과 SolidJS에서 Rust 기반 Rune으로 전환해 브라우저에서도 같은 앱을 사용할 수 있음OpenCode 측 측정 결과 속도는 최대 100배 빨라졌으며, Windows 작업 관리자에 표시된 메모리 사용량은 CPU 측 최저 40MB, GPU 측 최저 90MB임앱 시작 시 Chromium을 실행하지 않으며 설치 파일은 최대 40% 작아졌지만, 내장 브라우저를 활성화하면 약 134~186MB의 브라우저 엔진을 별도로 다운로드함GUI 플러그인 런타임이 Psychoscript로 바뀌어 별도 빌드 없이 JavaScript로 개발할 수 있…",
-    "summaryKo": "코딩 에이전트 OpenCode 2.6.0이 데스크톱 앱을 Electron에서 Rust 기반 Rune으로 전환했습니다. 자체 측정으로 속도는 최대 100배 빨라지고 메모리는 최저 40MB 수준으로 줄었습니다.",
-    "tags": [
-      "Rust",
-      "코딩 에이전트"
-    ],
-    "entities": [
-      "OpenCode",
-      "Rune"
-    ],
-    "cats": [
-      "코딩·개발"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z"
-  },
-  {
-    "id": "10498b4d7f670abd",
-    "sourceType": "youtube",
-    "source": "김효율의 AI 개발단",
-    "title": "AI를 잘 쓴다고 착각했던 제가 꼭 드리고 싶은 질문 하나",
-    "url": "https://www.youtube.com/watch?v=XdohxA3OndM",
-    "publishedAt": "2026-12-17T15:21:25+00:00",
-    "rawText": "AI를 잘 쓴다고 착각했던 제가 꼭 드리고 싶은 질문 하나",
-    "videoId": "XdohxA3OndM",
-    "summaryKo": "AI를 오래 쓴 발표자가 판단까지 AI에 맡기지 말고 사람이 이해하고 방향을 정해야 한다고 강조합니다. 직접 부딪혀 질문해 보고, 코딩 에이전트를 써 보며, 작업마다 새 세션을 열라고 조언합니다.",
-    "tags": [
-      "AI 활용법",
-      "코딩 에이전트",
-      "컨텍스트 관리"
-    ],
-    "entities": [
-      "Claude Code",
-      "Codex",
-      "ChatGPT"
-    ],
-    "cats": [
-      "코딩·개발",
-      "에이전트"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "5780ebee5f59eacf",
-    "sourceType": "news",
-    "source": "Google AI",
-    "title": "What artists taught us about creative tools in 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "publishedAt": "Thu, 17 Dec 2026 14:00:00 +0000",
-    "rawText": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp\">Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-    "summaryKo": "Google이 영화감독·음악가·디자이너 등과 1년간 협업하며 얻은 창작 도구에 대한 교훈을 정리했습니다. 모델의 기본 스타일을 벗어나는 제어력과 팀 협업 캔버스가 필요하다는 피드백을 Google Flow와 Lyria 4에 반영하고 있습니다.",
-    "tags": [
-      "생성형 미디어",
-      "영상 생성"
-    ],
-    "entities": [
-      "Google",
-      "Google Flow",
-      "Veo",
-      "Lyria 4"
-    ],
-    "cats": [
-      "멀티모달"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z",
-    "hasAnalysis": true
-  },
-  {
-    "id": "ae3d9de5f0b57572",
-    "sourceType": "news",
-    "source": "MIT Tech Review AI",
-    "title": "These 10 charts show what changed in AI in 2026",
-    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-    "publishedAt": "Thu, 17 Dec 2026 09:40:09 +0000",
-    "rawText": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
-    "summaryKo": "MIT Technology Review가 2026년 AI의 변화를 10개 차트로 정리했습니다. 스케일링의 한계, 중국 오픈 웨이트 모델의 추격, AI 사이버공격, 데이터센터 반발과 규제 움직임이 핵심 흐름입니다.",
-    "tags": [
-      "AI 동향",
-      "스케일링",
-      "규제"
-    ],
-    "entities": [
-      "Anthropic",
-      "OpenAI",
-      "Nvidia"
-    ],
-    "cats": [
-      "기업·정책",
-      "LLM·모델"
-    ],
-    "summaryStatus": "ok",
-    "fetchedAt": "2026-12-17T21:04:38.804Z",
-    "hasAnalysis": true
   }
 ]
