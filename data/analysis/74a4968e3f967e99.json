@@ -1,0 +1,32 @@
+{
+  "points": [
+    "Felix는 Claude를 쓰는 야심을 속도·깊이·고도·범위 네 갈래로 나눴고, 속도는 가장 단순해 기사에서 생략했다.",
+    "고도: 작업을 시키기 전 한 칸 위에서 이 일의 최종 목표가 무엇인지 Claude와 함께 따져 본다.",
+    "깊이: 5% 개선 대신 10초를 0.2초로 줄이라는 식의 비합리적 목표가 더 창의적인 해법을 끌어낸다.",
+    "범위: 명사 대신 동사로 요청하면 필요한 전문가 관점을 폭넓게 불러올 수 있다.",
+    "취향 채점은 기준을 설명하기보다 내 평가 데이터를 많이 보여 주고 Claude가 학습하게 하는 편이 낫다.",
+    "모델의 현재 빈틈은 곧 사라지므로, 사람만이 줄 수 있는 가치에 집중하라고 조언한다."
+  ],
+  "sections": [
+    {
+      "heading": "사람이 만드는 야심",
+      "body": "Claude가 신규 행성 후보를 찾은 사례에서 놀라운 점은 능력이 아니라 누군가 그 일을 시켰다는 사실이다. Felix는 사람들이 AI를 사고 파트너로 삼는 방식이 인상적이라고 말한다."
+    },
+    {
+      "heading": "고도: 한 칸 위에서 묻기",
+      "body": "크래시 로그를 하나씩 고치게 하는 대신 앱이 꺼지지 않게 한다는 목표를 주자 Claude가 Windows 컴퓨터를 요청하고 재발 패턴까지 찾아냈다. 발표 자료도 목적을 먼저 밝히면 더 나은 대안이 나올 수 있다."
+    },
+    {
+      "heading": "깊이: 말이 안 되는 목표",
+      "body": "5% 빠르게 하라고 하면 사소한 최적화에 그치지만 10초를 200ms로 줄이라고 하면 처음부터 다시 생각한다. 수학 난제에서 Claude가 불가능하다고 해도 짧은 격려가 효과적이다. 취향 채점은 사용자와 모델이 서로 모르게 채점한 뒤 차이를 비교하는 루프가 유효하다."
+    },
+    {
+      "heading": "범위: 명사 대신 동사",
+      "body": "그럴듯하지만 쓸모없는 결과물을 Stewart Butterfield는 hyper realistic work simulation이라 불렀다. 분기 보고서를 임원이 30분 안에 결정하도록 돕는 일로 표현하면 분석가·기자·편집자·모션 디자이너 같은 관점이 필요해진다."
+    }
+  ],
+  "quotes": [
+    "I think focusing on the gaps is not worth it because the models get better so much faster than we thought.",
+    "I've yet to see a case where you give the model an unreasonable goal and it doesn't go much further than the humans thought were possible."
+  ]
+}
