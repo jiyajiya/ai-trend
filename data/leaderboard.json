@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "windowLabel": "2026년 10월 20일~12월 20일 기준",
-  "updatedAt": "2026-12-28T21:04:32Z",
+  "updatedAt": "2026-12-30T00:00:00Z",
   "intro": "LMSYS Chatbot Arena · Artificial Analysis · Hugging Face · LLM Stats · Vellum 등 주요 리더보드를 종합한 영역별 추천 모델입니다.\n약사·전문 업무(💊)와 개발 업무(⚙️)에 유용한 순서로 정리했습니다.",
   "categories": [
     {
@@ -14,35 +14,35 @@
       "ranks": [
         {
           "rank": 1,
-          "model": "Claude Fable 5.2 (Max)",
-          "score": "Index 62",
-          "basis": "Intelligence Index 62점 1위",
+          "model": "Claude Opus 5.6 (Max)",
+          "score": "Index 65",
+          "basis": "Intelligence Index v5.1 65점 1위 (12/21 발표)",
           "source": "artificialanalysis"
         },
         {
           "rank": 2,
+          "model": "Claude Fable 5.2 (Max)",
+          "score": "Index 62",
+          "basis": "Intelligence Index 62점",
+          "source": "artificialanalysis"
+        },
+        {
+          "rank": 3,
           "model": "GPT-6.3 Astra (Max)",
           "score": "Index 61",
           "basis": "Intelligence Index 61점",
           "source": "artificialanalysis"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "model": "Gemini 4 Neon (xhigh)",
           "score": "Index 59",
           "basis": "Intelligence Index 59점",
           "source": "artificialanalysis"
         },
         {
-          "rank": 4,
-          "model": "Claude Opus 5.5 (Max)",
-          "score": "Index 55",
-          "basis": "Intelligence Index 55점",
-          "source": "artificialanalysis"
-        },
-        {
           "rank": 5,
-          "model": "Gemini 4 Carbon (high)",
+          "model": "Claude Opus 5.5 (Max)",
           "score": "Index 55",
           "basis": "Intelligence Index 55점",
           "source": "artificialanalysis"
@@ -485,7 +485,7 @@
     {
       "name": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "updated": "2026년 12월 20일 (조회일)"
+      "updated": "2026년 12월 21일 (Opus 5.6 반영)"
     },
     {
       "name": "Text-to-Image Arena",
