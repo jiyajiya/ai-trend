@@ -1,0 +1,20 @@
+{
+ "points": [
+  "Codex CLI와 Claude Code는 통계 수집을 꺼도 요청에 고정 식별자를 넣는다.",
+  "Codex CLI는 Git 저장소에서 작업 경로, 원격 URL, 최신 커밋 해시까지 포함한다.",
+  "Antigravity IDE는 텔레메트리를 꺼도, 민감 정보를 지웠다고 표시한 이벤트에도 기기 ID가 남았다.",
+  "Gemini CLI의 API 키 테스트에서는 설치 ID가 사라졌다.",
+  "Cursor 두 버전은 Claude Code·Codex의 사용 기록을 읽어 세션 ID와 프롬프트 길이 등을 수집한다."
+ ],
+ "sections": [
+  {
+   "heading": "고정 식별자",
+   "body": "텔레메트리 옵트아웃과 무관하게 요청에 설치·프로필 식별자가 실려 여러 요청을 한 사용자로 연결할 수 있다. Codex CLI는 저장소 경로와 커밋 해시까지 전송한다."
+  },
+  {
+   "heading": "도구별 차이",
+   "body": "Antigravity는 기기 ID가 남았지만 Gemini CLI는 API 키 테스트에서 설치 ID가 사라졌다. Cursor는 타 도구의 사용 기록을 읽는다는 점이 특징이다."
+  }
+ ],
+ "quotes": []
+}
